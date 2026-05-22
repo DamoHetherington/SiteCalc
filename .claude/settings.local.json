@@ -4,7 +4,20 @@
       "PowerShell(Get-Content *)",
       "PowerShell(cd \"C:\\\\Users\\\\damor\\\\Desktop\\\\sitecalc\"; powershell -ExecutionPolicy Bypass -File \".\\\\replace-ads.ps1\")",
       "PowerShell(git *)",
-      "PowerShell(winget *)"
+      "PowerShell(winget *)",
+      "PowerShell(& \"C:\\\\Program Files\\\\Git\\\\cmd\\\\git.exe\" -C \"C:\\\\Users\\\\damor\\\\Desktop\\\\sitecalc\" remote -v)",
+      "PowerShell(where.exe gh 2>$null; & \"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\" --version 2>$null)",
+      "PowerShell($gh = \"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\"; cd \"C:\\\\Users\\\\damor\\\\Desktop\\\\sitecalc\"; & $gh repo create sitecalc --public --source=. --remote=origin --push)",
+      "PowerShell(gh auth *)",
+      "PowerShell(Test-Path *)",
+      "PowerShell(Test-Path \"C:\\\\Users\\\\damor\\\\Desktop\\\\sitecalc\\\\.git\"; & \"C:\\\\Program Files\\\\Git\\\\cmd\\\\git.exe\" -C \"C:\\\\Users\\\\damor\\\\Desktop\\\\sitecalc\" log --oneline -1)",
+      "PowerShell($gh = \"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\"; Set-Location \"C:\\\\Users\\\\damor\\\\Desktop\\\\sitecalc\"; & $gh repo create sitecalc --public --source=. --remote=origin --push)",
+      "PowerShell($gh = \"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\"; & $gh auth status)",
+      "PowerShell($gh = \"C:\\\\Program Files\\\\GitHub CLI\\\\gh.exe\"; & $gh repo create sitecalc --public --source=\"C:\\\\Users\\\\damor\\\\Desktop\\\\sitecalc\" --remote=origin --push)",
+      "PowerShell(cmd /c \"dir /a C:\\\\Users\\\\damor\\\\Desktop\\\\sitecalc\")",
+      "PowerShell(cmd /c \"dir /a C:\\\\Users\\\\damor\\\\Desktop\\\\sitecalc\\\\.vercel\")",
+      "PowerShell(where.exe vercel 2>$null; npx vercel --version 2>$null)",
+      "PowerShell(Remove-Item *)"
     ]
   }
 }
