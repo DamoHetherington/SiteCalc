@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-E1KDB8V1SD"></script><script>  window.dataLayer = window.dataLayer || [];  function gtag(){dataLayer.push(arguments);}  gtag('js', new Date());  gtag('config', 'G-E1KDB8V1SD');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Concrete Footing Calculator Australia — Post Holes &amp; Bag Count | SiteCalc</title>
+  <meta name="description" content="Calculate concrete volume and bag count for post hole footings. Enter number of posts, hole diameter and depth — get m³ per footing, total m³ and 20 kg / 25 kg bag counts. Free, metric.">
+  <meta name="robots" content="index, follow">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3875893401590363" crossorigin="anonymous"></script>
+  <link rel="canonical" href="https://sitecalc.com.au/concrete/footing-calculator">
+  <link rel="stylesheet" href="../css/main.css">
+  <style>
+    .result-section-heading {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #64748b;
+      margin: 1rem 0 0.5rem;
+    }
+    .result-section-heading:first-child { margin-top: 0; }
+    .result-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 0.4rem 0;
+      border-bottom: 1px solid #f1f5f9;
+      font-size: 0.9rem;
+    }
+    .result-row:last-child { border-bottom: none; }
+    .result-row-label { color: #475569; }
+    .result-row-value { font-weight: 700; color: #1e293b; }
+  </style>
+</head>
+<body>
+
+  <div class="au-topbar">&#x1F1E6;&#x1F1FA; Built for Australian tradies &#8212; metric units, NCC standards</div>
+
+  <!-- GDN 320x50 mobile top -->
+  <div class="ad-mobile-top-wrap" aria-hidden="true">
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <!-- GDN 728x90 leaderboard top (tablet/desktop) -->
+  <div class="ad-leaderboard-wrap" aria-hidden="true">
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <header>
+    <nav class="site-nav" aria-label="Main navigation">
+      <div class="nav-inner">
+        <a href="/" class="nav-logo">Site<span class="accent">Calc</span></a>
+        <button class="nav-hamburger" aria-label="Open navigation" onclick="this.closest('.site-nav').classList.toggle('open')">&#8801;</button>
+        <ul class="nav-links">
+          <li><a href="/concrete/slab-calculator" class="active">Concrete</a></li>
+          <li><a href="/painting/paint-coverage-calculator">Painting</a></li>
+          <li><a href="/tiling/tile-calculator">Tiling</a></li>
+          <li><a href="/carpentry/deck-calculator">Carpentry</a></li>
+          <li><a href="/electrical/voltage-drop-calculator">Electrical</a></li>
+          <li><a href="/plumbing/drain-fall-calculator">Plumbing</a></li>
+          <li><a href="/landscaping/paving-calculator">Landscaping</a></li>
+          <li><a href="/general/skip-bin-calculator">General</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <div class="page-outer">
+
+    <!-- GDN 300x250 left gutter (desktop only) -->
+    <aside class="ad-gutter-left" aria-hidden="true">
+      <div class="ad-gutter-sticky">
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <div class="main-content">
+
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span class="breadcrumb-sep" aria-hidden="true">›</span>
+          <a href="/concrete/slab-calculator">Concrete</a>
+          <span class="breadcrumb-sep" aria-hidden="true">›</span>
+          <span>Footing Calculator</span>
+        </nav>
+
+        <h1>Concrete Footing Calculator Australia — Post Holes &amp; Bag Count</h1>
+
+        <div class="calc-card">
+          <h2>Post hole details</h2>
+
+          <div class="form-group">
+            <label for="num-posts">Number of posts (holes)</label>
+            <input type="number" id="num-posts" min="1" step="1" placeholder="e.g. 6">
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="hole-dia">Hole diameter (mm)</label>
+              <input type="number" id="hole-dia" min="50" max="1000" step="10" placeholder="e.g. 300">
+              <div class="form-hint">Common sizes: 200 mm (light posts), 300 mm (fence / deck), 450 mm (pergola / structural).</div>
+            </div>
+            <div class="form-group">
+              <label for="hole-depth">Hole depth (mm)</label>
+              <input type="number" id="hole-depth" min="100" max="5000" step="50" placeholder="e.g. 600">
+              <div class="form-hint">Typical residential: 450–600 mm for fences, 600–900 mm for decks and pergolas.</div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="bag-size">Premix bag size</label>
+            <select id="bag-size">
+              <option value="both" selected>Show both 20 kg and 25 kg</option>
+              <option value="20">20 kg bags only</option>
+              <option value="25">25 kg bags only</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>
+              <input type="checkbox" id="wastage-cb" style="width:auto;margin-right:0.4rem;vertical-align:middle;">
+              Add 10% wastage
+            </label>
+          </div>
+
+          <div class="calc-btn-wrap">
+            <button class="calc-btn" onclick="calcFooting()">Calculate concrete</button>
+          </div>
+        </div>
+
+        <!-- GDN 320x50 mobile mid -->
+        <div class="ad-mobile-mid" aria-hidden="true">
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- GDN 728x90 leaderboard mid (tablet/desktop) -->
+        <div class="ad-leaderboard-mid" aria-hidden="true">
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <div class="result-wrap" id="result-wrap">
+          <div class="calc-card">
+            <h2>Results</h2>
+
+            <p class="result-section-heading">Per footing</p>
+            <div class="result-primary" id="res-per-footing"></div>
+            <div class="result-label">m³ per hole</div>
+
+            <p class="result-section-heading" style="margin-top:1rem;">Total — <span id="res-post-count-label"></span></p>
+            <div class="result-primary" id="res-total-vol"></div>
+            <div class="result-label">m³ total</div>
+
+            <!-- GDN 300x250 inline result (tablet/desktop) -->
+            <div class="ad-inline-result" aria-hidden="true" style="margin:1.25rem 0;">
+              <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="6753329388"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+            </div>
+
+            <!-- GDN 320x100 mobile result -->
+            <div class="ad-mobile-result" aria-hidden="true" style="margin:1.25rem 0;">
+              <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+            </div>
+
+            <p class="result-section-heading">Bags required</p>
+
+            <div id="res-bags-20-row" class="result-row">
+              <span class="result-row-label">20 kg bags (0.010 m³ each)</span>
+              <span class="result-row-value" id="res-bags-20"></span>
+            </div>
+            <div id="res-bags-25-row" class="result-row">
+              <span class="result-row-label">25 kg bags (0.0125 m³ each)</span>
+              <span class="result-row-value" id="res-bags-25"></span>
+            </div>
+
+            <p class="result-section-heading" style="margin-top:1rem;">Inputs used</p>
+            <div id="res-inputs" style="font-size:0.85rem;color:#475569;line-height:1.8;"></div>
+
+            <div id="wastage-note" class="result-note" style="display:none;margin-top:0.75rem;font-size:0.8rem;color:#64748b;">
+              Includes 10% wastage. Always order slightly more than the calculated minimum — bags opened at the job site cannot be returned.
+            </div>
+          </div>
+        </div>
+
+        <!-- GDN 320x50 mobile bottom -->
+        <div class="ad-mobile-bottom-wrap" aria-hidden="true">
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <section class="seo-explainer">
+          <h2>How to calculate concrete for post hole footings in Australia</h2>
+          <p>
+            Post hole footings are cylindrical, so the volume formula is π × radius² × depth. Divide the diameter in millimetres by 2000 to get the radius in metres, then apply the formula to get m³ per hole. Multiply by the number of posts for total volume. One 20 kg premix bag covers 0.010 m³ and one 25 kg bag covers 0.0125 m³, so bag count is simply total m³ divided by the bag yield. Always add at least 10% for waste, over-excavation and uneven hole walls — it's cheaper than a second trip to the hardware store.
+          </p>
+        </section>
+
+        <!-- GDN 728x90 leaderboard bottom (tablet/desktop) -->
+        <div class="ad-leaderboard-wrap" style="margin-top:1.5rem;" aria-hidden="true">
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- GDN 320x50 mobile FAQ -->
+        <div class="ad-mobile-faq" aria-hidden="true">
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <section class="faq-section">
+          <h2>Post hole footing calculator — FAQs</h2>
+
+          <details class="faq-item">
+            <summary>How deep should post hole footings be in Australia?</summary>
+            <p>Depth depends on post height, load and soil type. A general rule for residential work is that the footing depth should be at least one-third of the post height above ground, with a minimum of 450 mm. For deck and pergola posts in stable soils, 600 mm is typical. In reactive or loose soils (Class H, E or P under AS 2870) an engineer may specify 900 mm or deeper. Always check your local council and NCC requirements before digging.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What diameter post hole do I need for a fence post?</summary>
+            <p>For a standard 75 × 75 mm timber fence post, a 200 mm diameter hole is the minimum — it gives roughly 60 mm of concrete around the post on all sides. For 100 × 100 mm posts a 250–300 mm hole is more appropriate. Structural posts for decks and pergolas typically need 300–450 mm diameter holes to provide adequate bearing area, especially in softer soils. Some engineers specify a belled-out (under-reamed) footing at the bottom for extra uplift resistance.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How many 20 kg bags do I need per post hole?</summary>
+            <p>It depends on hole size. A 200 mm diameter × 600 mm deep hole is approximately 0.019 m³ — that's 2 × 20 kg bags. A 300 mm × 600 mm hole is about 0.042 m³ — 5 × 20 kg bags. A 450 mm × 900 mm hole is around 0.143 m³ — 15 × 20 kg bags. Use the calculator above with your exact dimensions rather than relying on rule-of-thumb figures.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Should I use premix bags or order ready-mix concrete for footings?</summary>
+            <p>Premix bags are cost-effective and practical for small jobs — up to about 10–15 post holes. Beyond that, ready-mix from a batch plant (Boral, Holcim, Cockburn Cement) is usually more economical per m³ and less labour-intensive. A typical minimum order for ready-mix is 0.2–0.3 m³ depending on the supplier. For large decks or pergolas with many footings, get a quote from your local concrete supplier to compare.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do I need a building permit for post footings in Australia?</summary>
+            <p>If the footings are for a structure that requires a building permit (deck, pergola, shed over a certain size), then yes — the footings are part of that permitted work. A standalone fence under 2.1 m high generally does not need a permit in most states, but setback rules and council requirements still apply. Always check with your local council before starting any structural footing work. In most states the footing design must comply with AS 2870 for residential sites.</p>
+          </details>
+        </section>
+
+        <section class="related-calcs">
+          <h3>Related concrete calculators</h3>
+          <ul class="related-list">
+            <li><a href="/concrete/slab-calculator">Concrete slab calculator</a></li>
+            <li><a href="/concrete/bags-calculator">Concrete bags calculator</a></li>
+            <li><a href="/concrete/rebar-calculator">Rebar calculator</a></li>
+            <li><a href="/carpentry/deck-calculator">Deck materials calculator</a></li>
+            <li><a href="/carpentry/fence-paling-calculator">Fence paling calculator</a></li>
+          </ul>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- GDN 300x250 right gutter (desktop only) -->
+    <aside class="ad-gutter-right" aria-hidden="true">
+      <div class="ad-gutter-sticky">
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+
+  
+
+  <script>
+    var BAG_20_YIELD = 0.010;
+    var BAG_25_YIELD = 0.0125;
+
+    function calcFooting() {
+      var numPosts = parseInt(document.getElementById('num-posts').value, 10);
+      var diaMm    = parseFloat(document.getElementById('hole-dia').value);
+      var depthMm  = parseFloat(document.getElementById('hole-depth').value);
+      var bagSel   = document.getElementById('bag-size').value;
+      var addWastage = document.getElementById('wastage-cb').checked;
+
+      if (!numPosts || numPosts < 1) { alert('Please enter the number of posts.'); return; }
+      if (!diaMm || diaMm <= 0)      { alert('Please enter a valid hole diameter.'); return; }
+      if (!depthMm || depthMm <= 0)  { alert('Please enter a valid hole depth.'); return; }
+
+      var radiusM = (diaMm / 1000) / 2;
+      var depthM  = depthMm / 1000;
+      var volPerHole = Math.PI * radiusM * radiusM * depthM;
+      var totalVol   = volPerHole * numPosts;
+
+      if (addWastage) {
+        totalVol = totalVol * 1.10;
+      }
+
+      var bags20 = Math.ceil(totalVol / BAG_20_YIELD);
+      var bags25 = Math.ceil(totalVol / BAG_25_YIELD);
+
+      document.getElementById('res-per-footing').textContent = volPerHole.toFixed(3);
+      document.getElementById('res-total-vol').textContent   = totalVol.toFixed(3);
+      document.getElementById('res-post-count-label').textContent = numPosts + ' post' + (numPosts === 1 ? '' : 's');
+
+      var row20 = document.getElementById('res-bags-20-row');
+      var row25 = document.getElementById('res-bags-25-row');
+      document.getElementById('res-bags-20').textContent = bags20 + ' bags';
+      document.getElementById('res-bags-25').textContent = bags25 + ' bags';
+      row20.style.display = (bagSel === 'both' || bagSel === '20') ? 'flex' : 'none';
+      row25.style.display = (bagSel === 'both' || bagSel === '25') ? 'flex' : 'none';
+
+      document.getElementById('res-inputs').innerHTML =
+        numPosts + ' post' + (numPosts === 1 ? '' : 's') + ' &nbsp;|&nbsp; ' +
+        diaMm + ' mm dia &nbsp;|&nbsp; ' +
+        depthMm + ' mm deep' +
+        (addWastage ? ' &nbsp;|&nbsp; +10% wastage' : '');
+
+      document.getElementById('wastage-note').style.display = addWastage ? 'block' : 'none';
+
+      var wrap = document.getElementById('result-wrap');
+      wrap.classList.add('visible');
+      wrap.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  </script>
+
+
+    <footer class="site-footer">
+    <div class="footer-wide">
+      <div class="footer-top-row">
+        <div class="footer-brand">
+          <a href="/" class="footer-brand-link">Site<span class="footer-accent">Calc</span></a>
+          <p class="footer-tagline">Free Australian trade calculators &mdash; metric, accurate, no signup.</p>
+          <p class="footer-copy">&copy; 2026 SiteCalc.com.au &mdash; Last updated: May 2026</p>
+        </div>
+        <nav class="footer-nav" aria-label="All calculators">
+          <div class="footer-col">
+            <p class="footer-col-head">Concrete</p>
+            <ul>
+              <li><a href="/concrete/slab-calculator">Slab Calculator</a></li>
+              <li><a href="/concrete/bags-calculator">Bags Calculator</a></li>
+              <li><a href="/concrete/footing-calculator">Footing Calculator</a></li>
+              <li><a href="/concrete/rebar-calculator">Rebar Calculator</a></li>
+              <li><a href="/concrete/shed-slab-calculator">Shed Slab Calculator</a></li>
+              <li><a href="/concrete/driveway-calculator">Driveway Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Painting</p>
+            <ul>
+              <li><a href="/painting/paint-coverage-calculator">Paint Coverage</a></li>
+              <li><a href="/painting/room-paint-calculator">Room Paint</a></li>
+              <li><a href="/painting/exterior-paint-calculator">Exterior Paint</a></li>
+              <li><a href="/painting/wall-paint-calculator">Wall Paint</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Tiling</p>
+            <ul>
+              <li><a href="/tiling/tile-calculator">Tile Calculator</a></li>
+              <li><a href="/tiling/grout-calculator">Grout Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Carpentry</p>
+            <ul>
+              <li><a href="/carpentry/deck-calculator">Deck Calculator</a></li>
+              <li><a href="/carpentry/fence-paling-calculator">Fence Paling</a></li>
+              <li><a href="/carpentry/stair-calculator">Stair Calculator</a></li>
+              <li><a href="/carpentry/timber-calculator">Timber Calculator</a></li>
+              <li><a href="/carpentry/roof-pitch-calculator">Roof Pitch</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Landscaping</p>
+            <ul>
+              <li><a href="/landscaping/paving-calculator">Paving Calculator</a></li>
+              <li><a href="/landscaping/retaining-wall-calculator">Retaining Wall</a></li>
+              <li><a href="/landscaping/mulch-calculator">Mulch Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Electrical</p>
+            <ul>
+              <li><a href="/electrical/voltage-drop-calculator">Voltage Drop</a></li>
+              <li><a href="/electrical/solar-calculator">Solar Panel</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Plumbing</p>
+            <ul>
+              <li><a href="/plumbing/drain-fall-calculator">Drain Fall</a></li>
+              <li><a href="/plumbing/hot-water-calculator">Hot Water</a></li>
+              <li><a href="/plumbing/rainwater-tank-calculator">Rainwater Tank</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">General</p>
+            <ul>
+              <li><a href="/general/skip-bin-calculator">Skip Bin</a></li>
+              <li><a href="/general/paint-cost-calculator">Paint Cost</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/privacy-policy">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

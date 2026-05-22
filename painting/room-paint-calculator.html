@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-E1KDB8V1SD"></script><script>  window.dataLayer = window.dataLayer || [];  function gtag(){dataLayer.push(arguments);}  gtag('js', new Date());  gtag('config', 'G-E1KDB8V1SD');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Room Paint Calculator Australia — Walls &amp; Ceiling with Deductions | SiteCalc</title>
+  <meta name="description" content="Calculate exactly how much paint you need for an Australian room. Enter wall dimensions, ceiling, number of coats and deduct doors and windows automatically. Free, metric.">
+  <meta name="robots" content="index, follow">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3875893401590363" crossorigin="anonymous"></script>
+  <link rel="canonical" href="https://sitecalc.com.au/painting/room-paint-calculator">
+  <link rel="stylesheet" href="../css/main.css">
+  <style>
+    .toggle-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .add-btn {
+      background: none;
+      border: 1.5px solid #2563eb;
+      color: #2563eb;
+      border-radius: 6px;
+      padding: 0.4rem 0.9rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s;
+      white-space: nowrap;
+    }
+    .add-btn:hover { background: #eff6ff; }
+    .remove-btn {
+      background: none;
+      border: none;
+      color: #e11d48;
+      font-size: 1.1rem;
+      cursor: pointer;
+      padding: 0 0.25rem;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+    .opening-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr auto;
+      gap: 0.6rem;
+      align-items: end;
+      margin-bottom: 0.75rem;
+    }
+    .opening-row .form-group { margin-bottom: 0; }
+    #openings-list { margin-top: 0.75rem; }
+    .result-warn {
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      border-radius: 8px;
+      padding: 0.8rem 1rem;
+      font-size: 0.875rem;
+      color: #9a3412;
+      margin-top: 1rem;
+      display: none;
+    }
+    .result-warn.visible { display: block; }
+  </style>
+</head>
+<body>
+
+  <div class="au-topbar">&#x1F1E6;&#x1F1FA; Built for Australian tradies &#8212; metric units, NCC standards</div>
+
+  <!-- GDN 320x50 mobile top -->
+  <div class="ad-mobile-top-wrap" aria-hidden="true">
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <!-- GDN 728x90 leaderboard top (tablet/desktop) -->
+  <div class="ad-leaderboard-wrap" aria-hidden="true">
+    <!-- GDN 728x90 leaderboard top -->
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <header>
+    <nav class="site-nav" aria-label="Main navigation">
+      <div class="nav-inner">
+        <a href="/" class="nav-logo">Site<span class="accent">Calc</span></a>
+        <button class="nav-hamburger" aria-label="Open navigation" onclick="this.closest('.site-nav').classList.toggle('open')">&#8801;</button>
+        <ul class="nav-links">
+          <li><a href="/concrete/slab-calculator">Concrete</a></li>
+          <li><a href="/painting/paint-coverage-calculator" class="active">Painting</a></li>
+          <li><a href="/tiling/tile-calculator">Tiling</a></li>
+          <li><a href="/carpentry/deck-calculator">Carpentry</a></li>
+          <li><a href="/electrical/voltage-drop-calculator">Electrical</a></li>
+          <li><a href="/plumbing/drain-fall-calculator">Plumbing</a></li>
+          <li><a href="/landscaping/paving-calculator">Landscaping</a></li>
+          <li><a href="/general/skip-bin-calculator">General</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <div class="page-outer">
+
+    <!-- GDN 300x250 left gutter (desktop only) -->
+    <aside class="ad-gutter-left" aria-hidden="true">
+      <div class="ad-gutter-sticky">
+        <div class="ad-gutter-item">
+          <!-- GDN 300x250 left gutter top -->
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <!-- GDN 300x250 left gutter bottom -->
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <div class="main-content">
+
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span class="breadcrumb-sep" aria-hidden="true">›</span>
+          <a href="/painting/paint-coverage-calculator">Painting</a>
+          <span class="breadcrumb-sep" aria-hidden="true">›</span>
+          <span>Room Paint Calculator</span>
+        </nav>
+
+        <h1>Room Paint Calculator Australia — Walls, Ceiling &amp; Deductions</h1>
+
+        <div class="calc-card">
+          <h2>Room dimensions</h2>
+
+          <div class="input-row-3">
+            <div class="form-group">
+              <label for="room-l">Length (m)</label>
+              <input type="number" id="room-l" min="0.5" step="0.01" placeholder="4.8" inputmode="decimal">
+            </div>
+            <div class="form-group">
+              <label for="room-w">Width (m)</label>
+              <input type="number" id="room-w" min="0.5" step="0.01" placeholder="3.6" inputmode="decimal">
+            </div>
+            <div class="form-group">
+              <label for="room-h">Height (m)</label>
+              <input type="number" id="room-h" min="1.8" max="6.0" step="0.05" placeholder="2.4" value="2.4" inputmode="decimal">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Paint the ceiling?</label>
+            <select id="do-ceiling">
+              <option value="yes" selected>Yes — include ceiling</option>
+              <option value="no">No — walls only</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="coats">Number of coats</label>
+            <select id="coats">
+              <option value="1">1 coat</option>
+              <option value="2" selected>2 coats (standard)</option>
+              <option value="3">3 coats (new plaster / colour change)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="surface">Surface type</label>
+            <select id="surface">
+              <option value="16">Smooth — plasterboard, previously painted (16 m²/L)</option>
+              <option value="12" selected>Standard — rendered or medium texture (12 m²/L)</option>
+              <option value="8">Rough / porous — bare brick, coarse render (8 m²/L)</option>
+            </select>
+          </div>
+
+          <!-- Doors & windows deductions -->
+          <div style="margin-top:1.25rem;">
+            <div class="toggle-row">
+              <label style="font-weight:600;font-size:0.875rem;color:#374151;">Doors &amp; windows to deduct</label>
+              <button type="button" class="add-btn" onclick="addOpening()">+ Add opening</button>
+            </div>
+            <div id="openings-list"></div>
+            <p class="form-hint" style="margin-top:0.4rem;">Standard door ≈ 2.0 × 0.9 m &nbsp;·&nbsp; Standard window ≈ 1.2 × 1.0 m</p>
+          </div>
+
+          <div class="form-group" style="margin-top:1.25rem;">
+            <label style="display:flex;align-items:center;gap:0.5rem;font-weight:400;cursor:pointer;">
+              <input type="checkbox" id="wastage" checked style="width:auto;padding:0;border:none;box-shadow:none;">
+              Add 10% for wastage and touch-ups
+            </label>
+          </div>
+
+          <div class="calc-btn-wrap">
+            <button class="calc-btn" onclick="calculate()">Calculate Paint</button>
+          </div>
+        </div>
+
+        <!-- GDN 320x50 mobile — between inputs and result -->
+        <div class="ad-mobile-mid" aria-hidden="true">
+          <!-- GDN 320x50 mobile mid -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- Result output -->
+        <div class="result-wrap" id="result" aria-live="polite" aria-atomic="true">
+          <p class="result-tag">Paint required</p>
+          <div class="result-primary" id="res-litres"></div>
+          <p class="result-secondary" id="res-summary"></p>
+
+          <div class="result-breakdown">
+            <div class="result-row">
+              <span class="result-row-label">Total wall area</span>
+              <span class="result-row-value" id="res-wall-area"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Ceiling area</span>
+              <span class="result-row-value" id="res-ceil-area"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Openings deducted</span>
+              <span class="result-row-value" id="res-deduct"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Net paintable area</span>
+              <span class="result-row-value" id="res-net-area"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Coverage rate</span>
+              <span class="result-row-value" id="res-rate"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Coats</span>
+              <span class="result-row-value" id="res-coats"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Net paint needed</span>
+              <span class="result-row-value" id="res-net-paint"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Recommended purchase</span>
+              <span class="result-row-value" id="res-buy"></span>
+            </div>
+          </div>
+
+          <div class="result-warn" id="res-warn"></div>
+        </div>
+
+        <!-- GDN 300x250 mobile — below result -->
+        <div class="ad-mobile-result" aria-hidden="true">
+          <!-- GDN 300x250 mobile result -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="6753329388"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- GDN 300x250 inline below result (tablet/desktop) -->
+        <div class="ad-inline-result" aria-hidden="true">
+          <!-- GDN 300x250 inline result -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="6753329388"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- GDN 728x90 leaderboard mid — between calculator and FAQ (tablet/desktop) -->
+        <div class="ad-leaderboard-mid" aria-hidden="true">
+          <!-- GDN 728x90 leaderboard mid -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- GDN 320x50 mobile — between calculator and FAQ -->
+        <div class="ad-mobile-faq" aria-hidden="true">
+          <!-- GDN 320x50 mobile faq -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <div class="explainer">
+          <p>This room paint calculator works out the exact litres of paint needed for an Australian room by calculating total wall area, adding the ceiling if required, then deducting the area of any doors and windows. Room dimensions are entered in metres — the standard used by Australian builders and painters. Coverage rates reflect typical Australian interior paint products: 16 m²/L on smooth plasterboard, 12 m²/L on rendered or medium-texture walls, and 8 m²/L on rough or porous surfaces. The tool is brand-neutral — confirm the spread rate on your specific product's data sheet before ordering. Always buy in the largest available can size to minimise cost per litre and reduce colour-match risk.</p>
+        </div>
+
+        <section class="faq-section" aria-labelledby="faq-heading">
+          <h2 id="faq-heading">Frequently Asked Questions</h2>
+
+          <div class="faq-item">
+            <p class="faq-q">Should I use the same paint for walls and ceiling?</p>
+            <p class="faq-a">Not usually. Ceiling paint is typically flat or low-sheen white, formulated to hide roller lines on horizontal surfaces. Wall paint is available in flat, low-sheen, semi-gloss, and gloss finishes depending on the room type. Most Australian painters use a separate ceiling white and a wall paint in the chosen colour and sheen level. Both quantities can be calculated using this tool by running it separately for ceiling and walls.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">Do I need to deduct doors and windows from my paint calculation?</p>
+            <p class="faq-a">Yes, for accuracy. A standard 2040 × 820 mm door accounts for about 1.7 m², and a typical 1200 × 1000 mm window is 1.2 m². On a small room these deductions can represent 10–15% of the total wall area. This calculator lets you add as many openings as needed to get an accurate net paintable area.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">How many coats does new plasterboard need in Australia?</p>
+            <p class="faq-a">New plasterboard (also called plaster, gyprock, or drywall) is highly porous and typically requires a sealer or primer coat before two topcoats — three coat layers in total. Skipping the sealer leads to uneven sheen and excessive paint consumption. Some premium paints marketed as "paint and prime in one" can reduce this to two coats on new plasterboard — check the product data sheet.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">What paint sheen is right for different rooms?</p>
+            <p class="faq-a">In Australian residential practice: flat or low-sheen for living rooms and bedrooms; low-sheen or semi-gloss for kitchens and bathrooms (easier to wipe clean); semi-gloss or gloss for trims, architraves, and doors. High-humidity areas like bathrooms should use a mould-resistant formula. Gloss finishes highlight surface imperfections, so wall preparation is more critical.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">How do I calculate paint for a room with a feature wall?</p>
+            <p class="faq-a">Calculate the feature wall separately using the <a href="/painting/paint-coverage-calculator">Paint Coverage Calculator</a> with the feature wall area, then use this room calculator for the remaining three walls with doors and windows deducted as usual. This gives you accurate quantities for each colour without mixing them into a single estimate.</p>
+          </div>
+
+        </section>
+
+        <section class="related-section" aria-labelledby="related-heading">
+          <h2 id="related-heading">Related Calculators</h2>
+          <div class="related-grid">
+            <a class="related-link" href="/painting/paint-coverage-calculator">Paint Coverage Calculator</a>
+            <a class="related-link" href="/painting/exterior-paint-calculator">Exterior Paint Calculator</a>
+            <a class="related-link" href="/tiling/tile-calculator">Tile Calculator</a>
+            <a class="related-link" href="/carpentry/deck-calculator">Deck Calculator</a>
+          </div>
+        </section>
+
+      </div><!-- /.main-content -->
+    </main>
+
+    <!-- GDN 300x250 right gutter (desktop only) -->
+    <aside class="ad-gutter-right" aria-hidden="true">
+      <div class="ad-gutter-sticky">
+        <div class="ad-gutter-item">
+          <!-- GDN 300x250 right gutter top -->
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <!-- GDN 300x250 right gutter bottom -->
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+      </div>
+    </aside>
+
+  </div><!-- /.page-outer -->
+
+  <!-- GDN 728x90 leaderboard bottom (tablet/desktop) -->
+  <div class="ad-leaderboard-wrap" style="margin-top:0.5rem;" aria-hidden="true">
+    <!-- GDN 728x90 leaderboard bottom -->
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <!-- GDN 320x50 mobile bottom -->
+  <div class="ad-mobile-bottom-wrap" aria-hidden="true">
+    <!-- GDN 320x50 mobile bottom -->
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+    <footer class="site-footer">
+    <div class="footer-wide">
+      <div class="footer-top-row">
+        <div class="footer-brand">
+          <a href="/" class="footer-brand-link">Site<span class="footer-accent">Calc</span></a>
+          <p class="footer-tagline">Free Australian trade calculators &mdash; metric, accurate, no signup.</p>
+          <p class="footer-copy">&copy; 2026 SiteCalc.com.au &mdash; Last updated: May 2026</p>
+        </div>
+        <nav class="footer-nav" aria-label="All calculators">
+          <div class="footer-col">
+            <p class="footer-col-head">Concrete</p>
+            <ul>
+              <li><a href="/concrete/slab-calculator">Slab Calculator</a></li>
+              <li><a href="/concrete/bags-calculator">Bags Calculator</a></li>
+              <li><a href="/concrete/footing-calculator">Footing Calculator</a></li>
+              <li><a href="/concrete/rebar-calculator">Rebar Calculator</a></li>
+              <li><a href="/concrete/shed-slab-calculator">Shed Slab Calculator</a></li>
+              <li><a href="/concrete/driveway-calculator">Driveway Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Painting</p>
+            <ul>
+              <li><a href="/painting/paint-coverage-calculator">Paint Coverage</a></li>
+              <li><a href="/painting/room-paint-calculator">Room Paint</a></li>
+              <li><a href="/painting/exterior-paint-calculator">Exterior Paint</a></li>
+              <li><a href="/painting/wall-paint-calculator">Wall Paint</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Tiling</p>
+            <ul>
+              <li><a href="/tiling/tile-calculator">Tile Calculator</a></li>
+              <li><a href="/tiling/grout-calculator">Grout Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Carpentry</p>
+            <ul>
+              <li><a href="/carpentry/deck-calculator">Deck Calculator</a></li>
+              <li><a href="/carpentry/fence-paling-calculator">Fence Paling</a></li>
+              <li><a href="/carpentry/stair-calculator">Stair Calculator</a></li>
+              <li><a href="/carpentry/timber-calculator">Timber Calculator</a></li>
+              <li><a href="/carpentry/roof-pitch-calculator">Roof Pitch</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Landscaping</p>
+            <ul>
+              <li><a href="/landscaping/paving-calculator">Paving Calculator</a></li>
+              <li><a href="/landscaping/retaining-wall-calculator">Retaining Wall</a></li>
+              <li><a href="/landscaping/mulch-calculator">Mulch Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Electrical</p>
+            <ul>
+              <li><a href="/electrical/voltage-drop-calculator">Voltage Drop</a></li>
+              <li><a href="/electrical/solar-calculator">Solar Panel</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Plumbing</p>
+            <ul>
+              <li><a href="/plumbing/drain-fall-calculator">Drain Fall</a></li>
+              <li><a href="/plumbing/hot-water-calculator">Hot Water</a></li>
+              <li><a href="/plumbing/rainwater-tank-calculator">Rainwater Tank</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">General</p>
+            <ul>
+              <li><a href="/general/skip-bin-calculator">Skip Bin</a></li>
+              <li><a href="/general/paint-cost-calculator">Paint Cost</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/privacy-policy">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    var openingCount = 0;
+
+    function addOpening() {
+      openingCount++;
+      var id   = 'op-' + openingCount;
+      var list = document.getElementById('openings-list');
+      var row  = document.createElement('div');
+      row.className = 'opening-row';
+      row.id = id;
+      row.innerHTML =
+        '<div class="form-group">' +
+          '<label for="' + id + '-h">Height (m)</label>' +
+          '<input type="number" id="' + id + '-h" min="0.1" step="0.01" placeholder="2.0" inputmode="decimal">' +
+        '</div>' +
+        '<div class="form-group">' +
+          '<label for="' + id + '-w">Width (m)</label>' +
+          '<input type="number" id="' + id + '-w" min="0.1" step="0.01" placeholder="0.9" inputmode="decimal">' +
+        '</div>' +
+        '<button type="button" class="remove-btn" onclick="removeOpening(\'' + id + '\')" ' +
+          'aria-label="Remove opening">\xD7</button>';
+      list.appendChild(row);
+    }
+
+    function removeOpening(id) {
+      var el = document.getElementById(id);
+      if (el) el.parentNode.removeChild(el);
+    }
+
+    function getTotalDeductions() {
+      var total = 0;
+      var rows = document.querySelectorAll('#openings-list .opening-row');
+      rows.forEach(function (row) {
+        var h = parseFloat(row.querySelector('input[id$="-h"]').value) || 0;
+        var w = parseFloat(row.querySelector('input[id$="-w"]').value) || 0;
+        total += h * w;
+      });
+      return total;
+    }
+
+    function calculate() {
+      var roomL      = parseFloat(document.getElementById('room-l').value);
+      var roomW      = parseFloat(document.getElementById('room-w').value);
+      var roomH      = parseFloat(document.getElementById('room-h').value);
+      var doCeiling  = document.getElementById('do-ceiling').value === 'yes';
+      var coats      = parseInt(document.getElementById('coats').value, 10);
+      var rate       = parseFloat(document.getElementById('surface').value);
+      var addWastage = document.getElementById('wastage').checked;
+
+      if (isNaN(roomL) || roomL <= 0 || isNaN(roomW) || roomW <= 0 || isNaN(roomH) || roomH <= 0) {
+        alert('Please enter valid room dimensions.');
+        return;
+      }
+
+      /* Perimeter × height = total wall area */
+      var wallArea  = 2 * (roomL + roomW) * roomH;
+      var ceilArea  = doCeiling ? roomL * roomW : 0;
+      var deductions = getTotalDeductions();
+      var netArea   = Math.max(0, wallArea + ceilArea - deductions);
+
+      if (netArea <= 0) {
+        alert('The deductions exceed the total paintable area. Please check your openings.');
+        return;
+      }
+
+      var net   = (netArea * coats) / rate;
+      var order = addWastage ? net * 1.10 : net;
+      var buy   = Math.ceil(order * 10) / 10;
+
+      document.getElementById('res-litres').innerHTML =
+        buy.toFixed(1) + ' <span class="result-unit">L</span>';
+
+      document.getElementById('res-summary').textContent =
+        netArea.toFixed(1) + ' m\xB2 net \xB7 ' + coats + ' coat' +
+        (coats > 1 ? 's' : '') + ' \xB7 ' + rate + ' m\xB2/L';
+
+      document.getElementById('res-wall-area').textContent =
+        wallArea.toFixed(2) + ' m\xB2';
+
+      document.getElementById('res-ceil-area').textContent =
+        doCeiling ? ceilArea.toFixed(2) + ' m\xB2' : 'Not included';
+
+      document.getElementById('res-deduct').textContent =
+        deductions > 0
+          ? '− ' + deductions.toFixed(2) + ' m\xB2'
+          : 'None';
+
+      document.getElementById('res-net-area').textContent =
+        netArea.toFixed(2) + ' m\xB2';
+
+      document.getElementById('res-rate').textContent =
+        rate + ' m\xB2 per litre';
+
+      document.getElementById('res-coats').textContent =
+        coats + ' coat' + (coats > 1 ? 's' : '');
+
+      document.getElementById('res-net-paint').textContent =
+        net.toFixed(2) + ' L';
+
+      document.getElementById('res-buy').textContent =
+        buy.toFixed(1) + ' L';
+
+      /* Warn if deductions look suspiciously large */
+      var warnEl = document.getElementById('res-warn');
+      if (deductions > wallArea * 0.5) {
+        warnEl.textContent =
+          'Note: your door and window deductions (' + deductions.toFixed(1) +
+          ' m\xB2) are more than half the total wall area. Please double-check your opening dimensions.';
+        warnEl.classList.add('visible');
+      } else {
+        warnEl.classList.remove('visible');
+      }
+
+      var resultEl = document.getElementById('result');
+      resultEl.classList.add('visible');
+      resultEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') calculate();
+    });
+  </script>
+
+</body>
+</html>

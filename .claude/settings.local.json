@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-Content *)",
+      "PowerShell(cd \"C:\\\\Users\\\\damor\\\\Desktop\\\\sitecalc\"; powershell -ExecutionPolicy Bypass -File \".\\\\replace-ads.ps1\")",
+      "PowerShell(git *)",
+      "PowerShell(winget *)"
+    ]
+  }
+}

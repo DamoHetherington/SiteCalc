@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-E1KDB8V1SD"></script><script>  window.dataLayer = window.dataLayer || [];  function gtag(){dataLayer.push(arguments);}  gtag('js', new Date());  gtag('config', 'G-E1KDB8V1SD');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skip Bin Calculator Australia — What Size Skip Do I Need? | SiteCalc</title>
+  <meta name="description" content="Find the right skip bin size for your Australian renovation or cleanout. Select your job type — get recommended m³, estimated weight, heavy waste advice and tips. Free.">
+  <meta name="robots" content="index, follow">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3875893401590363" crossorigin="anonymous"></script>
+  <link rel="canonical" href="https://sitecalc.com.au/general/skip-bin-calculator">
+  <link rel="stylesheet" href="../css/main.css">
+  <style>
+    .job-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.6rem;
+      margin-bottom: 1.25rem;
+    }
+    .job-card {
+      position: relative;
+    }
+    .job-card input[type="radio"] {
+      position: absolute;
+      opacity: 0;
+      width: 0;
+      height: 0;
+    }
+    .job-card label {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      background: #f8fafc;
+      border: 2px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 0.7rem 0.9rem;
+      cursor: pointer;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: #334155;
+      transition: border-color 0.12s, background 0.12s;
+      line-height: 1.35;
+      min-height: 3rem;
+    }
+    .job-card label .job-icon {
+      font-size: 1.2rem;
+      flex-shrink: 0;
+      line-height: 1;
+    }
+    .job-card input[type="radio"]:checked + label {
+      border-color: #2563eb;
+      background: #eff6ff;
+      color: #1e40af;
+    }
+    .job-card label:hover {
+      border-color: #93c5fd;
+      background: #f0f9ff;
+    }
+
+    .result-section-heading {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #64748b;
+      margin: 1rem 0 0.5rem;
+    }
+    .result-section-heading:first-child { margin-top: 0; }
+
+    .bin-size-display {
+      display: flex;
+      align-items: baseline;
+      gap: 0.5rem;
+      margin: 0.25rem 0 0.1rem;
+    }
+    .bin-size-number {
+      font-size: 3.5rem;
+      font-weight: 800;
+      color: #1e293b;
+      line-height: 1;
+    }
+    .bin-size-unit {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #64748b;
+    }
+    .bin-name-tag {
+      display: inline-block;
+      background: #2563eb;
+      color: #fff;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.2rem 0.65rem;
+      border-radius: 20px;
+      margin-top: 0.35rem;
+      letter-spacing: 0.3px;
+    }
+
+    .heavy-waste-alert {
+      background: #fff1f2;
+      border: 2px solid #e11d48;
+      border-radius: 10px;
+      padding: 0.9rem 1.1rem;
+      margin-top: 1rem;
+      display: none;
+    }
+    .heavy-waste-alert.visible { display: block; }
+    .heavy-waste-alert-title {
+      font-weight: 700;
+      color: #be123c;
+      font-size: 0.875rem;
+      margin-bottom: 0.3rem;
+    }
+    .heavy-waste-alert-body {
+      font-size: 0.85rem;
+      color: #4c0519;
+      line-height: 1.6;
+    }
+
+    .heavy-waste-ok {
+      background: #f0fdf4;
+      border: 2px solid #16a34a;
+      border-radius: 10px;
+      padding: 0.9rem 1.1rem;
+      margin-top: 1rem;
+      display: none;
+    }
+    .heavy-waste-ok.visible { display: block; }
+    .heavy-waste-ok-title {
+      font-weight: 700;
+      color: #15803d;
+      font-size: 0.875rem;
+      margin-bottom: 0.3rem;
+    }
+    .heavy-waste-ok-body {
+      font-size: 0.85rem;
+      color: #14532d;
+      line-height: 1.6;
+    }
+
+    .fits-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.75rem;
+      margin-top: 0.5rem;
+    }
+    @media (max-width: 560px) {
+      .fits-grid { grid-template-columns: 1fr; }
+      .job-grid { grid-template-columns: 1fr; }
+    }
+    .fits-box {
+      border-radius: 8px;
+      padding: 0.75rem 0.9rem;
+    }
+    .fits-box-yes {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+    }
+    .fits-box-no {
+      background: #fff1f2;
+      border: 1px solid #fecdd3;
+    }
+    .fits-box-title {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin-bottom: 0.4rem;
+    }
+    .fits-box-yes .fits-box-title { color: #15803d; }
+    .fits-box-no  .fits-box-title { color: #be123c; }
+    .fits-box ul {
+      margin: 0;
+      padding: 0 0 0 1.1rem;
+    }
+    .fits-box ul li {
+      font-size: 0.84rem;
+      color: #374151;
+      line-height: 1.55;
+      margin-bottom: 0.15rem;
+    }
+
+    .tips-list {
+      margin: 0;
+      padding: 0 0 0 1.1rem;
+    }
+    .tips-list li {
+      font-size: 0.875rem;
+      color: #374151;
+      line-height: 1.65;
+      margin-bottom: 0.35rem;
+    }
+    .tips-list li:last-child { margin-bottom: 0; }
+
+    .weight-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 0.4rem 0;
+      border-bottom: 1px solid #f1f5f9;
+      font-size: 0.9rem;
+    }
+    .weight-row:last-child { border-bottom: none; }
+    .weight-label { color: #475569; }
+    .weight-value { font-weight: 700; color: #1e293b; }
+
+    .also-consider {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-radius: 8px;
+      padding: 0.8rem 1rem;
+      margin-top: 1rem;
+      font-size: 0.85rem;
+      color: #78350f;
+      line-height: 1.6;
+      display: none;
+    }
+    .also-consider.visible { display: block; }
+
+    .bin-ref-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.875rem;
+      margin-top: 0.5rem;
+    }
+    .bin-ref-table th {
+      background: #f1f5f9;
+      color: #374151;
+      font-weight: 700;
+      text-align: left;
+      padding: 0.6rem 0.75rem;
+      border-bottom: 2px solid #e2e8f0;
+      white-space: nowrap;
+    }
+    .bin-ref-table td {
+      padding: 0.55rem 0.75rem;
+      border-bottom: 1px solid #f1f5f9;
+      color: #374151;
+      vertical-align: top;
+    }
+    .bin-ref-table tbody tr:last-child td { border-bottom: none; }
+    .bin-ref-table tbody tr:hover td { background: #f8fafc; }
+    .bin-ref-table .heavy-badge {
+      display: inline-block;
+      background: #fff1f2;
+      color: #be123c;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 0.1rem 0.45rem;
+      border-radius: 12px;
+      border: 1px solid #fecdd3;
+      white-space: nowrap;
+      margin-left: 0.25rem;
+    }
+    .ref-table-wrap { overflow-x: auto; }
+  </style>
+</head>
+<body>
+
+  <div class="au-topbar">&#x1F1E6;&#x1F1FA; Built for Australian tradies &#8212; metric units, NCC standards</div>
+
+  <!-- GDN 320x50 mobile top -->
+  <div class="ad-mobile-top-wrap" aria-hidden="true">
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <!-- GDN 728x90 leaderboard top (tablet/desktop) -->
+  <div class="ad-leaderboard-wrap" aria-hidden="true">
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <header>
+    <nav class="site-nav" aria-label="Main navigation">
+      <div class="nav-inner">
+        <a href="/" class="nav-logo">Site<span class="accent">Calc</span></a>
+        <button class="nav-hamburger" aria-label="Open navigation" onclick="this.closest('.site-nav').classList.toggle('open')">&#8801;</button>
+        <ul class="nav-links">
+          <li><a href="/concrete/slab-calculator">Concrete</a></li>
+          <li><a href="/painting/paint-coverage-calculator">Painting</a></li>
+          <li><a href="/tiling/tile-calculator">Tiling</a></li>
+          <li><a href="/carpentry/deck-calculator">Carpentry</a></li>
+          <li><a href="/electrical/voltage-drop-calculator">Electrical</a></li>
+          <li><a href="/plumbing/drain-fall-calculator">Plumbing</a></li>
+          <li><a href="/landscaping/paving-calculator">Landscaping</a></li>
+          <li><a href="/general/skip-bin-calculator" class="active">General</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <div class="page-outer">
+
+    <aside class="ad-gutter-left" aria-hidden="true">
+      <div class="ad-gutter-sticky">
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <div class="main-content">
+
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span class="breadcrumb-sep" aria-hidden="true">›</span>
+          <span>Skip Bin Calculator</span>
+        </nav>
+
+        <h1>Skip Bin Size Calculator Australia — What Size Do I Need?</h1>
+
+        <div class="calc-card">
+          <h2>What type of job is it?</h2>
+
+          <div class="job-grid" role="group" aria-label="Job type">
+            <div class="job-card">
+              <input type="radio" name="job-type" id="job-bathroom" value="bathroom">
+              <label for="job-bathroom"><span class="job-icon">🚿</span>Bathroom renovation</label>
+            </div>
+            <div class="job-card">
+              <input type="radio" name="job-type" id="job-kitchen" value="kitchen">
+              <label for="job-kitchen"><span class="job-icon">🍳</span>Kitchen renovation</label>
+            </div>
+            <div class="job-card">
+              <input type="radio" name="job-type" id="job-cleanout" value="cleanout">
+              <label for="job-cleanout"><span class="job-icon">🏠</span>General household cleanout</label>
+            </div>
+            <div class="job-card">
+              <input type="radio" name="job-type" id="job-garden" value="garden">
+              <label for="job-garden"><span class="job-icon">🌿</span>Garden cleanup</label>
+            </div>
+            <div class="job-card">
+              <input type="radio" name="job-type" id="job-construction" value="construction">
+              <label for="job-construction"><span class="job-icon">🔨</span>Construction waste</label>
+            </div>
+            <div class="job-card">
+              <input type="radio" name="job-type" id="job-tiles" value="tiles">
+              <label for="job-tiles"><span class="job-icon">🏗️</span>Roof tiles</label>
+            </div>
+            <div class="job-card">
+              <input type="radio" name="job-type" id="job-concrete" value="concrete">
+              <label for="job-concrete"><span class="job-icon">🧱</span>Concrete &amp; bricks</label>
+            </div>
+            <div class="job-card">
+              <input type="radio" name="job-type" id="job-mixed" value="mixed">
+              <label for="job-mixed"><span class="job-icon">⚠️</span>Mixed heavy waste</label>
+            </div>
+          </div>
+
+          <div class="calc-btn-wrap">
+            <button class="calc-btn" onclick="calcSkipBin()">Recommend a skip bin size</button>
+          </div>
+        </div>
+
+        <!-- GDN 320x50 mobile mid -->
+        <div class="ad-mobile-mid" aria-hidden="true">
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- GDN 728x90 leaderboard mid (tablet/desktop) -->
+        <div class="ad-leaderboard-mid" aria-hidden="true">
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <div class="result-wrap" id="result-wrap">
+          <div class="calc-card">
+            <h2 id="res-job-label">Recommendation</h2>
+
+            <p class="result-section-heading">Recommended skip bin size</p>
+            <div class="bin-size-display">
+              <span class="bin-size-number" id="res-size"></span>
+              <span class="bin-size-unit">m³</span>
+            </div>
+            <div id="res-bin-name" class="bin-name-tag"></div>
+            <p id="res-size-note" style="font-size:0.85rem;color:#475569;margin-top:0.65rem;line-height:1.55;"></p>
+
+            <div class="heavy-waste-alert" id="heavy-alert">
+              <div class="heavy-waste-alert-title">⚠ Heavy waste bin required</div>
+              <div class="heavy-waste-alert-body" id="heavy-alert-body"></div>
+            </div>
+
+            <div class="heavy-waste-ok" id="heavy-ok">
+              <div class="heavy-waste-ok-title">✓ Standard skip bin suitable</div>
+              <div class="heavy-waste-ok-body" id="heavy-ok-body"></div>
+            </div>
+
+            <!-- GDN 300x250 inline result (tablet/desktop) -->
+            <div class="ad-inline-result" aria-hidden="true" style="margin:1.25rem 0;">
+              <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="6753329388"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+            </div>
+            <!-- GDN 320x100 mobile result -->
+            <div class="ad-mobile-result" aria-hidden="true" style="margin:1.25rem 0;">
+              <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+            </div>
+
+            <p class="result-section-heading">Estimated waste weight</p>
+            <div class="weight-row">
+              <span class="weight-label">Typical weight range for this job</span>
+              <span class="weight-value" id="res-weight"></span>
+            </div>
+            <div class="weight-row">
+              <span class="weight-label">Standard skip bin weight limit</span>
+              <span class="weight-value" id="res-weight-limit"></span>
+            </div>
+
+            <p class="result-section-heading" style="margin-top:1rem;">What fits / what doesn&apos;t</p>
+            <div class="fits-grid">
+              <div class="fits-box fits-box-yes">
+                <div class="fits-box-title">Typically accepted</div>
+                <ul id="res-fits"></ul>
+              </div>
+              <div class="fits-box fits-box-no">
+                <div class="fits-box-title">Usually not accepted</div>
+                <ul id="res-no-fits"></ul>
+              </div>
+            </div>
+
+            <div class="also-consider" id="also-consider">
+              <strong>Also consider:</strong> <span id="also-consider-text"></span>
+            </div>
+
+            <p class="result-section-heading" style="margin-top:1rem;">Tips to reduce bin size needed</p>
+            <ul class="tips-list" id="res-tips"></ul>
+
+            <div style="font-size:0.8rem;color:#64748b;margin-top:1rem;line-height:1.6;">
+              Prices and availability vary by supplier and location. Always confirm bin size, weight limit and accepted waste types directly with your skip hire company before booking. Rules differ between states and between operators.
+            </div>
+          </div>
+        </div>
+
+        <!-- GDN 320x50 mobile bottom -->
+        <div class="ad-mobile-bottom-wrap" aria-hidden="true">
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <section class="seo-explainer">
+          <h2>How to choose the right skip bin size in Australia</h2>
+          <p>
+            Skip bins in Australia are measured in cubic metres (m³) and range from 2 m³ mini skips up to 30 m³ hook-lift bins for large commercial jobs. For most residential renovations and cleanouts, the common sizes are 2–10 m³. The right size depends on your job type and the density of your waste — heavy materials like concrete, bricks and roof tiles hit weight limits long before they fill a standard bin, which is why dedicated heavy waste bins (also called heavy waste skips or concrete bins) are used for those materials. Always confirm accepted waste types with your hire company: asbestos, gas bottles, tyres, liquids and e-waste are prohibited in all skip bins.
+          </p>
+        </section>
+
+        <section style="margin-top:2rem;">
+          <h2>Standard Australian skip bin sizes — reference guide</h2>
+          <p style="font-size:0.875rem;color:#475569;margin-bottom:1rem;line-height:1.6;">Physical dimensions and wheelie bin equivalents are indicative — actual sizes vary between operators and states. Always confirm dimensions and weight limits with your supplier before booking, particularly if site access is tight.</p>
+          <div class="ref-table-wrap">
+            <table class="bin-ref-table">
+              <thead>
+                <tr>
+                  <th>Size</th>
+                  <th>Common name</th>
+                  <th>Approx. dimensions (L × W × H)</th>
+                  <th>~Wheelie bins</th>
+                  <th>Typical uses</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>2 m³</strong><span class="heavy-badge">heavy waste</span></td>
+                  <td>Mini skip</td>
+                  <td>1.8 × 1.2 × 0.9 m</td>
+                  <td>~10</td>
+                  <td>Concrete, bricks and pavers; tiles from a single bathroom; tight-access sites</td>
+                </tr>
+                <tr>
+                  <td><strong>3 m³</strong></td>
+                  <td>Small skip</td>
+                  <td>2.2 × 1.2 × 1.1 m</td>
+                  <td>~15</td>
+                  <td>Bathroom renovation, small kitchen strip-out, section of roof tiles</td>
+                </tr>
+                <tr>
+                  <td><strong>4 m³</strong></td>
+                  <td>Medium skip</td>
+                  <td>2.6 × 1.4 × 1.1 m</td>
+                  <td>~20</td>
+                  <td>Full kitchen renovation, small house cleanout, shed demolition</td>
+                </tr>
+                <tr>
+                  <td><strong>6 m³</strong></td>
+                  <td>Large skip</td>
+                  <td>3.1 × 1.5 × 1.3 m</td>
+                  <td>~30</td>
+                  <td>Whole-house cleanout, garden cleanup, general construction waste</td>
+                </tr>
+                <tr>
+                  <td><strong>8 m³</strong></td>
+                  <td>Jumbo skip</td>
+                  <td>3.7 × 1.7 × 1.4 m</td>
+                  <td>~40</td>
+                  <td>Large renovation, new residential build, major landscaping project</td>
+                </tr>
+                <tr>
+                  <td><strong>10 m³</strong></td>
+                  <td>Walk-in skip</td>
+                  <td>4.2 × 1.8 × 1.5 m</td>
+                  <td>~50</td>
+                  <td>Whole-home renovation, large commercial cleanout, multi-trade job</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="font-size:0.8rem;color:#64748b;margin-top:0.75rem;line-height:1.6;">Heavy waste bins (2 m³) are reinforced and designed for dense materials — fill to rim only. Standard bins should not be used for concrete, bricks or roof tiles. A wheelie bin equivalent assumes a standard 240 L bin loaded moderately.</p>
+        </section>
+
+        <!-- GDN 728x90 leaderboard bottom (tablet/desktop) -->
+        <div class="ad-leaderboard-wrap" style="margin-top:1.5rem;" aria-hidden="true">
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <!-- GDN 320x50 mobile FAQ -->
+        <div class="ad-mobile-faq" aria-hidden="true">
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <section class="faq-section">
+          <h2>Skip bin calculator — FAQs</h2>
+
+          <details class="faq-item">
+            <summary>What are the standard skip bin sizes in Australia?</summary>
+            <p>Australian skip hire companies typically offer: 2 m³ (mini skip — equivalent to about 10–12 standard wheelie bins), 3 m³, 4 m³, 6 m³, 8 m³, 10 m³ and 12 m³. Some operators also offer 15, 20 and 30 m³ hook-lift bins for large commercial jobs. The most commonly hired residential sizes are 3 m³ for small renovations, 6 m³ for mid-size cleanouts, and 8–10 m³ for large whole-home renovations. Sizes and naming conventions vary between operators — always confirm the physical dimensions before booking.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What is a heavy waste skip bin and when do I need one?</summary>
+            <p>A heavy waste skip bin (also called a concrete skip or heavy waste bin) is a smaller, reinforced bin designed specifically for dense materials like concrete, bricks, roof tiles, pavers and soil. Standard skip bins have a weight limit of around 1 tonne per m³ of bin size — heavy materials can exceed this well before the bin is visually "full". Heavy waste bins are typically 2–3 m³ and are filled to a lower height to stay within legal road transport weight limits. Using a standard bin for concrete or tiles risks overloading it — most operators will either refuse pick-up or charge a significant surcharge.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What can't go in a skip bin in Australia?</summary>
+            <p>All Australian skip hire companies prohibit: asbestos or asbestos-containing materials (requires licensed removal and disposal), gas bottles and cylinders, car batteries and large batteries, motor oil and liquid chemicals, paints and solvents, tyres, e-waste (computers, TVs — take to an e-waste drop-off), hazardous or toxic materials, and clinical/medical waste. Some operators also prohibit mattresses (or charge extra), food waste, and wet soil. Always confirm the prohibited list with your specific supplier before hiring.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do I need a council permit for a skip bin on the street in Australia?</summary>
+            <p>If the bin sits entirely on your private property (driveway, yard), no permit is needed in most cases. If the bin needs to be placed on a public road, footpath or council verge, you will typically need a temporary road occupancy licence or permit from your local council. Requirements, fees and application processes vary widely between councils and states. Most skip hire companies can arrange or advise on permits for you — ask when booking. Allow several days lead time as permit approval is not always immediate.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How much does skip bin hire cost in Australia?</summary>
+            <p>Typical prices for a 7-day hire in a capital city: 2 m³ — $200–$350; 3 m³ — $280–$420; 4 m³ — $330–$500; 6 m³ — $420–$650; 8 m³ — $500–$800; 10 m³ — $600–$950. Heavy waste bins cost more per m³ because of lower capacity and higher disposal costs. Prices vary significantly by location (regional areas cost more), waste type (mixed waste vs. clean fill), time of year, and individual suppliers. Getting 2–3 quotes from local operators is strongly recommended. Online aggregator platforms like Easyskips and 1800 Rubbish can help you compare prices quickly.</p>
+          </details>
+        </section>
+
+        <section class="related-calcs">
+          <h3>Related calculators</h3>
+          <ul class="related-list">
+            <li><a href="/concrete/slab-calculator">Concrete slab calculator</a></li>
+            <li><a href="/concrete/footing-calculator">Footing calculator</a></li>
+            <li><a href="/landscaping/paving-calculator">Paving calculator</a></li>
+            <li><a href="/carpentry/deck-calculator">Deck materials calculator</a></li>
+          </ul>
+        </section>
+
+      </div>
+    </main>
+
+    <aside class="ad-gutter-right" aria-hidden="true">
+      <div class="ad-gutter-sticky">
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+
+  
+
+  <script>
+    var JOBS = {
+      bathroom: {
+        label: 'Bathroom renovation',
+        size: 3,
+        binName: 'Small skip',
+        sizeNote: 'A standard bathroom gut-out — tiles, vanity, bath, toilet, plasterboard and timber framing — fits comfortably in a 3 m³ skip. Upgrade to 4 m³ if removing a large ensuite or doing structural work.',
+        weightRange: '600 – 1,500 kg',
+        weightLimit: '~1 tonne per m³ (standard bin)',
+        isHeavy: false,
+        heavyNote: 'A standard skip bin is suitable for most bathroom jobs. If you are removing floor-to-ceiling tiles throughout, consider a separate 2 m³ heavy waste bin for the tiles — mixing heavy tiles with light timber and plasterboard can push a standard bin over its weight limit.',
+        fits: ['Floor and wall tiles', 'Vanity, toilet and bath', 'Shower screen', 'Timber framing and battens', 'Plasterboard / Gyprock', 'Copper pipe and fittings', 'Insulation batts', 'Old flooring'],
+        noFits: ['Asbestos sheeting (pre-1987 homes)', 'Chemical cleaners or solvents', 'Paint tins with liquid paint', 'Mercury-containing items', 'E-waste (light fittings with special lamps)'],
+        alsoConsider: 'Homes built before 1987 may have asbestos in floor tiles, wall sheeting and pipe lagging. Test before you demo — licensed asbestos removal is required.',
+        tips: [
+          'Stack flat items (plasterboard, tiles) in the base of the bin to maximise space.',
+          'Break apart the vanity carcass and bath to reduce air pockets.',
+          'Separate tiles into a heavy waste bin to avoid overloading — your skip hire company can often arrange both.',
+          'Take tapware and copper pipe to a metal recycler — you may be paid for it.',
+          'A 2 m³ mini skip is sufficient if you are only replacing fittings without stripping walls or floors.'
+        ]
+      },
+
+      kitchen: {
+        label: 'Kitchen renovation',
+        size: 4,
+        binName: 'Medium skip',
+        sizeNote: 'A full kitchen strip-out — cabinets, benchtop, tiles, flooring and appliances — typically fits in a 4 m³ skip. If you have a stone benchtop, large appliances, or are also demolishing a wall, step up to 6 m³.',
+        weightRange: '800 – 2,500 kg',
+        weightLimit: '~1 tonne per m³ (standard bin)',
+        isHeavy: false,
+        heavyNote: 'A standard skip bin suits most kitchen renovations. Note that a stone benchtop (granite, marble, engineered stone) is extremely heavy — a typical 3 m × 600 mm benchtop weighs 150–250 kg on its own. If removing stone, a separate heavy waste bin or direct recycling with a stone supplier is recommended.',
+        fits: ['Kitchen cabinets (flat-packed)', 'Laminate benchtops', 'Tiles and splashbacks', 'Timber and plasterboard', 'Old vinyl or tile flooring', 'Rangehood, dishwasher, oven'],
+        noFits: ['Fridges / freezers (gas refrigerant — book separate collection)', 'Gas appliances connected to gas (disconnect first)', 'Stone benchtops (heavy — see note below)', 'Asbestos backing sheets (pre-1987)', 'Liquids (old oils, cleaning products)'],
+        alsoConsider: 'Stone benchtops (granite, marble, engineered stone) are best diverted to a stone recycler rather than land-filled — some will take them free of charge. Call a local stonemason or stone supplier.',
+        tips: [
+          'Flat-pack cabinets before throwing them in — they take up 3–4× less space disassembled.',
+          'Donate functional appliances (oven, dishwasher) to charitable organisations or sell on Marketplace.',
+          'Book a fridge / e-waste collection separately — most councils offer free pickup.',
+          'Strip cabinets from the wall before the bin arrives to use bin time efficiently.',
+          'If removing a wall, add a 6 m³ bin — the extra masonry and structural timber fills space quickly.'
+        ]
+      },
+
+      cleanout: {
+        label: 'General household cleanout',
+        size: 6,
+        binName: 'Large skip',
+        sizeNote: 'A whole-house cleanout of furniture, appliances, clothes, books and general household junk typically needs 6 m³. Large light items (mattresses, lounges, flat-pack furniture) take up a lot of space without much weight.',
+        weightRange: '400 – 1,800 kg',
+        weightLimit: '~1 tonne per m³ (standard bin)',
+        isHeavy: false,
+        heavyNote: 'A standard skip bin is the right choice for a household cleanout. General household items are relatively light, so you are unlikely to hit weight limits — volume is the limiting factor.',
+        fits: ['Furniture (sofas, beds, tables)', 'Whitegoods (see exceptions)', 'Clothing and soft furnishings', 'Books, magazines, toys', 'Small appliances', 'Boxes and packaging', 'General rubbish bags', 'Broken household items'],
+        noFits: ['Fridges and freezers (refrigerant gas — book separately)', 'Tyres', 'Mattresses (extra charge at many operators)', 'TVs and computers (e-waste)', 'Batteries', 'Liquids and chemicals', 'Asbestos (any building material in pre-1987 homes)'],
+        alsoConsider: 'Council hard rubbish collections (free once or twice per year) are a great complement to a skip bin. Book your council pickup around the same time to reduce bin size needed.',
+        tips: [
+          'Sell or donate reusable items (Marketplace, Gumtree, Vinnies, Salvos) before hiring the bin.',
+          'Book your local council hard rubbish collection at the same time — free for bulky items like furniture.',
+          'Take e-waste (TVs, computers, phones) to a council e-waste drop-off facility — it is free and keeps it out of landfill.',
+          'Break down furniture before throwing it in to reduce air pockets and fit more into the bin.',
+          'A 4 m³ bin may be sufficient for a 2-bedroom unit; increase to 8 m³ for a 4+ bedroom house.'
+        ]
+      },
+
+      garden: {
+        label: 'Garden cleanup',
+        size: 6,
+        binName: 'Large skip',
+        sizeNote: 'Green waste (prunings, branches, lawn clippings) is bulky and fills a bin quickly. A 6 m³ bin suits most residential garden cleanups. If removing significant soil, rocks or pavers, a heavy waste bin will be needed for those items separately.',
+        weightRange: '600 – 3,000 kg',
+        weightLimit: '~1 tonne per m³ (standard bin — light green waste only)',
+        isHeavy: false,
+        heavyNote: 'A standard bin is fine for light green waste (prunings, branches, mulch). If you are removing soil, rocks, pavers or fill dirt, these are heavy waste items and must go in a separate heavy waste bin — standard bins are not rated for soil weight at full volume.',
+        fits: ['Tree branches and prunings', 'Lawn clippings and garden waste', 'Old timber fencing', 'Mulch and leaf litter', 'Hedging and shrubs', 'Old garden furniture (light)'],
+        noFits: ['Soil and dirt (heavy waste bin required)', 'Rocks and boulders (heavy waste bin)', 'Old concrete paths and pavers (heavy waste bin)', 'Treated pine timber (check with operator)', 'Hazardous plants (e.g. Crofton Weed, some noxious weeds)', 'Asbestos fibro fencing'],
+        alsoConsider: 'Many councils accept green waste at their transfer stations for free or low cost. If you have mostly clean green waste (no soil or rocks), this is often cheaper than a skip bin.',
+        tips: [
+          'Cut branches into manageable lengths (under 1.5 m) — long unscut branches create large air gaps.',
+          'Feed smaller prunings through a mulcher — mulch is 3–5× more compact than whole branches.',
+          'Take soil and rocks to a council transfer station — often accepted as "clean fill" for free or a small fee.',
+          'Separate green waste from soil — some operators accept clean green waste for composting/mulching at lower cost.',
+          'Large established trees should be chipped on-site by an arborist rather than placed in a skip.'
+        ]
+      },
+
+      construction: {
+        label: 'Construction waste',
+        size: 8,
+        binName: 'Jumbo skip',
+        sizeNote: 'Construction waste is a mix of timber, plasterboard, metal, insulation, packaging and off-cuts. An 8 m³ bin suits a medium residential build or large renovation. Step up to 10 m³ for a full new build or major addition.',
+        weightRange: '1,000 – 3,500 kg',
+        weightLimit: '~1 tonne per m³ (standard bin)',
+        isHeavy: false,
+        heavyNote: 'A standard skip bin suits mixed construction waste (timber, plasterboard, insulation, metal). Separate any concrete formwork, masonry or bricks into a heavy waste bin — mixing dense materials with light construction waste can push the load over the legal road transport limit.',
+        fits: ['Timber framing, off-cuts and pallets', 'Plasterboard / Gyprock', 'Insulation batts and rolls', 'Steel and metal off-cuts', 'Packaging and cardboard', 'Plastic sheeting and wrapping', 'Old roofing iron (metal only)', 'Fibre cement sheeting'],
+        noFits: ['Concrete and masonry (heavy waste bin)', 'Asbestos materials', 'Tyres', 'Gas bottles', 'Liquid waste (resins, solvents)', 'E-waste'],
+        alsoConsider: 'Plasterboard can be recycled at some facilities. Check with your operator or a local recycler — diverting plasterboard reduces bin weight and may lower your disposal cost.',
+        tips: [
+          'Sort steel and metal off-cuts for free collection by a scrap metal dealer.',
+          'Plasterboard can be recycled at certain facilities — ask your skip company if they offer this.',
+          'Break down timber pallets and nesting structures flat to compact more into the bin.',
+          'Keep a 240L wheelie bin on site for paper, cardboard and soft plastics — diverts a surprising volume from the skip.',
+          'Order the skip bin before the job starts and position it close to the work area to reduce double-handling time.'
+        ]
+      },
+
+      tiles: {
+        label: 'Roof tiles',
+        size: 3,
+        binName: 'Heavy waste bin',
+        sizeNote: 'Roof tiles (terracotta and concrete) are extremely heavy — a full re-roof typically generates 40–60 kg of tiles per m² of roof. A heavy waste bin (2–3 m³) filled only to the brim is the correct approach. Never put roof tiles in a standard skip bin.',
+        weightRange: '2,000 – 8,000 kg (full re-roof)',
+        weightLimit: '~1.5–2 t limit (heavy waste bin — fill to rim only)',
+        isHeavy: true,
+        heavyNote: 'A dedicated heavy waste bin is required for roof tiles. Standard skip bins cannot be used — tiles will exceed the weight limit long before the bin is visually full. Heavy waste bins are typically filled to a lower height to comply with road transport weight limits. Most operators limit them to "flush" with the sides — never pile tiles above the rim. For a full re-roof, you will likely need 2–4 heavy waste bins depending on roof area.',
+        fits: ['Terracotta roof tiles', 'Concrete roof tiles', 'Ridge and hip capping', 'Valley iron and lead flashing (small amounts)'],
+        noFits: ['Timber battens (use a separate standard bin)', 'Sarking and underlay', 'Mixed light construction waste', 'Asbestos fibro roofing (licensed disposal required)', 'Anything above the bin rim'],
+        alsoConsider: 'Old terracotta tiles in good condition have heritage value — contact a salvage yard or Gumtree before hiring a bin. Second-hand terracotta tiles are in demand for matching period renovations.',
+        tips: [
+          'Fill heavy waste bins to the rim only — never pile tiles above the top.',
+          'For a typical 150 m² roof at 40 kg/m², estimate 6,000 kg of tiles across 3–4 heavy waste bins.',
+          'Keep timber battens in a separate standard bin — mixing wastes increases sorting costs.',
+          'Contact a tile salvage company first — good terracotta tiles can be sold, not just binned.',
+          'Work with your roofer to understand total tile volume before booking — bin companies can advise on number of bins needed.'
+        ]
+      },
+
+      concrete: {
+        label: 'Concrete & bricks',
+        size: 2,
+        binName: 'Heavy waste bin',
+        sizeNote: 'Concrete and bricks are among the densest common construction materials — 1 m³ of concrete weighs approximately 2,400 kg and 1 m³ of bricks approximately 1,600 kg. Use a 2 m³ heavy waste bin and fill it only half to two-thirds full to stay within road transport weight limits. Never use a standard skip bin for concrete or bricks.',
+        weightRange: '800 – 3,000 kg per 2 m³ heavy bin (at half fill)',
+        weightLimit: '~1–2 t limit (heavy waste bin — fill half)',
+        isHeavy: true,
+        heavyNote: 'A heavy waste bin is mandatory for concrete and bricks. The density of these materials means a standard skip bin would be dangerously over-weight before it is even 30% full. Fill a heavy waste bin only half to two-thirds full. Your skip company can advise on the specific weight limit for their bins. Multiple bins may be required for large quantities.',
+        fits: ['Broken concrete slabs and paths', 'Bricks and masonry', 'Pavers and kerbing', 'Concrete blocks and retaining wall blocks', 'Small amounts of reinforcing steel (reo)'],
+        noFits: ['Standard skip bins — do not use', 'Soil and topsoil (separate bin)', 'Mixed light waste', 'Above half-fill level', 'Asbestos-containing materials'],
+        alsoConsider: 'Concrete is valuable as recycled aggregate — many concrete recyclers will accept clean, uncontaminated concrete free of charge, or even pay a small fee. Check for a local concrete recycler before booking a bin.',
+        tips: [
+          'Fill heavy waste bins to half-full only — do not exceed this without confirming the weight limit with your operator.',
+          'Break large concrete slabs into manageable pieces (under ~30 kg) before loading.',
+          'Contact a concrete recycler first — clean concrete is often accepted free at transfer stations and recycling plants.',
+          'Never mix soil or other waste with concrete in a heavy waste bin — it makes recycling impossible and may incur surcharges.',
+          'Hire extra 2 m³ heavy bins rather than one large bin — multiple small heavy bins are the standard approach.'
+        ]
+      },
+
+      mixed: {
+        label: 'Mixed heavy waste',
+        size: 6,
+        binName: 'Large heavy waste bin',
+        sizeNote: 'Mixed heavy waste — a combination of tiles, bricks, concrete, soil and similar dense materials — requires a large heavy waste bin. A 6 m³ heavy waste bin filled to half is a typical recommendation. Separating heavy from light waste before loading will reduce the number of bins needed.',
+        weightRange: '1,500 – 5,000 kg',
+        weightLimit: '~1–1.5 t per m³ (heavy waste bin limit)',
+        isHeavy: true,
+        heavyNote: 'A heavy waste bin is required. Mixed heavy waste bins must not be filled above the rim, and many operators require them to be filled to no more than two-thirds full to stay within road transport weight limits. If you also have light waste (timber, plasterboard), use a separate standard skip bin for those materials.',
+        fits: ['Broken concrete and bricks', 'Roof tiles and pavers', 'Rocks and rubble', 'Soil and fill (limited)', 'Mixed demolition debris (heavy fraction)'],
+        noFits: ['Above the bin fill level', 'Light waste mixed in (wastes capacity)', 'Asbestos materials', 'Gas bottles, tyres, liquids', 'E-waste'],
+        alsoConsider: 'If you can separate materials, a dedicated concrete bin + a separate green waste or general bin is usually more cost-effective than one large mixed heavy waste bin.',
+        tips: [
+          'Separate heavy from light waste — mixing waste types reduces the useful capacity of both bins.',
+          'Place the heaviest items (concrete blocks, pavers) at the base and build up with lighter materials.',
+          'Heavy waste bins have a tonne-per-m³ weight limit — get the exact limit from your operator and track what you load.',
+          'Recycling facilities often accept separated materials at lower cost than mixed demolition waste.',
+          'Book a second standard bin for timber, plasterboard and other light demolition materials.'
+        ]
+      }
+    };
+
+    var BIN_NAMES = {
+      2:  'Mini skip (2 m³)',
+      3:  'Small skip (3 m³)',
+      4:  'Medium skip (4 m³)',
+      6:  'Large skip (6 m³)',
+      8:  'Jumbo skip (8 m³)',
+      10: 'Walk-in skip (10 m³)',
+      12: 'Large skip (12 m³)'
+    };
+
+    function setList(elId, items) {
+      var el = document.getElementById(elId);
+      el.innerHTML = '';
+      items.forEach(function(item) {
+        var li = document.createElement('li');
+        li.textContent = item;
+        el.appendChild(li);
+      });
+    }
+
+    function calcSkipBin() {
+      var selected = document.querySelector('input[name="job-type"]:checked');
+      if (!selected) {
+        alert('Please select a job type.');
+        return;
+      }
+
+      var job = JOBS[selected.value];
+
+      document.getElementById('res-job-label').textContent = 'Recommendation — ' + job.label;
+      document.getElementById('res-size').textContent      = job.size;
+      document.getElementById('res-bin-name').textContent  = job.binName + ' — ' + job.size + ' m³';
+      document.getElementById('res-size-note').textContent = job.sizeNote;
+
+      document.getElementById('res-weight').textContent       = job.weightRange;
+      document.getElementById('res-weight-limit').textContent = job.weightLimit;
+
+      var heavyAlert = document.getElementById('heavy-alert');
+      var heavyOk    = document.getElementById('heavy-ok');
+      if (job.isHeavy) {
+        document.getElementById('heavy-alert-body').textContent = job.heavyNote;
+        heavyAlert.classList.add('visible');
+        heavyOk.classList.remove('visible');
+      } else {
+        document.getElementById('heavy-ok-body').textContent = job.heavyNote;
+        heavyOk.classList.add('visible');
+        heavyAlert.classList.remove('visible');
+      }
+
+      setList('res-fits',    job.fits);
+      setList('res-no-fits', job.noFits);
+      setList('res-tips',    job.tips);
+
+      var alsoEl   = document.getElementById('also-consider');
+      var alsoText = document.getElementById('also-consider-text');
+      if (job.alsoConsider) {
+        alsoText.textContent = job.alsoConsider;
+        alsoEl.classList.add('visible');
+      } else {
+        alsoEl.classList.remove('visible');
+      }
+
+      var wrap = document.getElementById('result-wrap');
+      wrap.classList.add('visible');
+      wrap.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  </script>
+
+
+    <footer class="site-footer">
+    <div class="footer-wide">
+      <div class="footer-top-row">
+        <div class="footer-brand">
+          <a href="/" class="footer-brand-link">Site<span class="footer-accent">Calc</span></a>
+          <p class="footer-tagline">Free Australian trade calculators &mdash; metric, accurate, no signup.</p>
+          <p class="footer-copy">&copy; 2026 SiteCalc.com.au &mdash; Last updated: May 2026</p>
+        </div>
+        <nav class="footer-nav" aria-label="All calculators">
+          <div class="footer-col">
+            <p class="footer-col-head">Concrete</p>
+            <ul>
+              <li><a href="/concrete/slab-calculator">Slab Calculator</a></li>
+              <li><a href="/concrete/bags-calculator">Bags Calculator</a></li>
+              <li><a href="/concrete/footing-calculator">Footing Calculator</a></li>
+              <li><a href="/concrete/rebar-calculator">Rebar Calculator</a></li>
+              <li><a href="/concrete/shed-slab-calculator">Shed Slab Calculator</a></li>
+              <li><a href="/concrete/driveway-calculator">Driveway Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Painting</p>
+            <ul>
+              <li><a href="/painting/paint-coverage-calculator">Paint Coverage</a></li>
+              <li><a href="/painting/room-paint-calculator">Room Paint</a></li>
+              <li><a href="/painting/exterior-paint-calculator">Exterior Paint</a></li>
+              <li><a href="/painting/wall-paint-calculator">Wall Paint</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Tiling</p>
+            <ul>
+              <li><a href="/tiling/tile-calculator">Tile Calculator</a></li>
+              <li><a href="/tiling/grout-calculator">Grout Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Carpentry</p>
+            <ul>
+              <li><a href="/carpentry/deck-calculator">Deck Calculator</a></li>
+              <li><a href="/carpentry/fence-paling-calculator">Fence Paling</a></li>
+              <li><a href="/carpentry/stair-calculator">Stair Calculator</a></li>
+              <li><a href="/carpentry/timber-calculator">Timber Calculator</a></li>
+              <li><a href="/carpentry/roof-pitch-calculator">Roof Pitch</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Landscaping</p>
+            <ul>
+              <li><a href="/landscaping/paving-calculator">Paving Calculator</a></li>
+              <li><a href="/landscaping/retaining-wall-calculator">Retaining Wall</a></li>
+              <li><a href="/landscaping/mulch-calculator">Mulch Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Electrical</p>
+            <ul>
+              <li><a href="/electrical/voltage-drop-calculator">Voltage Drop</a></li>
+              <li><a href="/electrical/solar-calculator">Solar Panel</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Plumbing</p>
+            <ul>
+              <li><a href="/plumbing/drain-fall-calculator">Drain Fall</a></li>
+              <li><a href="/plumbing/hot-water-calculator">Hot Water</a></li>
+              <li><a href="/plumbing/rainwater-tank-calculator">Rainwater Tank</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">General</p>
+            <ul>
+              <li><a href="/general/skip-bin-calculator">Skip Bin</a></li>
+              <li><a href="/general/paint-cost-calculator">Paint Cost</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/privacy-policy">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

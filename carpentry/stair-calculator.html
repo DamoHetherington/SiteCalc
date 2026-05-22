@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-E1KDB8V1SD"></script><script>  window.dataLayer = window.dataLayer || [];  function gtag(){dataLayer.push(arguments);}  gtag('js', new Date());  gtag('config', 'G-E1KDB8V1SD');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stair Calculator Australia — NCC Rise &amp; Going Compliance | SiteCalc</title>
+  <meta name="description" content="Calculate stair risers, treads, total run and NCC compliance for any Australian staircase. Max 190 mm rise, min 240 mm going per NCC. Free, metric stair calculator.">
+  <meta name="robots" content="index, follow">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3875893401590363" crossorigin="anonymous"></script>
+  <link rel="canonical" href="https://sitecalc.com.au/carpentry/stair-calculator">
+  <link rel="stylesheet" href="../css/main.css">
+  <style>
+    .compliance-pass {
+      background: #f0fdf4;
+      border: 2px solid #16a34a;
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin-top: 1.25rem;
+      display: none;
+    }
+    .compliance-pass.visible { display: block; }
+    .compliance-pass-title {
+      font-weight: 700;
+      color: #15803d;
+      font-size: 0.9rem;
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .compliance-fail {
+      background: #fff1f2;
+      border: 2px solid #e11d48;
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin-top: 1.25rem;
+      display: none;
+    }
+    .compliance-fail.visible { display: block; }
+    .compliance-fail-title {
+      font-weight: 700;
+      color: #be123c;
+      font-size: 0.9rem;
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .compliance-list {
+      list-style: none;
+      padding: 0;
+      margin: 0.25rem 0 0;
+      font-size: 0.875rem;
+    }
+    .compliance-list li {
+      padding: 0.25rem 0;
+      color: #374151;
+    }
+    .compliance-list .pass-item { color: #15803d; }
+    .compliance-list .fail-item { color: #be123c; font-weight: 600; }
+
+    .ncc-badge {
+      display: inline-block;
+      background: #1e3a5f;
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      text-transform: uppercase;
+      vertical-align: middle;
+      margin-left: 0.4rem;
+    }
+    .result-section-heading {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #64748b;
+      margin: 1rem 0 0.5rem;
+    }
+    .result-section-heading:first-child { margin-top: 0; }
+  </style>
+</head>
+<body>
+
+  <div class="au-topbar">&#x1F1E6;&#x1F1FA; Built for Australian tradies &#8212; metric units, NCC standards</div>
+
+  <!-- GDN 320x50 mobile top -->
+  <div class="ad-mobile-top-wrap" aria-hidden="true">
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <!-- GDN 728x90 leaderboard top (tablet/desktop) -->
+  <div class="ad-leaderboard-wrap" aria-hidden="true">
+    <!-- GDN 728x90 leaderboard top -->
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <header>
+    <nav class="site-nav" aria-label="Main navigation">
+      <div class="nav-inner">
+        <a href="/" class="nav-logo">Site<span class="accent">Calc</span></a>
+        <button class="nav-hamburger" aria-label="Open navigation" onclick="this.closest('.site-nav').classList.toggle('open')">&#8801;</button>
+        <ul class="nav-links">
+          <li><a href="/concrete/slab-calculator">Concrete</a></li>
+          <li><a href="/painting/paint-coverage-calculator">Painting</a></li>
+          <li><a href="/tiling/tile-calculator">Tiling</a></li>
+          <li><a href="/carpentry/deck-calculator" class="active">Carpentry</a></li>
+          <li><a href="/electrical/voltage-drop-calculator">Electrical</a></li>
+          <li><a href="/plumbing/drain-fall-calculator">Plumbing</a></li>
+          <li><a href="/landscaping/paving-calculator">Landscaping</a></li>
+          <li><a href="/general/skip-bin-calculator">General</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <div class="page-outer">
+
+    <!-- GDN 300x250 left gutter (desktop only) -->
+    <aside class="ad-gutter-left" aria-hidden="true">
+      <div class="ad-gutter-sticky">
+        <div class="ad-gutter-item">
+          <!-- GDN 300x250 left gutter top -->
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <!-- GDN 300x250 left gutter bottom -->
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <div class="main-content">
+
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span class="breadcrumb-sep" aria-hidden="true">›</span>
+          <a href="/carpentry/deck-calculator">Carpentry</a>
+          <span class="breadcrumb-sep" aria-hidden="true">›</span>
+          <span>Stair Calculator</span>
+        </nav>
+
+        <h1>Stair Calculator Australia — Rise, Going &amp; NCC Compliance<span class="ncc-badge">NCC</span></h1>
+
+        <div class="calc-card">
+          <h2>Stair dimensions</h2>
+
+          <div class="form-group">
+            <label for="total-rise">Total rise — floor to floor (mm)</label>
+            <input type="number" id="total-rise" min="100" max="5000" step="1" placeholder="e.g. 2700" inputmode="numeric">
+            <p class="form-hint">Measure vertically from finished floor level to finished floor level.</p>
+          </div>
+
+          <div class="form-group">
+            <label for="going-pref">Preferred going (tread depth) (mm)</label>
+            <input type="number" id="going-pref" min="240" max="450" step="1" placeholder="e.g. 280" value="280" inputmode="numeric">
+            <p class="form-hint">NCC minimum: 240 mm &nbsp;·&nbsp; Comfortable residential: 270–320 mm</p>
+          </div>
+
+          <div class="form-group">
+            <label for="stair-width">Stair width (mm)</label>
+            <input type="number" id="stair-width" min="600" max="3000" step="10" placeholder="e.g. 900" value="900" inputmode="numeric">
+            <p class="form-hint">NCC minimum for a private stair: 600 mm &nbsp;·&nbsp; Comfortable: 900–1000 mm</p>
+          </div>
+
+          <div class="form-group">
+            <label for="tread-thickness">Tread (nosing) thickness (mm)</label>
+            <input type="number" id="tread-thickness" min="19" max="75" step="1" value="32" inputmode="numeric">
+            <p class="form-hint">Typical: 19 mm (DAR pine), 32 mm (hardwood), 42 mm (feature hardwood)</p>
+          </div>
+
+          <div class="calc-btn-wrap">
+            <button class="calc-btn" onclick="calculate()">Calculate Stairs</button>
+          </div>
+        </div>
+
+        <!-- GDN 320x50 mobile — between inputs and result -->
+        <div class="ad-mobile-mid" aria-hidden="true">
+          <!-- GDN 320x50 mobile mid -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- Result output -->
+        <div class="result-wrap" id="result" aria-live="polite" aria-atomic="true">
+          <p class="result-tag">Stair layout</p>
+          <div class="result-primary" id="res-risers"></div>
+          <p class="result-secondary" id="res-summary"></p>
+
+          <div class="result-breakdown">
+            <p class="result-section-heading">Dimensions per step</p>
+            <div class="result-row">
+              <span class="result-row-label">Actual riser height</span>
+              <span class="result-row-value" id="res-riser-h"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Going (tread depth)</span>
+              <span class="result-row-value" id="res-going"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">2R + G comfort check</span>
+              <span class="result-row-value" id="res-comfort"></span>
+            </div>
+
+            <p class="result-section-heading">Overall stair geometry</p>
+            <div class="result-row">
+              <span class="result-row-label">Total run (horizontal)</span>
+              <span class="result-row-value" id="res-total-run"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Stringer length (approx.)</span>
+              <span class="result-row-value" id="res-stringer"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Pitch angle</span>
+              <span class="result-row-value" id="res-pitch"></span>
+            </div>
+
+            <p class="result-section-heading">Timber required</p>
+            <div class="result-row">
+              <span class="result-row-label">Treads to cut</span>
+              <span class="result-row-value" id="res-treads"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Risers to cut (if closed)</span>
+              <span class="result-row-value" id="res-risers-count"></span>
+            </div>
+          </div>
+
+          <!-- NCC Compliance panel -->
+          <div class="compliance-pass" id="comp-pass">
+            <p class="compliance-pass-title">&#x2713; NCC Compliant</p>
+            <ul class="compliance-list" id="comp-pass-list"></ul>
+          </div>
+
+          <div class="compliance-fail" id="comp-fail">
+            <p class="compliance-fail-title">&#x26A0; NCC Issues Found</p>
+            <ul class="compliance-list" id="comp-fail-list"></ul>
+          </div>
+        </div>
+
+        <!-- GDN 300x250 mobile — below result -->
+        <div class="ad-mobile-result" aria-hidden="true">
+          <!-- GDN 300x250 mobile result -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="6753329388"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- GDN 300x250 inline below result (tablet/desktop) -->
+        <div class="ad-inline-result" aria-hidden="true">
+          <!-- GDN 300x250 inline result -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="6753329388"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- GDN 728x90 leaderboard mid — between calculator and FAQ (tablet/desktop) -->
+        <div class="ad-leaderboard-mid" aria-hidden="true">
+          <!-- GDN 728x90 leaderboard mid -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- GDN 320x50 mobile — between calculator and FAQ -->
+        <div class="ad-mobile-faq" aria-hidden="true">
+          <!-- GDN 320x50 mobile faq -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <div class="explainer">
+          <p>This Australian stair calculator works out the number of risers, actual riser height, going (tread depth), total run, stringer length, and pitch angle for any staircase. It performs a live NCC (National Construction Code) compliance check against the key dimensional limits for private residential stairs: maximum riser height 190 mm, minimum going 240 mm, minimum stair width 600 mm, and the 2R+G comfort formula (target range 550–700 mm). The calculator divides your total rise evenly across the minimum number of steps required to stay within the 190 mm riser limit, then reports the actual riser height and flags any non-compliance clearly.</p>
+        </div>
+
+        <section class="faq-section" aria-labelledby="faq-heading">
+          <h2 id="faq-heading">Frequently Asked Questions</h2>
+
+          <div class="faq-item">
+            <p class="faq-q">What is the maximum riser height for stairs in Australia under the NCC?</p>
+            <p class="faq-a">The National Construction Code (NCC) Volume 2, Part 3.9.1 sets the maximum riser height for a private stairway (in a house) at 190 mm. The minimum riser height is 115 mm. These limits apply to all habitable building work in Australia. Commercial stairs (NCC Volume 1) follow similar but slightly different limits under AS 1657.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">What is the minimum going (tread depth) for stairs in Australia?</p>
+            <p class="faq-a">The NCC specifies a minimum going of 240 mm for private residential stairs. The going is measured horizontally from the front edge (nosing) of one tread to the front edge of the next. A going of 270–300 mm is considered comfortable for most adults. Shallower goings force you to descend side-on and increase the risk of falls.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">What is the 2R+G stair comfort formula?</p>
+            <p class="faq-a">The 2R+G formula — where R is the riser height and G is the going in millimetres — is an ergonomic guideline for comfortable stair proportions. A result between 550 mm and 700 mm is considered comfortable, with 600–650 mm being ideal. This formula originated in 17th-century French stair design and is widely referenced by Australian stair builders, although the NCC does not mandate a specific 2R+G value.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">How do I measure total rise for a staircase?</p>
+            <p class="faq-a">Total rise is the vertical distance from finished floor level at the bottom of the stairs to finished floor level at the top. Measure this after floor finishes (tiles, floorboards, carpet) are in place, or calculate finished heights from your structural drawings. Getting this measurement wrong by even 5–10 mm results in inconsistent riser heights, which is a tripping hazard and an NCC non-compliance.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">Do stairs require a handrail in Australia?</p>
+            <p class="faq-a">Under NCC Volume 2, a handrail is required on any stairway with 2 or more risers in a residential building. The handrail must be between 865 mm and 1000 mm above the nosing of each tread, and must be continuous from the top to the bottom riser. Balustrades are required where the floor level is more than 1 m above ground or the floor below.</p>
+          </div>
+
+        </section>
+
+        <section class="related-section" aria-labelledby="related-heading">
+          <h2 id="related-heading">Related Calculators</h2>
+          <div class="related-grid">
+            <a class="related-link" href="/carpentry/deck-calculator">Deck Calculator</a>
+            <a class="related-link" href="/carpentry/roof-pitch-calculator">Roof Pitch Calculator</a>
+            <a class="related-link" href="/carpentry/timber-calculator">Timber Calculator</a>
+            <a class="related-link" href="/concrete/slab-calculator">Concrete Slab Calculator</a>
+          </div>
+        </section>
+
+      </div><!-- /.main-content -->
+    </main>
+
+    <!-- GDN 300x250 right gutter (desktop only) -->
+    <aside class="ad-gutter-right" aria-hidden="true">
+      <div class="ad-gutter-sticky">
+        <div class="ad-gutter-item">
+          <!-- GDN 300x250 right gutter top -->
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <!-- GDN 300x250 right gutter bottom -->
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+      </div>
+    </aside>
+
+  </div><!-- /.page-outer -->
+
+  <!-- GDN 728x90 leaderboard bottom (tablet/desktop) -->
+  <div class="ad-leaderboard-wrap" style="margin-top:0.5rem;" aria-hidden="true">
+    <!-- GDN 728x90 leaderboard bottom -->
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <!-- GDN 320x50 mobile bottom -->
+  <div class="ad-mobile-bottom-wrap" aria-hidden="true">
+    <!-- GDN 320x50 mobile bottom -->
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+    <footer class="site-footer">
+    <div class="footer-wide">
+      <div class="footer-top-row">
+        <div class="footer-brand">
+          <a href="/" class="footer-brand-link">Site<span class="footer-accent">Calc</span></a>
+          <p class="footer-tagline">Free Australian trade calculators &mdash; metric, accurate, no signup.</p>
+          <p class="footer-copy">&copy; 2026 SiteCalc.com.au &mdash; Last updated: May 2026</p>
+        </div>
+        <nav class="footer-nav" aria-label="All calculators">
+          <div class="footer-col">
+            <p class="footer-col-head">Concrete</p>
+            <ul>
+              <li><a href="/concrete/slab-calculator">Slab Calculator</a></li>
+              <li><a href="/concrete/bags-calculator">Bags Calculator</a></li>
+              <li><a href="/concrete/footing-calculator">Footing Calculator</a></li>
+              <li><a href="/concrete/rebar-calculator">Rebar Calculator</a></li>
+              <li><a href="/concrete/shed-slab-calculator">Shed Slab Calculator</a></li>
+              <li><a href="/concrete/driveway-calculator">Driveway Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Painting</p>
+            <ul>
+              <li><a href="/painting/paint-coverage-calculator">Paint Coverage</a></li>
+              <li><a href="/painting/room-paint-calculator">Room Paint</a></li>
+              <li><a href="/painting/exterior-paint-calculator">Exterior Paint</a></li>
+              <li><a href="/painting/wall-paint-calculator">Wall Paint</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Tiling</p>
+            <ul>
+              <li><a href="/tiling/tile-calculator">Tile Calculator</a></li>
+              <li><a href="/tiling/grout-calculator">Grout Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Carpentry</p>
+            <ul>
+              <li><a href="/carpentry/deck-calculator">Deck Calculator</a></li>
+              <li><a href="/carpentry/fence-paling-calculator">Fence Paling</a></li>
+              <li><a href="/carpentry/stair-calculator">Stair Calculator</a></li>
+              <li><a href="/carpentry/timber-calculator">Timber Calculator</a></li>
+              <li><a href="/carpentry/roof-pitch-calculator">Roof Pitch</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Landscaping</p>
+            <ul>
+              <li><a href="/landscaping/paving-calculator">Paving Calculator</a></li>
+              <li><a href="/landscaping/retaining-wall-calculator">Retaining Wall</a></li>
+              <li><a href="/landscaping/mulch-calculator">Mulch Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Electrical</p>
+            <ul>
+              <li><a href="/electrical/voltage-drop-calculator">Voltage Drop</a></li>
+              <li><a href="/electrical/solar-calculator">Solar Panel</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Plumbing</p>
+            <ul>
+              <li><a href="/plumbing/drain-fall-calculator">Drain Fall</a></li>
+              <li><a href="/plumbing/hot-water-calculator">Hot Water</a></li>
+              <li><a href="/plumbing/rainwater-tank-calculator">Rainwater Tank</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">General</p>
+            <ul>
+              <li><a href="/general/skip-bin-calculator">Skip Bin</a></li>
+              <li><a href="/general/paint-cost-calculator">Paint Cost</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/privacy-policy">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /* NCC Volume 2 Part 3.9.1 — private stair limits */
+    var NCC_RISE_MAX   = 190;  /* mm */
+    var NCC_RISE_MIN   = 115;  /* mm */
+    var NCC_GOING_MIN  = 240;  /* mm */
+    var NCC_WIDTH_MIN  = 600;  /* mm */
+    var COMFORT_MIN    = 550;  /* mm  2R+G */
+    var COMFORT_MAX    = 700;  /* mm  2R+G */
+
+    function calculate() {
+      var totalRise  = parseFloat(document.getElementById('total-rise').value);
+      var goingPref  = parseFloat(document.getElementById('going-pref').value);
+      var stairW     = parseFloat(document.getElementById('stair-width').value);
+      var treadThick = parseFloat(document.getElementById('tread-thickness').value);
+
+      if (isNaN(totalRise) || totalRise <= 0) {
+        alert('Please enter the total rise (floor to floor) in millimetres.');
+        return;
+      }
+      if (isNaN(goingPref) || goingPref < NCC_GOING_MIN) {
+        alert('Going must be at least ' + NCC_GOING_MIN + ' mm (NCC minimum).');
+        return;
+      }
+
+      /* Number of risers = minimum needed to keep riser ≤ 190 mm */
+      var numRisers = Math.ceil(totalRise / NCC_RISE_MAX);
+      var riserH    = totalRise / numRisers;          /* actual riser height, mm */
+
+      /* Geometry */
+      var going      = goingPref;                     /* tread depth, mm */
+      var numTreads  = numRisers - 1;                 /* treads = risers - 1 */
+      var totalRun   = numTreads * going;             /* total horizontal run, mm */
+      var stringerL  = Math.sqrt(
+        (totalRun / 1000) * (totalRun / 1000) +
+        (totalRise / 1000) * (totalRise / 1000)
+      );                                              /* stringer length, m */
+      var pitchDeg   = Math.atan(totalRise / totalRun) * (180 / Math.PI);
+
+      /* 2R+G comfort formula */
+      var twoRplusG  = 2 * riserH + going;
+
+      /* ── POPULATE RESULT ── */
+      document.getElementById('res-risers').innerHTML =
+        numRisers + ' <span class="result-unit">risers</span>';
+
+      document.getElementById('res-summary').textContent =
+        totalRise + ' mm total rise \xB7 ' +
+        numRisers + ' risers \xB7 ' +
+        numTreads + ' treads';
+
+      document.getElementById('res-riser-h').textContent =
+        riserH.toFixed(1) + ' mm';
+
+      document.getElementById('res-going').textContent =
+        going.toFixed(0) + ' mm';
+
+      document.getElementById('res-comfort').textContent =
+        twoRplusG.toFixed(0) + ' mm ' +
+        (twoRplusG >= COMFORT_MIN && twoRplusG <= COMFORT_MAX
+          ? '(comfortable)'
+          : twoRplusG < COMFORT_MIN ? '(too steep)' : '(too shallow)');
+
+      document.getElementById('res-total-run').textContent =
+        (totalRun / 1000).toFixed(3) + ' m (' +
+        totalRun.toFixed(0) + ' mm)';
+
+      document.getElementById('res-stringer').textContent =
+        stringerL.toFixed(3) + ' m';
+
+      document.getElementById('res-pitch').textContent =
+        pitchDeg.toFixed(1) + '\xB0';
+
+      document.getElementById('res-treads').textContent =
+        numTreads + ' treads \xD7 ' +
+        going.toFixed(0) + ' mm going \xD7 ' +
+        (stairW || 900) + ' mm wide';
+
+      document.getElementById('res-risers-count').textContent =
+        numRisers + ' risers \xD7 ' +
+        riserH.toFixed(0) + ' mm \xD7 ' +
+        treadThick + ' mm thick';
+
+      /* ── NCC COMPLIANCE CHECK ── */
+      var issues = [];
+      var passes = [];
+
+      /* Rise max */
+      if (riserH > NCC_RISE_MAX) {
+        issues.push('Riser height ' + riserH.toFixed(1) + ' mm exceeds NCC maximum of ' + NCC_RISE_MAX + ' mm.');
+      } else {
+        passes.push('Riser height ' + riserH.toFixed(1) + ' mm ≤ ' + NCC_RISE_MAX + ' mm max ✓');
+      }
+
+      /* Rise min */
+      if (riserH < NCC_RISE_MIN) {
+        issues.push('Riser height ' + riserH.toFixed(1) + ' mm is below NCC minimum of ' + NCC_RISE_MIN + ' mm.');
+      } else if (riserH >= NCC_RISE_MIN) {
+        /* Already passed above, don't double-count */
+      }
+
+      /* Going min */
+      if (going < NCC_GOING_MIN) {
+        issues.push('Going ' + going + ' mm is below NCC minimum of ' + NCC_GOING_MIN + ' mm.');
+      } else {
+        passes.push('Going ' + going + ' mm ≥ ' + NCC_GOING_MIN + ' mm min ✓');
+      }
+
+      /* Width min */
+      if (!isNaN(stairW)) {
+        if (stairW < NCC_WIDTH_MIN) {
+          issues.push('Stair width ' + stairW + ' mm is below NCC minimum of ' + NCC_WIDTH_MIN + ' mm.');
+        } else {
+          passes.push('Width ' + stairW + ' mm ≥ ' + NCC_WIDTH_MIN + ' mm min ✓');
+        }
+      }
+
+      /* 2R+G comfort (not NCC mandatory, noted as advisory) */
+      if (twoRplusG < COMFORT_MIN || twoRplusG > COMFORT_MAX) {
+        issues.push('2R+G = ' + twoRplusG.toFixed(0) + ' mm is outside the comfortable 550–700 mm range (advisory only, not NCC mandatory).');
+      } else {
+        passes.push('2R+G = ' + twoRplusG.toFixed(0) + ' mm is within comfortable 550–700 mm range ✓');
+      }
+
+      var passEl = document.getElementById('comp-pass');
+      var failEl = document.getElementById('comp-fail');
+      var passListEl = document.getElementById('comp-pass-list');
+      var failListEl = document.getElementById('comp-fail-list');
+
+      if (issues.length === 0 || (issues.length === 1 && issues[0].indexOf('advisory') !== -1)) {
+        /* All mandatory checks passed */
+        passEl.classList.add('visible');
+        failEl.classList.remove('visible');
+        var allItems = passes.concat(issues);
+        passListEl.innerHTML = allItems.map(function (t) {
+          var cls = t.indexOf('✓') !== -1 ? 'pass-item' : 'fail-item';
+          return '<li class="' + cls + '">' + t + '</li>';
+        }).join('');
+      } else {
+        failEl.classList.add('visible');
+        passEl.classList.remove('visible');
+        var allItems2 = passes.concat(issues);
+        failListEl.innerHTML = allItems2.map(function (t) {
+          var cls = t.indexOf('✓') !== -1 ? 'pass-item' : 'fail-item';
+          return '<li class="' + cls + '">' + t + '</li>';
+        }).join('');
+      }
+
+      var resultEl = document.getElementById('result');
+      resultEl.classList.add('visible');
+      resultEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') calculate();
+    });
+  </script>
+
+</body>
+</html>

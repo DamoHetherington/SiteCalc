@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-E1KDB8V1SD"></script><script>  window.dataLayer = window.dataLayer || [];  function gtag(){dataLayer.push(arguments);}  gtag('js', new Date());  gtag('config', 'G-E1KDB8V1SD');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drain Fall Calculator Australia — AS/NZS 3500 Pipe Gradient | SiteCalc</title>
+  <meta name="description" content="Calculate drainage pipe fall, gradient and invert levels for Australian plumbing. AS/NZS 3500 minimum fall compliance check. Enter pipe length, diameter and fall ratio. Free, metric.">
+  <meta name="robots" content="index, follow">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3875893401590363" crossorigin="anonymous"></script>
+  <link rel="canonical" href="https://sitecalc.com.au/plumbing/drain-fall-calculator">
+  <link rel="stylesheet" href="../css/main.css">
+  <style>
+    .compliance-pass {
+      background: #f0fdf4; border: 2px solid #16a34a; border-radius: 10px;
+      padding: 1rem 1.25rem; margin-top: 1.25rem; display: none;
+    }
+    .compliance-pass.visible { display: block; }
+    .compliance-pass-title { font-weight: 700; color: #15803d; font-size: 0.9rem; margin-bottom: 0.35rem; }
+    .compliance-fail {
+      background: #fff1f2; border: 2px solid #e11d48; border-radius: 10px;
+      padding: 1rem 1.25rem; margin-top: 1.25rem; display: none;
+    }
+    .compliance-fail.visible { display: block; }
+    .compliance-fail-title { font-weight: 700; color: #be123c; font-size: 0.9rem; margin-bottom: 0.35rem; }
+    .compliance-body { font-size: 0.875rem; color: #374151; line-height: 1.6; }
+    .ncc-badge {
+      display: inline-block; background: #1e3a5f; color: #fff; font-size: 0.7rem;
+      font-weight: 700; letter-spacing: 0.5px; padding: 0.15rem 0.5rem;
+      border-radius: 4px; text-transform: uppercase; vertical-align: middle; margin-left: 0.4rem;
+    }
+    .result-section-heading {
+      font-size: 0.72rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.8px; color: #64748b; margin: 1rem 0 0.5rem;
+    }
+    .result-section-heading:first-child { margin-top: 0; }
+    .disclaimer-note {
+      background: #fffbeb; border: 1px solid #fde68a; border-radius: 8px;
+      padding: 0.9rem 1.1rem; font-size: 0.825rem; color: #78350f;
+      margin-top: 1.5rem; line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="au-topbar">&#x1F1E6;&#x1F1FA; Built for Australian tradies &#8212; metric units, NCC standards</div>
+
+  <!-- GDN 320x50 mobile top -->
+  <div class="ad-mobile-top-wrap" aria-hidden="true">
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <!-- GDN 728x90 leaderboard top (tablet/desktop) -->
+  <div class="ad-leaderboard-wrap" aria-hidden="true">
+    <!-- GDN 728x90 leaderboard top -->
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <header>
+    <nav class="site-nav" aria-label="Main navigation">
+      <div class="nav-inner">
+        <a href="/" class="nav-logo">Site<span class="accent">Calc</span></a>
+        <button class="nav-hamburger" aria-label="Open navigation" onclick="this.closest('.site-nav').classList.toggle('open')">&#8801;</button>
+        <ul class="nav-links">
+          <li><a href="/concrete/slab-calculator">Concrete</a></li>
+          <li><a href="/painting/paint-coverage-calculator">Painting</a></li>
+          <li><a href="/tiling/tile-calculator">Tiling</a></li>
+          <li><a href="/carpentry/deck-calculator">Carpentry</a></li>
+          <li><a href="/electrical/voltage-drop-calculator">Electrical</a></li>
+          <li><a href="/plumbing/drain-fall-calculator" class="active">Plumbing</a></li>
+          <li><a href="/landscaping/paving-calculator">Landscaping</a></li>
+          <li><a href="/general/skip-bin-calculator">General</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <div class="page-outer">
+
+    <!-- GDN 300x250 left gutter (desktop only) -->
+    <aside class="ad-gutter-left" aria-hidden="true">
+      <div class="ad-gutter-sticky">
+        <div class="ad-gutter-item">
+          <!-- GDN 300x250 left gutter top -->
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <!-- GDN 300x250 left gutter bottom -->
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <div class="main-content">
+
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span class="breadcrumb-sep" aria-hidden="true">›</span>
+          <span>Plumbing</span>
+          <span class="breadcrumb-sep" aria-hidden="true">›</span>
+          <span>Drain Fall Calculator</span>
+        </nav>
+
+        <h1>Drain Fall Calculator Australia — AS/NZS 3500 Pipe Gradient<span class="ncc-badge">AS/NZS 3500</span></h1>
+
+        <div class="calc-card">
+          <h2>Pipe details</h2>
+
+          <div class="form-group">
+            <label for="pipe-dia">Pipe diameter (DN)</label>
+            <select id="pipe-dia" onchange="updateMinFall()">
+              <option value="40">DN40 — 40 mm (hand basins, laundry)</option>
+              <option value="50">DN50 — 50 mm (showers, baths, floor waste)</option>
+              <option value="65">DN65 — 65 mm (combined fixture branch)</option>
+              <option value="80">DN80 — 80 mm (branch drain)</option>
+              <option value="100" selected>DN100 — 100 mm (standard sewer drain)</option>
+              <option value="150">DN150 — 150 mm (main sewer, large drain)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="calc-mode">What do you want to calculate?</label>
+            <select id="calc-mode" onchange="toggleCalcMode()">
+              <option value="fall">Total fall from pipe length &amp; gradient</option>
+              <option value="length">Pipe length from fall &amp; gradient</option>
+              <option value="gradient">Gradient from pipe length &amp; total fall</option>
+            </select>
+          </div>
+
+          <!-- Mode: calculate fall -->
+          <div id="mode-fall">
+            <div class="form-group">
+              <label for="pipe-length-f">Pipe length (m)</label>
+              <input type="number" id="pipe-length-f" min="0.1" step="0.1" placeholder="e.g. 12.5" inputmode="decimal">
+            </div>
+            <div class="form-group">
+              <label for="gradient-f">Gradient (1 in X)</label>
+              <input type="number" id="gradient-f" min="1" step="1" placeholder="e.g. 60" value="60" inputmode="numeric">
+              <p class="form-hint" id="min-fall-hint"></p>
+            </div>
+          </div>
+
+          <!-- Mode: calculate length -->
+          <div id="mode-length" style="display:none;">
+            <div class="form-group">
+              <label for="total-fall-l">Available fall (mm)</label>
+              <input type="number" id="total-fall-l" min="1" step="1" placeholder="e.g. 300" inputmode="numeric">
+            </div>
+            <div class="form-group">
+              <label for="gradient-l">Gradient (1 in X)</label>
+              <input type="number" id="gradient-l" min="1" step="1" placeholder="e.g. 60" value="60" inputmode="numeric">
+              <p class="form-hint" id="min-fall-hint-l"></p>
+            </div>
+          </div>
+
+          <!-- Mode: calculate gradient -->
+          <div id="mode-gradient" style="display:none;">
+            <div class="input-row">
+              <div class="form-group">
+                <label for="pipe-length-g">Pipe length (m)</label>
+                <input type="number" id="pipe-length-g" min="0.1" step="0.1" placeholder="e.g. 12.5" inputmode="decimal">
+              </div>
+              <div class="form-group">
+                <label for="total-fall-g">Total fall (mm)</label>
+                <input type="number" id="total-fall-g" min="1" step="1" placeholder="e.g. 200" inputmode="numeric">
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-btn-wrap">
+            <button class="calc-btn" onclick="calculate()">Calculate Drain Fall</button>
+          </div>
+        </div>
+
+        <!-- GDN 320x50 mobile — between inputs and result -->
+        <div class="ad-mobile-mid" aria-hidden="true">
+          <!-- GDN 320x50 mobile mid -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- Result output -->
+        <div class="result-wrap" id="result" aria-live="polite" aria-atomic="true">
+          <p class="result-tag">Drain fall result</p>
+          <div class="result-primary" id="res-primary"></div>
+          <p class="result-secondary" id="res-summary"></p>
+
+          <div class="result-breakdown">
+            <p class="result-section-heading">Fall details</p>
+            <div class="result-row">
+              <span class="result-row-label">Pipe diameter</span>
+              <span class="result-row-value" id="res-dia"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Pipe length</span>
+              <span class="result-row-value" id="res-length"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Gradient</span>
+              <span class="result-row-value" id="res-gradient"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Fall per metre</span>
+              <span class="result-row-value" id="res-fall-per-m"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Total fall</span>
+              <span class="result-row-value" id="res-total-fall"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">AS/NZS 3500 minimum gradient</span>
+              <span class="result-row-value" id="res-min-grad"></span>
+            </div>
+          </div>
+
+          <div class="compliance-pass" id="comp-pass">
+            <p class="compliance-pass-title">&#x2713; Compliant — AS/NZS 3500</p>
+            <p class="compliance-body" id="comp-pass-body"></p>
+          </div>
+          <div class="compliance-fail" id="comp-fail">
+            <p class="compliance-fail-title">&#x26A0; Below minimum fall — AS/NZS 3500</p>
+            <p class="compliance-body" id="comp-fail-body"></p>
+          </div>
+
+          <div class="disclaimer-note">
+            <strong>Plumbing work disclaimer:</strong> Drain installation in Australia must be carried out by a licensed plumber and comply with AS/NZS 3500.2 (Sanitary Plumbing and Drainage) and state plumbing regulations. This calculator is for estimation purposes only. Site conditions, fixture unit loading, and local authority requirements may impose additional constraints beyond minimum fall.
+          </div>
+        </div>
+
+        <!-- GDN 300x250 mobile — below result -->
+        <div class="ad-mobile-result" aria-hidden="true">
+          <!-- GDN 300x250 mobile result -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="6753329388"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- GDN 300x250 inline below result (tablet/desktop) -->
+        <div class="ad-inline-result" aria-hidden="true">
+          <!-- GDN 300x250 inline result -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="6753329388"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- GDN 728x90 leaderboard mid — between calculator and FAQ (tablet/desktop) -->
+        <div class="ad-leaderboard-mid" aria-hidden="true">
+          <!-- GDN 728x90 leaderboard mid -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- GDN 320x50 mobile — between calculator and FAQ -->
+        <div class="ad-mobile-faq" aria-hidden="true">
+          <!-- GDN 320x50 mobile faq -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <div class="explainer">
+          <p>This drain fall calculator works out total pipe fall, pipe length, or gradient for any drainage pipe to the requirements of AS/NZS 3500.2 (Sanitary Plumbing and Drainage). Fall is expressed as a ratio of 1 in X — meaning 1 mm of fall per X mm of horizontal run. The calculator performs a live compliance check against the AS/NZS 3500.2 minimum gradients: DN40–DN65 pipes require a minimum gradient of 1 in 40 (25 mm per metre); DN80 requires 1 in 60 (16.7 mm/m); DN100 requires 1 in 60; DN150 requires 1 in 150. Maximum gradients also apply — pipe flow becomes self-scouring and potentially non-compliant above 1 in 10.</p>
+        </div>
+
+        <section class="faq-section" aria-labelledby="faq-heading">
+          <h2 id="faq-heading">Frequently Asked Questions</h2>
+
+          <div class="faq-item">
+            <p class="faq-q">What is the minimum fall for a 100 mm drain in Australia?</p>
+            <p class="faq-a">AS/NZS 3500.2 specifies a minimum gradient of 1 in 60 for DN100 (100 mm) drainage pipes. This equals approximately 16.7 mm of fall per metre of horizontal run. A 10 m long DN100 drain must therefore fall at least 167 mm (16.7 cm) from inlet to outlet. Insufficient fall causes solids to settle in the pipe, leading to blockages.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">What does a 1 in 40 fall mean?</p>
+            <p class="faq-a">A 1 in 40 fall means 1 mm of vertical fall for every 40 mm of horizontal run, which is equivalent to 25 mm per metre (2.5 cm/m). This is the minimum gradient required for DN50 and DN65 waste pipes under AS/NZS 3500.2. To calculate total fall: multiply the pipe length in metres by 25 mm.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">Can a drain have too much fall?</p>
+            <p class="faq-a">Yes. Excessively steep drains — generally steeper than 1 in 10 — can cause the liquid to run faster than the solids, leaving waste deposits in the pipe. AS/NZS 3500.2 specifies maximum gradients as well as minimums. Above 1 in 10 (100 mm per metre), additional design measures are required. For most residential installations, 1 in 40 to 1 in 80 is the practical working range.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">What is an invert level in drainage?</p>
+            <p class="faq-a">The invert level is the elevation of the lowest internal surface of the pipe — the bottom of the inside of the pipe at a given point. Drainage design works from invert to invert, ensuring continuous fall from the fixture to the sewer connection or septic tank. The invert level at the outlet of any pipe is lower than at the inlet by the total fall over that pipe run.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">Who can install drainage in Australia?</p>
+            <p class="faq-a">Sanitary drainage work in Australia must be carried out by a licensed plumber and drainer. In most states, drainage work also requires a plumbing permit and inspection. Unlicensed drainage work is illegal and voids building insurance. Always engage a licensed plumber for any below-ground drain installation, alteration, or connection to the sewer.</p>
+          </div>
+
+        </section>
+
+        <section class="related-section" aria-labelledby="related-heading">
+          <h2 id="related-heading">Related Calculators</h2>
+          <div class="related-grid">
+            <a class="related-link" href="/plumbing/hot-water-calculator">Hot Water Calculator</a>
+            <a class="related-link" href="/electrical/voltage-drop-calculator">Voltage Drop Calculator</a>
+            <a class="related-link" href="/concrete/footing-calculator">Concrete Footing Calculator</a>
+            <a class="related-link" href="/concrete/slab-calculator">Concrete Slab Calculator</a>
+          </div>
+        </section>
+
+      </div><!-- /.main-content -->
+    </main>
+
+    <!-- GDN 300x250 right gutter (desktop only) -->
+    <aside class="ad-gutter-right" aria-hidden="true">
+      <div class="ad-gutter-sticky">
+        <div class="ad-gutter-item">
+          <!-- GDN 300x250 right gutter top -->
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <!-- GDN 300x250 right gutter bottom -->
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+      </div>
+    </aside>
+
+  </div><!-- /.page-outer -->
+
+  <!-- GDN 728x90 leaderboard bottom (tablet/desktop) -->
+  <div class="ad-leaderboard-wrap" style="margin-top:0.5rem;" aria-hidden="true">
+    <!-- GDN 728x90 leaderboard bottom -->
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <!-- GDN 320x50 mobile bottom -->
+  <div class="ad-mobile-bottom-wrap" aria-hidden="true">
+    <!-- GDN 320x50 mobile bottom -->
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+    <footer class="site-footer">
+    <div class="footer-wide">
+      <div class="footer-top-row">
+        <div class="footer-brand">
+          <a href="/" class="footer-brand-link">Site<span class="footer-accent">Calc</span></a>
+          <p class="footer-tagline">Free Australian trade calculators &mdash; metric, accurate, no signup.</p>
+          <p class="footer-copy">&copy; 2026 SiteCalc.com.au &mdash; Last updated: May 2026</p>
+        </div>
+        <nav class="footer-nav" aria-label="All calculators">
+          <div class="footer-col">
+            <p class="footer-col-head">Concrete</p>
+            <ul>
+              <li><a href="/concrete/slab-calculator">Slab Calculator</a></li>
+              <li><a href="/concrete/bags-calculator">Bags Calculator</a></li>
+              <li><a href="/concrete/footing-calculator">Footing Calculator</a></li>
+              <li><a href="/concrete/rebar-calculator">Rebar Calculator</a></li>
+              <li><a href="/concrete/shed-slab-calculator">Shed Slab Calculator</a></li>
+              <li><a href="/concrete/driveway-calculator">Driveway Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Painting</p>
+            <ul>
+              <li><a href="/painting/paint-coverage-calculator">Paint Coverage</a></li>
+              <li><a href="/painting/room-paint-calculator">Room Paint</a></li>
+              <li><a href="/painting/exterior-paint-calculator">Exterior Paint</a></li>
+              <li><a href="/painting/wall-paint-calculator">Wall Paint</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Tiling</p>
+            <ul>
+              <li><a href="/tiling/tile-calculator">Tile Calculator</a></li>
+              <li><a href="/tiling/grout-calculator">Grout Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Carpentry</p>
+            <ul>
+              <li><a href="/carpentry/deck-calculator">Deck Calculator</a></li>
+              <li><a href="/carpentry/fence-paling-calculator">Fence Paling</a></li>
+              <li><a href="/carpentry/stair-calculator">Stair Calculator</a></li>
+              <li><a href="/carpentry/timber-calculator">Timber Calculator</a></li>
+              <li><a href="/carpentry/roof-pitch-calculator">Roof Pitch</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Landscaping</p>
+            <ul>
+              <li><a href="/landscaping/paving-calculator">Paving Calculator</a></li>
+              <li><a href="/landscaping/retaining-wall-calculator">Retaining Wall</a></li>
+              <li><a href="/landscaping/mulch-calculator">Mulch Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Electrical</p>
+            <ul>
+              <li><a href="/electrical/voltage-drop-calculator">Voltage Drop</a></li>
+              <li><a href="/electrical/solar-calculator">Solar Panel</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Plumbing</p>
+            <ul>
+              <li><a href="/plumbing/drain-fall-calculator">Drain Fall</a></li>
+              <li><a href="/plumbing/hot-water-calculator">Hot Water</a></li>
+              <li><a href="/plumbing/rainwater-tank-calculator">Rainwater Tank</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">General</p>
+            <ul>
+              <li><a href="/general/skip-bin-calculator">Skip Bin</a></li>
+              <li><a href="/general/paint-cost-calculator">Paint Cost</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/privacy-policy">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /* AS/NZS 3500.2 minimum gradients: DN → minimum 1-in-X value
+       Smaller X = steeper; larger X = shallower.
+       Minimum fall = most gentle allowed. */
+    var MIN_GRADIENT = { 40: 40, 50: 40, 65: 40, 80: 60, 100: 60, 150: 150 };
+    var MAX_GRADIENT = 10; /* steeper than 1:10 needs special design */
+
+    function getMinGradient() {
+      var dia = parseInt(document.getElementById('pipe-dia').value, 10);
+      return MIN_GRADIENT[dia] || 60;
+    }
+
+    function updateMinFall() {
+      var minG = getMinGradient();
+      var hint = 'AS/NZS 3500 minimum for this diameter: 1 in ' + minG +
+        ' (' + (1000 / minG).toFixed(1) + ' mm per metre)';
+      var el1 = document.getElementById('min-fall-hint');
+      var el2 = document.getElementById('min-fall-hint-l');
+      if (el1) el1.textContent = hint;
+      if (el2) el2.textContent = hint;
+    }
+
+    function toggleCalcMode() {
+      var mode = document.getElementById('calc-mode').value;
+      document.getElementById('mode-fall').style.display     = mode === 'fall'     ? '' : 'none';
+      document.getElementById('mode-length').style.display   = mode === 'length'   ? '' : 'none';
+      document.getElementById('mode-gradient').style.display = mode === 'gradient' ? '' : 'none';
+    }
+
+    function calculate() {
+      var dia    = parseInt(document.getElementById('pipe-dia').value, 10);
+      var mode   = document.getElementById('calc-mode').value;
+      var minG   = MIN_GRADIENT[dia] || 60;
+
+      var length, gradient, totalFall;
+
+      if (mode === 'fall') {
+        length    = parseFloat(document.getElementById('pipe-length-f').value);
+        gradient  = parseFloat(document.getElementById('gradient-f').value);
+        if (isNaN(length) || length <= 0 || isNaN(gradient) || gradient <= 0) {
+          alert('Please enter valid pipe length and gradient.');
+          return;
+        }
+        totalFall = (length * 1000) / gradient; /* mm */
+
+      } else if (mode === 'length') {
+        totalFall = parseFloat(document.getElementById('total-fall-l').value);
+        gradient  = parseFloat(document.getElementById('gradient-l').value);
+        if (isNaN(totalFall) || totalFall <= 0 || isNaN(gradient) || gradient <= 0) {
+          alert('Please enter valid fall and gradient.');
+          return;
+        }
+        length = (totalFall * gradient) / 1000; /* m */
+
+      } else { /* gradient */
+        length    = parseFloat(document.getElementById('pipe-length-g').value);
+        totalFall = parseFloat(document.getElementById('total-fall-g').value);
+        if (isNaN(length) || length <= 0 || isNaN(totalFall) || totalFall <= 0) {
+          alert('Please enter valid pipe length and total fall.');
+          return;
+        }
+        gradient = (length * 1000) / totalFall; /* 1 in X */
+      }
+
+      var fallPerM = 1000 / gradient; /* mm per metre */
+
+      /* Compliance: gradient must be ≤ minG (i.e. at least as steep as minimum) */
+      var isCompliant = gradient <= minG;
+      /* Also flag if too steep */
+      var tooSteep = gradient < MAX_GRADIENT;
+
+      /* Populate */
+      var primaryVal, primaryUnit;
+      if (mode === 'fall') {
+        primaryVal  = totalFall.toFixed(1);
+        primaryUnit = 'mm fall';
+      } else if (mode === 'length') {
+        primaryVal  = length.toFixed(2);
+        primaryUnit = 'm pipe';
+      } else {
+        primaryVal  = '1 : ' + gradient.toFixed(1);
+        primaryUnit = 'gradient';
+      }
+
+      document.getElementById('res-primary').innerHTML =
+        primaryVal + ' <span class="result-unit">' + primaryUnit + '</span>';
+
+      document.getElementById('res-summary').textContent =
+        'DN' + dia + ' \xB7 1 in ' + gradient.toFixed(1) +
+        ' \xB7 ' + length.toFixed(2) + ' m \xB7 ' + totalFall.toFixed(1) + ' mm fall';
+
+      document.getElementById('res-dia').textContent        = 'DN' + dia + ' (' + dia + ' mm)';
+      document.getElementById('res-length').textContent     = length.toFixed(2) + ' m';
+      document.getElementById('res-gradient').textContent   = '1 in ' + gradient.toFixed(1);
+      document.getElementById('res-fall-per-m').textContent = fallPerM.toFixed(1) + ' mm per metre';
+      document.getElementById('res-total-fall').textContent = totalFall.toFixed(1) + ' mm';
+      document.getElementById('res-min-grad').textContent   =
+        '1 in ' + minG + ' (' + (1000 / minG).toFixed(1) + ' mm/m)';
+
+      var passEl = document.getElementById('comp-pass');
+      var failEl = document.getElementById('comp-fail');
+
+      if (tooSteep) {
+        failEl.classList.add('visible');
+        passEl.classList.remove('visible');
+        document.getElementById('comp-fail-body').textContent =
+          'Gradient of 1 in ' + gradient.toFixed(1) + ' is steeper than 1 in ' + MAX_GRADIENT +
+          '. At this slope, liquids outrun solids, causing blockages. Special design is required under AS/NZS 3500.2.';
+      } else if (isCompliant) {
+        passEl.classList.add('visible');
+        failEl.classList.remove('visible');
+        document.getElementById('comp-pass-body').textContent =
+          'Gradient of 1 in ' + gradient.toFixed(1) + ' meets the AS/NZS 3500.2 minimum of 1 in ' +
+          minG + ' for DN' + dia + ' pipe.';
+      } else {
+        failEl.classList.add('visible');
+        passEl.classList.remove('visible');
+        document.getElementById('comp-fail-body').textContent =
+          'Gradient of 1 in ' + gradient.toFixed(1) + ' is shallower than the AS/NZS 3500.2 minimum of 1 in ' +
+          minG + ' for DN' + dia + ' pipe. Insufficient fall will cause solids to settle and block the drain.';
+      }
+
+      var resultEl = document.getElementById('result');
+      resultEl.classList.add('visible');
+      resultEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    /* Initialise hint on load */
+    updateMinFall();
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') calculate();
+    });
+  </script>
+
+</body>
+</html>

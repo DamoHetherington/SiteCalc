@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-E1KDB8V1SD"></script><script>  window.dataLayer = window.dataLayer || [];  function gtag(){dataLayer.push(arguments);}  gtag('js', new Date());  gtag('config', 'G-E1KDB8V1SD');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tile Calculator Australia — Quantity with Wastage | SiteCalc</title>
+  <meta name="description" content="Calculate how many tiles you need for any room or surface. Enter area, tile size and lay pattern — get tile count with Australian wastage allowances. Free, metric.">
+  <meta name="robots" content="index, follow">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3875893401590363" crossorigin="anonymous"></script>
+  <link rel="canonical" href="https://sitecalc.com.au/tiling/tile-calculator">
+  <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+  <div class="au-topbar">&#x1F1E6;&#x1F1FA; Built for Australian tradies &#8212; metric units, NCC standards</div>
+
+  <!-- GDN 320x50 mobile top -->
+  <div class="ad-mobile-top-wrap" aria-hidden="true">
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <!-- GDN 728x90 leaderboard top (tablet/desktop) -->
+  <div class="ad-leaderboard-wrap" aria-hidden="true">
+    <!-- GDN 728x90 leaderboard top -->
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <header>
+    <nav class="site-nav" aria-label="Main navigation">
+      <div class="nav-inner">
+        <a href="/" class="nav-logo">Site<span class="accent">Calc</span></a>
+        <button class="nav-hamburger" aria-label="Open navigation" onclick="this.closest('.site-nav').classList.toggle('open')">&#8801;</button>
+        <ul class="nav-links">
+          <li><a href="/concrete/slab-calculator">Concrete</a></li>
+          <li><a href="/painting/paint-coverage-calculator">Painting</a></li>
+          <li><a href="/tiling/tile-calculator" class="active">Tiling</a></li>
+          <li><a href="/carpentry/deck-calculator">Carpentry</a></li>
+          <li><a href="/electrical/voltage-drop-calculator">Electrical</a></li>
+          <li><a href="/plumbing/drain-fall-calculator">Plumbing</a></li>
+          <li><a href="/landscaping/paving-calculator">Landscaping</a></li>
+          <li><a href="/general/skip-bin-calculator">General</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <div class="page-outer">
+
+    <!-- GDN 300x250 left gutter (desktop only) -->
+    <aside class="ad-gutter-left" aria-hidden="true">
+      <div class="ad-gutter-sticky">
+        <div class="ad-gutter-item">
+          <!-- GDN 300x250 left gutter top -->
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <!-- GDN 300x250 left gutter bottom -->
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <div class="main-content">
+
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span class="breadcrumb-sep" aria-hidden="true">›</span>
+          <a href="/tiling/tile-calculator">Tiling</a>
+          <span class="breadcrumb-sep" aria-hidden="true">›</span>
+          <span>Tile Calculator</span>
+        </nav>
+
+        <h1>Tile Calculator Australia — Quantity, Wastage &amp; Area</h1>
+
+        <div class="calc-card">
+          <h2>Enter area and tile details</h2>
+
+          <!-- Area input — two options: direct m² or room dimensions -->
+          <div class="form-group">
+            <label>How do you want to enter the area?</label>
+            <select id="area-mode" onchange="toggleAreaMode()">
+              <option value="direct">Enter total area in m²</option>
+              <option value="dims">Enter length × width</option>
+            </select>
+          </div>
+
+          <div id="direct-area">
+            <div class="form-group">
+              <label for="area-m2">Total area (m²)</label>
+              <input type="number" id="area-m2" min="0.1" step="0.01" placeholder="e.g. 14.4" inputmode="decimal">
+            </div>
+          </div>
+
+          <div id="dims-area" style="display:none;">
+            <div class="input-row">
+              <div class="form-group">
+                <label for="room-length">Length (m)</label>
+                <input type="number" id="room-length" min="0.1" step="0.01" placeholder="e.g. 4.0" inputmode="decimal">
+              </div>
+              <div class="form-group">
+                <label for="room-width">Width (m)</label>
+                <input type="number" id="room-width" min="0.1" step="0.01" placeholder="e.g. 3.6" inputmode="decimal">
+              </div>
+            </div>
+          </div>
+
+          <div class="input-row">
+            <div class="form-group">
+              <label for="tile-w">Tile width (mm)</label>
+              <input type="number" id="tile-w" min="10" step="1" placeholder="e.g. 600" value="600" inputmode="numeric">
+            </div>
+            <div class="form-group">
+              <label for="tile-h">Tile height (mm)</label>
+              <input type="number" id="tile-h" min="10" step="1" placeholder="e.g. 600" value="600" inputmode="numeric">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="joint">Grout joint width (mm)</label>
+            <input type="number" id="joint" min="1" max="20" step="0.5" value="3" inputmode="decimal">
+            <p class="form-hint">Typical: rectified tiles 1.5–3 mm &nbsp;·&nbsp; standard tiles 3–5 mm &nbsp;·&nbsp; natural stone 5–10 mm</p>
+          </div>
+
+          <div class="form-group">
+            <label for="pattern">Lay pattern</label>
+            <select id="pattern">
+              <option value="0" selected>Straight / grid (0% extra)</option>
+              <option value="10">Brick / offset 50% (10% extra)</option>
+              <option value="15">Diagonal / 45° (15% extra)</option>
+              <option value="15">Herringbone (15% extra)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="wastage">Wastage allowance</label>
+            <select id="wastage">
+              <option value="10">10% — simple square room, straight lay</option>
+              <option value="15" selected>15% — standard allowance (recommended)</option>
+              <option value="20">20% — complex cuts, diagonal or feature patterns</option>
+            </select>
+          </div>
+
+          <div class="calc-btn-wrap">
+            <button class="calc-btn" onclick="calculate()">Calculate Tiles</button>
+          </div>
+        </div>
+
+        <!-- GDN 320x50 mobile — between inputs and result -->
+        <div class="ad-mobile-mid" aria-hidden="true">
+          <!-- GDN 320x50 mobile mid -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- Result output -->
+        <div class="result-wrap" id="result" aria-live="polite" aria-atomic="true">
+          <p class="result-tag">Tiles to order</p>
+          <div class="result-primary" id="res-tiles"></div>
+          <p class="result-secondary" id="res-summary"></p>
+          <div class="result-breakdown">
+            <div class="result-row">
+              <span class="result-row-label">Net area to tile</span>
+              <span class="result-row-value" id="res-area"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Area per tile (inc. joint)</span>
+              <span class="result-row-value" id="res-tile-area"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Net tiles (no wastage)</span>
+              <span class="result-row-value" id="res-net-tiles"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Wastage allowance</span>
+              <span class="result-row-value" id="res-wastage-pct"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Total tiles to order</span>
+              <span class="result-row-value" id="res-total"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- GDN 300x250 mobile — below result -->
+        <div class="ad-mobile-result" aria-hidden="true">
+          <!-- GDN 300x250 mobile result -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="6753329388"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- GDN 300x250 inline below result (tablet/desktop) -->
+        <div class="ad-inline-result" aria-hidden="true">
+          <!-- GDN 300x250 inline result -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="6753329388"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- GDN 728x90 leaderboard mid — between calculator and FAQ (tablet/desktop) -->
+        <div class="ad-leaderboard-mid" aria-hidden="true">
+          <!-- GDN 728x90 leaderboard mid -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- GDN 320x50 mobile — between calculator and FAQ -->
+        <div class="ad-mobile-faq" aria-hidden="true">
+          <!-- GDN 320x50 mobile faq -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <div class="explainer">
+          <p>This tile calculator works out how many tiles to order for any floor or wall area, accounting for tile size, grout joint width, lay pattern, and an Australian-standard wastage allowance. Tile sizes are entered in millimetres as marked on Australian product packaging. Wastage varies by lay pattern: straight grid requires a minimum 10% buffer; a 50% brick offset or diagonal pattern should carry 15–20% due to increased edge cuts. Always order from the same batch number to ensure colour consistency — Australian tilers recommend purchasing all tiles for a job in one order and returning any unopened boxes rather than under-ordering and re-purchasing from a different dye lot.</p>
+        </div>
+
+        <section class="faq-section" aria-labelledby="faq-heading">
+          <h2 id="faq-heading">Frequently Asked Questions</h2>
+
+          <div class="faq-item">
+            <p class="faq-q">How much wastage should I allow for tiling in Australia?</p>
+            <p class="faq-a">The Australian tile industry standard is 10–15% wastage for a straightforward square room with a straight lay pattern. Increase to 15–20% for diagonal, herringbone, or brick-offset patterns, and for rooms with lots of cut-outs (toilets, vanities, kitchen islands). Never order exactly the calculated amount — you'll almost always need extras for cuts and breakage.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">What is a rectified tile and how does it affect grout joint size?</p>
+            <p class="faq-a">Rectified tiles are mechanically cut to exact dimensions after firing, giving a precision edge. They can be laid with a very narrow grout joint of 1.5–3 mm. Standard pressed tiles have dimensional variation of ±0.5–1 mm and need a minimum 3–5 mm joint to accommodate this. Using too-narrow a joint on non-rectified tiles causes lippage (uneven edges between tiles).</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">Does lay pattern affect how many tiles I need?</p>
+            <p class="faq-a">Yes. A diagonal (45°) lay increases tile consumption by approximately 15% because every edge tile must be cut at an angle, wasting more of each tile. A brick-offset (50% stagger) adds around 10% wastage compared to a straight grid. The calculator adjusts the wastage recommendation based on the pattern you select.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">Why is it important to order from the same batch number?</p>
+            <p class="faq-a">Ceramic and porcelain tiles are fired in batches. Even the same product code can vary slightly in shade and calibre (dimensional size) between production batches. Mixing batches in the same area creates visible colour variation that cannot be fixed after grouting. Always check that all boxes share the same batch or lot number before purchase.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">Can I use this calculator for wall tiles as well as floor tiles?</p>
+            <p class="faq-a">Yes. The calculation method is the same for floor and wall tiles. For wall tiles, measure the total wall area in square metres (height × width of each wall section) and deduct any openings such as windows, doors, or large fixtures before entering the total into the calculator.</p>
+          </div>
+
+        </section>
+
+        <section class="related-section" aria-labelledby="related-heading">
+          <h2 id="related-heading">Related Calculators</h2>
+          <div class="related-grid">
+            <a class="related-link" href="/tiling/grout-calculator">Grout Calculator</a>
+            <a class="related-link" href="/painting/paint-coverage-calculator">Paint Coverage Calculator</a>
+            <a class="related-link" href="/concrete/slab-calculator">Concrete Slab Calculator</a>
+            <a class="related-link" href="/carpentry/deck-calculator">Deck Calculator</a>
+          </div>
+        </section>
+
+      </div><!-- /.main-content -->
+    </main>
+
+    <!-- GDN 300x250 right gutter (desktop only) -->
+    <aside class="ad-gutter-right" aria-hidden="true">
+      <div class="ad-gutter-sticky">
+        <div class="ad-gutter-item">
+          <!-- GDN 300x250 right gutter top -->
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <!-- GDN 300x250 right gutter bottom -->
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+      </div>
+    </aside>
+
+  </div><!-- /.page-outer -->
+
+  <!-- GDN 728x90 leaderboard bottom (tablet/desktop) -->
+  <div class="ad-leaderboard-wrap" style="margin-top:0.5rem;" aria-hidden="true">
+    <!-- GDN 728x90 leaderboard bottom -->
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <!-- GDN 320x50 mobile bottom -->
+  <div class="ad-mobile-bottom-wrap" aria-hidden="true">
+    <!-- GDN 320x50 mobile bottom -->
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+    <footer class="site-footer">
+    <div class="footer-wide">
+      <div class="footer-top-row">
+        <div class="footer-brand">
+          <a href="/" class="footer-brand-link">Site<span class="footer-accent">Calc</span></a>
+          <p class="footer-tagline">Free Australian trade calculators &mdash; metric, accurate, no signup.</p>
+          <p class="footer-copy">&copy; 2026 SiteCalc.com.au &mdash; Last updated: May 2026</p>
+        </div>
+        <nav class="footer-nav" aria-label="All calculators">
+          <div class="footer-col">
+            <p class="footer-col-head">Concrete</p>
+            <ul>
+              <li><a href="/concrete/slab-calculator">Slab Calculator</a></li>
+              <li><a href="/concrete/bags-calculator">Bags Calculator</a></li>
+              <li><a href="/concrete/footing-calculator">Footing Calculator</a></li>
+              <li><a href="/concrete/rebar-calculator">Rebar Calculator</a></li>
+              <li><a href="/concrete/shed-slab-calculator">Shed Slab Calculator</a></li>
+              <li><a href="/concrete/driveway-calculator">Driveway Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Painting</p>
+            <ul>
+              <li><a href="/painting/paint-coverage-calculator">Paint Coverage</a></li>
+              <li><a href="/painting/room-paint-calculator">Room Paint</a></li>
+              <li><a href="/painting/exterior-paint-calculator">Exterior Paint</a></li>
+              <li><a href="/painting/wall-paint-calculator">Wall Paint</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Tiling</p>
+            <ul>
+              <li><a href="/tiling/tile-calculator">Tile Calculator</a></li>
+              <li><a href="/tiling/grout-calculator">Grout Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Carpentry</p>
+            <ul>
+              <li><a href="/carpentry/deck-calculator">Deck Calculator</a></li>
+              <li><a href="/carpentry/fence-paling-calculator">Fence Paling</a></li>
+              <li><a href="/carpentry/stair-calculator">Stair Calculator</a></li>
+              <li><a href="/carpentry/timber-calculator">Timber Calculator</a></li>
+              <li><a href="/carpentry/roof-pitch-calculator">Roof Pitch</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Landscaping</p>
+            <ul>
+              <li><a href="/landscaping/paving-calculator">Paving Calculator</a></li>
+              <li><a href="/landscaping/retaining-wall-calculator">Retaining Wall</a></li>
+              <li><a href="/landscaping/mulch-calculator">Mulch Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Electrical</p>
+            <ul>
+              <li><a href="/electrical/voltage-drop-calculator">Voltage Drop</a></li>
+              <li><a href="/electrical/solar-calculator">Solar Panel</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Plumbing</p>
+            <ul>
+              <li><a href="/plumbing/drain-fall-calculator">Drain Fall</a></li>
+              <li><a href="/plumbing/hot-water-calculator">Hot Water</a></li>
+              <li><a href="/plumbing/rainwater-tank-calculator">Rainwater Tank</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">General</p>
+            <ul>
+              <li><a href="/general/skip-bin-calculator">Skip Bin</a></li>
+              <li><a href="/general/paint-cost-calculator">Paint Cost</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/privacy-policy">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleAreaMode() {
+      var mode = document.getElementById('area-mode').value;
+      document.getElementById('direct-area').style.display = mode === 'direct' ? '' : 'none';
+      document.getElementById('dims-area').style.display   = mode === 'dims'   ? '' : 'none';
+    }
+
+    function getArea() {
+      var mode = document.getElementById('area-mode').value;
+      if (mode === 'direct') {
+        return parseFloat(document.getElementById('area-m2').value);
+      }
+      var l = parseFloat(document.getElementById('room-length').value);
+      var w = parseFloat(document.getElementById('room-width').value);
+      if (isNaN(l) || isNaN(w) || l <= 0 || w <= 0) return NaN;
+      return l * w;
+    }
+
+    function calculate() {
+      var area      = getArea();
+      var tileW     = parseFloat(document.getElementById('tile-w').value);
+      var tileH     = parseFloat(document.getElementById('tile-h').value);
+      var joint     = parseFloat(document.getElementById('joint').value);
+      var patExtra  = parseFloat(document.getElementById('pattern').value);
+      var wastage   = parseFloat(document.getElementById('wastage').value);
+
+      if (isNaN(area) || area <= 0) {
+        alert('Please enter a valid area to tile.');
+        return;
+      }
+      if (isNaN(tileW) || tileW <= 0 || isNaN(tileH) || tileH <= 0) {
+        alert('Please enter valid tile dimensions.');
+        return;
+      }
+
+      /* Effective tile area including one grout joint on each side — mm² → m² */
+      var effW    = (tileW + joint) / 1000;
+      var effH    = (tileH + joint) / 1000;
+      var tileM2  = effW * effH;
+
+      /* Net tile count (no wastage) */
+      var netTiles = area / tileM2;
+
+      /* Total wastage = selected wastage + pattern extra */
+      var totalWastagePct = wastage + patExtra;
+      var ordered = Math.ceil(netTiles * (1 + totalWastagePct / 100));
+
+      document.getElementById('res-tiles').innerHTML =
+        ordered.toLocaleString('en-AU') + ' <span class="result-unit">tiles</span>';
+
+      document.getElementById('res-summary').textContent =
+        tileW + ' \xD7 ' + tileH + ' mm tiles \xB7 ' +
+        area.toFixed(2) + ' m\xB2 area \xB7 ' +
+        totalWastagePct + '% wastage';
+
+      document.getElementById('res-area').textContent =
+        area.toFixed(2) + ' m\xB2';
+
+      document.getElementById('res-tile-area').textContent =
+        (tileM2 * 1000000).toFixed(0) + ' mm\xB2 (' +
+        effW.toFixed(3) + ' \xD7 ' + effH.toFixed(3) + ' m)';
+
+      document.getElementById('res-net-tiles').textContent =
+        Math.ceil(netTiles).toLocaleString('en-AU') + ' tiles';
+
+      document.getElementById('res-wastage-pct').textContent =
+        totalWastagePct + '%' +
+        (patExtra > 0 ? ' (' + wastage + '% base + ' + patExtra + '% pattern)' : '');
+
+      document.getElementById('res-total').textContent =
+        ordered.toLocaleString('en-AU') + ' tiles';
+
+      var resultEl = document.getElementById('result');
+      resultEl.classList.add('visible');
+      resultEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') calculate();
+    });
+  </script>
+
+</body>
+</html>

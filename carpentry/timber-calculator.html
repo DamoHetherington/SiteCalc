@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-E1KDB8V1SD"></script><script>  window.dataLayer = window.dataLayer || [];  function gtag(){dataLayer.push(arguments);}  gtag('js', new Date());  gtag('config', 'G-E1KDB8V1SD');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timber Calculator Australia — Lineal Metres from Area | SiteCalc</title>
+  <meta name="description" content="Calculate lineal metres of timber needed to cover any area. Enter area, board width and gap — get total lineal metres plus how many standard-length boards to buy. Free, metric, Australian sizes.">
+  <meta name="robots" content="index, follow">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3875893401590363" crossorigin="anonymous"></script>
+  <link rel="canonical" href="https://sitecalc.com.au/carpentry/timber-calculator">
+  <link rel="stylesheet" href="../css/main.css">
+  <style>
+    .result-section-heading {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #64748b;
+      margin: 1rem 0 0.5rem;
+    }
+    .result-section-heading:first-child { margin-top: 0; }
+    .result-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 0.4rem 0;
+      border-bottom: 1px solid #f1f5f9;
+      font-size: 0.9rem;
+    }
+    .result-row:last-child { border-bottom: none; }
+    .result-row-label { color: #475569; }
+    .result-row-value { font-weight: 700; color: #1e293b; }
+  </style>
+</head>
+<body>
+
+  <div class="au-topbar">&#x1F1E6;&#x1F1FA; Built for Australian tradies &#8212; metric units, NCC standards</div>
+
+  <!-- GDN 320x50 mobile top -->
+  <div class="ad-mobile-top-wrap" aria-hidden="true">
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <!-- GDN 728x90 leaderboard top (tablet/desktop) -->
+  <div class="ad-leaderboard-wrap" aria-hidden="true">
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <header>
+    <nav class="site-nav" aria-label="Main navigation">
+      <div class="nav-inner">
+        <a href="/" class="nav-logo">Site<span class="accent">Calc</span></a>
+        <button class="nav-hamburger" aria-label="Open navigation" onclick="this.closest('.site-nav').classList.toggle('open')">&#8801;</button>
+        <ul class="nav-links">
+          <li><a href="/concrete/slab-calculator">Concrete</a></li>
+          <li><a href="/painting/paint-coverage-calculator">Painting</a></li>
+          <li><a href="/tiling/tile-calculator">Tiling</a></li>
+          <li><a href="/carpentry/deck-calculator" class="active">Carpentry</a></li>
+          <li><a href="/electrical/voltage-drop-calculator">Electrical</a></li>
+          <li><a href="/plumbing/drain-fall-calculator">Plumbing</a></li>
+          <li><a href="/landscaping/paving-calculator">Landscaping</a></li>
+          <li><a href="/general/skip-bin-calculator">General</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <div class="page-outer">
+
+    <aside class="ad-gutter-left" aria-hidden="true">
+      <div class="ad-gutter-sticky">
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <div class="main-content">
+
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span class="breadcrumb-sep" aria-hidden="true">›</span>
+          <a href="/carpentry/deck-calculator">Carpentry</a>
+          <span class="breadcrumb-sep" aria-hidden="true">›</span>
+          <span>Timber Calculator</span>
+        </nav>
+
+        <h1>Timber Calculator Australia — Lineal Metres from Area</h1>
+
+        <div class="calc-card">
+          <h2>Coverage details</h2>
+
+          <div class="form-group">
+            <label for="cover-area">Area to cover (m²)</label>
+            <input type="number" id="cover-area" min="0.1" step="0.1" placeholder="e.g. 20.0">
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="board-width">Board width (mm)</label>
+              <input type="number" id="board-width" min="10" step="1" placeholder="e.g. 90">
+              <div class="form-hint">Common AU sizes: 70, 90, 140 mm for decking. 70, 100 mm for fence palings.</div>
+            </div>
+            <div class="form-group">
+              <label for="board-gap">Gap between boards (mm)</label>
+              <input type="number" id="board-gap" min="0" max="50" step="1" placeholder="e.g. 5" value="5">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="wastage-pct">Wastage (%)</label>
+            <input type="number" id="wastage-pct" min="0" max="50" step="1" value="10">
+            <div class="form-hint">10% for straight runs; 15% for angled cuts or irregular areas.</div>
+          </div>
+
+          <div class="form-group">
+            <label for="board-length">Standard board length to buy</label>
+            <select id="board-length">
+              <option value="2.4">2.4 m</option>
+              <option value="3.6" selected>3.6 m</option>
+              <option value="4.8">4.8 m</option>
+              <option value="6.0">6.0 m</option>
+            </select>
+          </div>
+
+          <div class="calc-btn-wrap">
+            <button class="calc-btn" onclick="calcTimber()">Calculate timber</button>
+          </div>
+        </div>
+
+        <!-- GDN 320x50 mobile mid -->
+        <div class="ad-mobile-mid" aria-hidden="true">
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- GDN 728x90 leaderboard mid (tablet/desktop) -->
+        <div class="ad-leaderboard-mid" aria-hidden="true">
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <div class="result-wrap" id="result-wrap">
+          <div class="calc-card">
+            <h2>Results</h2>
+
+            <p class="result-section-heading">Lineal metres</p>
+            <div class="result-primary" id="res-lm"></div>
+            <div class="result-label" id="res-lm-label">lineal metres required</div>
+
+            <!-- GDN 300x250 inline result (tablet/desktop) -->
+            <div class="ad-inline-result" aria-hidden="true" style="margin:1.25rem 0;">
+              <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="6753329388"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+            </div>
+            <!-- GDN 320x100 mobile result -->
+            <div class="ad-mobile-result" aria-hidden="true" style="margin:1.25rem 0;">
+              <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+            </div>
+
+            <p class="result-section-heading">Board count by standard length</p>
+            <div class="result-row">
+              <span class="result-row-label" id="res-boards-label">Boards required</span>
+              <span class="result-row-value" id="res-boards"></span>
+            </div>
+
+            <p class="result-section-heading" style="margin-top:1rem;">All standard lengths — boards needed</p>
+            <div class="result-row">
+              <span class="result-row-label">2.4 m boards</span>
+              <span class="result-row-value" id="res-b24"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">3.6 m boards</span>
+              <span class="result-row-value" id="res-b36"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">4.8 m boards</span>
+              <span class="result-row-value" id="res-b48"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">6.0 m boards</span>
+              <span class="result-row-value" id="res-b60"></span>
+            </div>
+
+            <p class="result-section-heading" style="margin-top:1rem;">Inputs used</p>
+            <div id="res-inputs" style="font-size:0.85rem;color:#475569;line-height:1.8;"></div>
+
+            <div class="result-note" style="margin-top:0.75rem;font-size:0.8rem;color:#64748b;">
+              Board counts assume each board runs the full standard length and are rounded up. In practice, boards may be cut short — match your actual run lengths to the nearest stock length to minimise waste.
+            </div>
+          </div>
+        </div>
+
+        <!-- GDN 320x50 mobile bottom -->
+        <div class="ad-mobile-bottom-wrap" aria-hidden="true">
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <section class="seo-explainer">
+          <h2>How to calculate lineal metres of timber for any area in Australia</h2>
+          <p>
+            To find how many lineal metres of board are needed to cover an area, divide the area by the board width in metres (not including the gap). Then multiply by (board width + gap) / board width to account for spacing — or simply: LM = area ÷ (board width in m). Add your wastage percentage for cuts. To convert LM to board count, divide total LM by your chosen board length and round up. Australian standard timber lengths are 1.8 m, 2.4 m, 3.0 m, 3.6 m, 4.2 m, 4.8 m and 6.0 m. Availability varies by species and supplier.
+          </p>
+        </section>
+
+        <!-- GDN 728x90 leaderboard bottom (tablet/desktop) -->
+        <div class="ad-leaderboard-wrap" style="margin-top:1.5rem;" aria-hidden="true">
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <!-- GDN 320x50 mobile FAQ -->
+        <div class="ad-mobile-faq" aria-hidden="true">
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <section class="faq-section">
+          <h2>Timber calculator — FAQs</h2>
+
+          <details class="faq-item">
+            <summary>What is the difference between lineal metres and square metres for timber?</summary>
+            <p>Lineal metres (LM) measures total length regardless of width — it's how Australian timber merchants sell boards. Square metres (m²) measures area. To convert m² to LM, divide the area by the board width in metres (e.g. a 90 mm wide board: 20 m² ÷ 0.090 m = 222 LM). To convert LM to m², multiply by the board width. This calculator handles the conversion automatically including gap and wastage.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What gap should I leave between decking boards in Australia?</summary>
+            <p>A 5–6 mm gap is standard for hardwood decking (spotted gum, blackbutt, merbau) installed in seasoned condition — it allows for minor movement and drainage. For softwood decking (pine, treated pine) installed unseasoned, use a 3–4 mm gap as the timber will shrink as it dries. Gaps less than 3 mm trap debris and moisture; gaps over 8 mm become a trip hazard and may not meet NCC requirements. A 5 mm spacer (cut from a piece of hardboard or offcut) is the easiest way to maintain consistent spacing.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What are standard decking board widths in Australia?</summary>
+            <p>Common Australian decking board widths: 70 mm (narrow, for small decks or feature strips), 90 mm (the most common standard residential width), 140 mm (wide boards, less common, can show more cupping). Face widths are the dressed dimension — the actual coverage width after seasoning. A 90 mm board at 5 mm gap covers 95 mm per board run; this calculator accounts for that automatically.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How much extra timber should I order for wastage?</summary>
+            <p>10% is standard for a simple rectangular deck or fence with straight cuts. Increase to 15% for L-shaped or irregular areas, and 20% for 45° diagonal patterns (which require significantly more cuts). Always round up to the nearest board — you can't buy half a board at the timber yard. Having a few boards left over is far less costly than a second delivery.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What is the best decking timber in Australia?</summary>
+            <p>Hardwoods dominate Australian residential decking: spotted gum and blackbutt are extremely durable (Class 1–2 above ground) and native to eastern Australia; merbau (imported) is popular for its consistent reddish-brown colour; jarrah is valued in WA. All require proper gapping and fastening. Treated pine (H3 or H4 treated) is the budget option and widely available, but requires regular oiling to prevent surface checking. Composite decking is growing in popularity for its low maintenance but costs more upfront.</p>
+          </details>
+        </section>
+
+        <section class="related-calcs">
+          <h3>Related carpentry calculators</h3>
+          <ul class="related-list">
+            <li><a href="/carpentry/deck-calculator">Deck materials calculator</a></li>
+            <li><a href="/carpentry/fence-paling-calculator">Fence paling calculator</a></li>
+            <li><a href="/carpentry/stair-calculator">Stair calculator</a></li>
+            <li><a href="/carpentry/roof-pitch-calculator">Roof pitch calculator</a></li>
+          </ul>
+        </section>
+
+      </div>
+    </main>
+
+    <aside class="ad-gutter-right" aria-hidden="true">
+      <div class="ad-gutter-sticky">
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+
+  
+
+  <script>
+    function calcTimber() {
+      var area      = parseFloat(document.getElementById('cover-area').value);
+      var boardW    = parseFloat(document.getElementById('board-width').value);
+      var gap       = parseFloat(document.getElementById('board-gap').value) || 0;
+      var wastage   = parseFloat(document.getElementById('wastage-pct').value) || 0;
+      var selLength = parseFloat(document.getElementById('board-length').value);
+
+      if (!area || area <= 0)   { alert('Please enter the area to cover.'); return; }
+      if (!boardW || boardW <= 0) { alert('Please enter a valid board width.'); return; }
+
+      var boardWm = boardW / 1000;
+      var pitchM  = (boardW + gap) / 1000;
+
+      // LM needed = area / boardWidth_m (each LM covers boardWidth m of width)
+      // But pitch accounts for gap: rows per metre = 1/pitchM, each 1m LM covers boardWm m
+      // LM = area / boardWm (ignoring gap)... no.
+      // Correct: to cover 1m width you need 1/pitchM boards per metre run = 1/pitchM LM per m of length
+      // So to cover area A: LM = A / boardWm (board coverage ignores gap)
+      // Actually: effective coverage per LM = boardWm (the board itself, gap is space)
+      // But the AREA you want to COVER is just the floor area — the gap is part of that area.
+      // So: total floor area = LM × pitchM → LM = area / pitchM
+      var lmNet   = area / pitchM;
+      var lmTotal = lmNet * (1 + wastage / 100);
+
+      var boards24 = Math.ceil(lmTotal / 2.4);
+      var boards36 = Math.ceil(lmTotal / 3.6);
+      var boards48 = Math.ceil(lmTotal / 4.8);
+      var boards60 = Math.ceil(lmTotal / 6.0);
+
+      var selBoards = Math.ceil(lmTotal / selLength);
+
+      document.getElementById('res-lm').textContent = lmTotal.toFixed(1) + ' LM';
+      document.getElementById('res-lm-label').textContent =
+        lmNet.toFixed(1) + ' LM net + ' + wastage + '% wastage = ' + lmTotal.toFixed(1) + ' LM';
+
+      document.getElementById('res-boards-label').textContent = selLength + ' m boards required';
+      document.getElementById('res-boards').textContent = selBoards + ' boards';
+
+      document.getElementById('res-b24').textContent = boards24 + ' boards';
+      document.getElementById('res-b36').textContent = boards36 + ' boards';
+      document.getElementById('res-b48').textContent = boards48 + ' boards';
+      document.getElementById('res-b60').textContent = boards60 + ' boards';
+
+      document.getElementById('res-inputs').innerHTML =
+        area + ' m² &nbsp;|&nbsp; ' +
+        boardW + ' mm boards &nbsp;|&nbsp; ' +
+        gap + ' mm gap &nbsp;|&nbsp; ' +
+        wastage + '% wastage';
+
+      var wrap = document.getElementById('result-wrap');
+      wrap.classList.add('visible');
+      wrap.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  </script>
+
+
+    <footer class="site-footer">
+    <div class="footer-wide">
+      <div class="footer-top-row">
+        <div class="footer-brand">
+          <a href="/" class="footer-brand-link">Site<span class="footer-accent">Calc</span></a>
+          <p class="footer-tagline">Free Australian trade calculators &mdash; metric, accurate, no signup.</p>
+          <p class="footer-copy">&copy; 2026 SiteCalc.com.au &mdash; Last updated: May 2026</p>
+        </div>
+        <nav class="footer-nav" aria-label="All calculators">
+          <div class="footer-col">
+            <p class="footer-col-head">Concrete</p>
+            <ul>
+              <li><a href="/concrete/slab-calculator">Slab Calculator</a></li>
+              <li><a href="/concrete/bags-calculator">Bags Calculator</a></li>
+              <li><a href="/concrete/footing-calculator">Footing Calculator</a></li>
+              <li><a href="/concrete/rebar-calculator">Rebar Calculator</a></li>
+              <li><a href="/concrete/shed-slab-calculator">Shed Slab Calculator</a></li>
+              <li><a href="/concrete/driveway-calculator">Driveway Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Painting</p>
+            <ul>
+              <li><a href="/painting/paint-coverage-calculator">Paint Coverage</a></li>
+              <li><a href="/painting/room-paint-calculator">Room Paint</a></li>
+              <li><a href="/painting/exterior-paint-calculator">Exterior Paint</a></li>
+              <li><a href="/painting/wall-paint-calculator">Wall Paint</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Tiling</p>
+            <ul>
+              <li><a href="/tiling/tile-calculator">Tile Calculator</a></li>
+              <li><a href="/tiling/grout-calculator">Grout Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Carpentry</p>
+            <ul>
+              <li><a href="/carpentry/deck-calculator">Deck Calculator</a></li>
+              <li><a href="/carpentry/fence-paling-calculator">Fence Paling</a></li>
+              <li><a href="/carpentry/stair-calculator">Stair Calculator</a></li>
+              <li><a href="/carpentry/timber-calculator">Timber Calculator</a></li>
+              <li><a href="/carpentry/roof-pitch-calculator">Roof Pitch</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Landscaping</p>
+            <ul>
+              <li><a href="/landscaping/paving-calculator">Paving Calculator</a></li>
+              <li><a href="/landscaping/retaining-wall-calculator">Retaining Wall</a></li>
+              <li><a href="/landscaping/mulch-calculator">Mulch Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Electrical</p>
+            <ul>
+              <li><a href="/electrical/voltage-drop-calculator">Voltage Drop</a></li>
+              <li><a href="/electrical/solar-calculator">Solar Panel</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Plumbing</p>
+            <ul>
+              <li><a href="/plumbing/drain-fall-calculator">Drain Fall</a></li>
+              <li><a href="/plumbing/hot-water-calculator">Hot Water</a></li>
+              <li><a href="/plumbing/rainwater-tank-calculator">Rainwater Tank</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">General</p>
+            <ul>
+              <li><a href="/general/skip-bin-calculator">Skip Bin</a></li>
+              <li><a href="/general/paint-cost-calculator">Paint Cost</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/privacy-policy">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

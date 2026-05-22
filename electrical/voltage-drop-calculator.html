@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-E1KDB8V1SD"></script><script>  window.dataLayer = window.dataLayer || [];  function gtag(){dataLayer.push(arguments);}  gtag('js', new Date());  gtag('config', 'G-E1KDB8V1SD');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voltage Drop Calculator Australia — AS/NZS 3000 Compliance | SiteCalc</title>
+  <meta name="description" content="Calculate cable voltage drop and check AS/NZS 3000 compliance. Single-phase and three-phase. Enter current, cable run length and cable size — get volts, percentage and pass/fail. Free, metric.">
+  <meta name="robots" content="index, follow">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3875893401590363" crossorigin="anonymous"></script>
+  <link rel="canonical" href="https://sitecalc.com.au/electrical/voltage-drop-calculator">
+  <link rel="stylesheet" href="../css/main.css">
+  <style>
+    .compliance-pass {
+      background: #f0fdf4;
+      border: 2px solid #16a34a;
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin-top: 1.25rem;
+      display: none;
+    }
+    .compliance-pass.visible { display: block; }
+    .compliance-pass-title { font-weight: 700; color: #15803d; font-size: 0.9rem; margin-bottom: 0.35rem; }
+
+    .compliance-fail {
+      background: #fff1f2;
+      border: 2px solid #e11d48;
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      margin-top: 1.25rem;
+      display: none;
+    }
+    .compliance-fail.visible { display: block; }
+    .compliance-fail-title { font-weight: 700; color: #be123c; font-size: 0.9rem; margin-bottom: 0.35rem; }
+
+    .compliance-body { font-size: 0.875rem; color: #374151; line-height: 1.6; }
+
+    .ncc-badge {
+      display: inline-block;
+      background: #1e3a5f;
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      text-transform: uppercase;
+      vertical-align: middle;
+      margin-left: 0.4rem;
+    }
+    .result-section-heading {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #64748b;
+      margin: 1rem 0 0.5rem;
+    }
+    .result-section-heading:first-child { margin-top: 0; }
+    .disclaimer-note {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-radius: 8px;
+      padding: 0.9rem 1.1rem;
+      font-size: 0.825rem;
+      color: #78350f;
+      margin-top: 1.5rem;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="au-topbar">&#x1F1E6;&#x1F1FA; Built for Australian tradies &#8212; metric units, NCC standards</div>
+
+  <!-- GDN 320x50 mobile top -->
+  <div class="ad-mobile-top-wrap" aria-hidden="true">
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <!-- GDN 728x90 leaderboard top (tablet/desktop) -->
+  <div class="ad-leaderboard-wrap" aria-hidden="true">
+    <!-- GDN 728x90 leaderboard top -->
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <header>
+    <nav class="site-nav" aria-label="Main navigation">
+      <div class="nav-inner">
+        <a href="/" class="nav-logo">Site<span class="accent">Calc</span></a>
+        <button class="nav-hamburger" aria-label="Open navigation" onclick="this.closest('.site-nav').classList.toggle('open')">&#8801;</button>
+        <ul class="nav-links">
+          <li><a href="/concrete/slab-calculator">Concrete</a></li>
+          <li><a href="/painting/paint-coverage-calculator">Painting</a></li>
+          <li><a href="/tiling/tile-calculator">Tiling</a></li>
+          <li><a href="/carpentry/deck-calculator">Carpentry</a></li>
+          <li><a href="/electrical/voltage-drop-calculator" class="active">Electrical</a></li>
+          <li><a href="/plumbing/drain-fall-calculator">Plumbing</a></li>
+          <li><a href="/landscaping/paving-calculator">Landscaping</a></li>
+          <li><a href="/general/skip-bin-calculator">General</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <div class="page-outer">
+
+    <!-- GDN 300x250 left gutter (desktop only) -->
+    <aside class="ad-gutter-left" aria-hidden="true">
+      <div class="ad-gutter-sticky">
+        <div class="ad-gutter-item">
+          <!-- GDN 300x250 left gutter top -->
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <!-- GDN 300x250 left gutter bottom -->
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <div class="main-content">
+
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span class="breadcrumb-sep" aria-hidden="true">›</span>
+          <span>Electrical</span>
+          <span class="breadcrumb-sep" aria-hidden="true">›</span>
+          <span>Voltage Drop Calculator</span>
+        </nav>
+
+        <h1>Voltage Drop Calculator Australia — AS/NZS 3000<span class="ncc-badge">AS/NZS 3000</span></h1>
+
+        <div class="calc-card">
+          <h2>Circuit details</h2>
+
+          <div class="form-group">
+            <label for="circuit-type">Circuit type</label>
+            <select id="circuit-type" onchange="updateVoltage()">
+              <option value="1ph">Single-phase — 230 V</option>
+              <option value="3ph">Three-phase — 400 V (line-to-line)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="conductor">Conductor material</label>
+            <select id="conductor">
+              <option value="copper" selected>Copper</option>
+              <option value="aluminium">Aluminium</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="cable-size">Cable size (mm² CSA per conductor)</label>
+            <select id="cable-size">
+              <option value="1.5">1.5 mm²</option>
+              <option value="2.5">2.5 mm²</option>
+              <option value="4">4 mm²</option>
+              <option value="6">6 mm²</option>
+              <option value="10" selected>10 mm²</option>
+              <option value="16">16 mm²</option>
+              <option value="25">25 mm²</option>
+              <option value="35">35 mm²</option>
+              <option value="50">50 mm²</option>
+              <option value="70">70 mm²</option>
+              <option value="95">95 mm²</option>
+              <option value="120">120 mm²</option>
+              <option value="150">150 mm²</option>
+              <option value="185">185 mm²</option>
+              <option value="240">240 mm²</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="load-input-mode">Enter load as</label>
+            <select id="load-input-mode" onchange="toggleLoadMode()">
+              <option value="amps">Current (A)</option>
+              <option value="watts">Power (W) — will calculate current</option>
+            </select>
+          </div>
+
+          <div id="input-amps">
+            <div class="form-group">
+              <label for="current">Design current (A)</label>
+              <input type="number" id="current" min="0.1" step="0.1" placeholder="e.g. 32" inputmode="decimal">
+            </div>
+          </div>
+
+          <div id="input-watts" style="display:none;">
+            <div class="input-row">
+              <div class="form-group">
+                <label for="power-w">Load power (W)</label>
+                <input type="number" id="power-w" min="1" step="1" placeholder="e.g. 7200" inputmode="numeric">
+              </div>
+              <div class="form-group">
+                <label for="power-factor">Power factor</label>
+                <input type="number" id="power-factor" min="0.1" max="1.0" step="0.01" value="1.0" inputmode="decimal">
+                <p class="form-hint">1.0 = resistive (heaters) · 0.8 = motors/AC</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="run-length">Cable run length — one way (m)</label>
+            <input type="number" id="run-length" min="1" step="0.5" placeholder="e.g. 45" inputmode="decimal">
+            <p class="form-hint">Measure the one-way cable route. The calculator doubles this for single-phase (live + neutral return).</p>
+          </div>
+
+          <div class="form-group">
+            <label for="vd-limit">AS/NZS 3000 voltage drop limit</label>
+            <select id="vd-limit">
+              <option value="5" selected>5% — total installation (Clause 3.6.2)</option>
+              <option value="2.5">2.5% — sub-main only (leaving headroom for final circuit)</option>
+              <option value="3">3% — custom limit</option>
+            </select>
+          </div>
+
+          <div class="calc-btn-wrap">
+            <button class="calc-btn" onclick="calculate()">Calculate Voltage Drop</button>
+          </div>
+        </div>
+
+        <!-- GDN 320x50 mobile — between inputs and result -->
+        <div class="ad-mobile-mid" aria-hidden="true">
+          <!-- GDN 320x50 mobile mid -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- Result output -->
+        <div class="result-wrap" id="result" aria-live="polite" aria-atomic="true">
+          <p class="result-tag">Voltage drop</p>
+          <div class="result-primary" id="res-vd-v"></div>
+          <p class="result-secondary" id="res-summary"></p>
+
+          <div class="result-breakdown">
+            <p class="result-section-heading">Circuit details</p>
+            <div class="result-row">
+              <span class="result-row-label">Supply voltage</span>
+              <span class="result-row-value" id="res-supply-v"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Design current</span>
+              <span class="result-row-value" id="res-current"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Cable CSA</span>
+              <span class="result-row-value" id="res-csa"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Total conductor length</span>
+              <span class="result-row-value" id="res-total-len"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Conductor resistance (ρ)</span>
+              <span class="result-row-value" id="res-rho"></span>
+            </div>
+
+            <p class="result-section-heading">Result</p>
+            <div class="result-row">
+              <span class="result-row-label">Voltage drop</span>
+              <span class="result-row-value" id="res-vd-row"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Voltage drop (%)</span>
+              <span class="result-row-value" id="res-vd-pct"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Voltage at load end</span>
+              <span class="result-row-value" id="res-v-load"></span>
+            </div>
+            <div class="result-row">
+              <span class="result-row-label">Limit applied (AS/NZS 3000)</span>
+              <span class="result-row-value" id="res-limit"></span>
+            </div>
+
+            <p class="result-section-heading">Minimum compliant cable size</p>
+            <div class="result-row">
+              <span class="result-row-label">Smallest cable that passes</span>
+              <span class="result-row-value" id="res-min-cable"></span>
+            </div>
+          </div>
+
+          <div class="compliance-pass" id="comp-pass">
+            <p class="compliance-pass-title">&#x2713; Compliant — AS/NZS 3000 Clause 3.6.2</p>
+            <p class="compliance-body" id="comp-pass-body"></p>
+          </div>
+
+          <div class="compliance-fail" id="comp-fail">
+            <p class="compliance-fail-title">&#x26A0; Non-compliant — AS/NZS 3000 Clause 3.6.2</p>
+            <p class="compliance-body" id="comp-fail-body"></p>
+          </div>
+
+          <div class="disclaimer-note">
+            <strong>Electrical work disclaimer:</strong> This calculator is for estimation and study purposes only. All electrical installation work in Australia must be carried out by a licensed electrician and comply with AS/NZS 3000:2018 (Wiring Rules), state electrical safety regulations, and network operator requirements. Voltage drop is one of several design criteria — current-carrying capacity, fault current, and protection coordination must also be verified.
+          </div>
+        </div>
+
+        <!-- GDN 300x250 mobile — below result -->
+        <div class="ad-mobile-result" aria-hidden="true">
+          <!-- GDN 300x250 mobile result -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="6753329388"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- GDN 300x250 inline below result (tablet/desktop) -->
+        <div class="ad-inline-result" aria-hidden="true">
+          <!-- GDN 300x250 inline result -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="6753329388"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- GDN 728x90 leaderboard mid — between calculator and FAQ (tablet/desktop) -->
+        <div class="ad-leaderboard-mid" aria-hidden="true">
+          <!-- GDN 728x90 leaderboard mid -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- GDN 320x50 mobile — between calculator and FAQ -->
+        <div class="ad-mobile-faq" aria-hidden="true">
+          <!-- GDN 320x50 mobile faq -->
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <div class="explainer">
+          <p>This voltage drop calculator uses the formula specified in AS/NZS 3000:2018 (Australian/New Zealand Wiring Rules). Voltage drop is calculated as Vd = ρ × L × I / A, where ρ is the conductor resistivity at 75°C operating temperature (0.0225 Ω·mm²/m for copper, 0.0357 Ω·mm²/m for aluminium), L is the total conductor length (doubled for single-phase to account for the return path, or multiplied by √3 for three-phase), I is the design current in amps, and A is the conductor cross-sectional area in mm². The result is compared against the AS/NZS 3000 Clause 3.6.2 limit of 5% of the nominal supply voltage — 11.5 V for 230 V single-phase circuits.</p>
+        </div>
+
+        <section class="faq-section" aria-labelledby="faq-heading">
+          <h2 id="faq-heading">Frequently Asked Questions</h2>
+
+          <div class="faq-item">
+            <p class="faq-q">What is the maximum voltage drop allowed in Australia under AS/NZS 3000?</p>
+            <p class="faq-a">AS/NZS 3000:2018 Clause 3.6.2 sets the maximum allowable voltage drop at 5% of the nominal supply voltage from the point of supply to any point of utilisation. For a standard 230 V single-phase supply this is 11.5 V. For 400 V three-phase (line-to-line), it is 20 V. Many designers use 2.5% for sub-mains and 2.5% for final circuits to stay within the 5% total.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">Why does voltage drop matter?</p>
+            <p class="faq-a">Excessive voltage drop causes equipment to run at reduced voltage, which can lead to overheating in motors, poor lighting output, nuisance tripping of sensitive electronics, and reduced efficiency. For motors, even a 5% drop in voltage can cause a 10% reduction in torque output and significant heating. For long cable runs to outbuildings, pumps, or sub-boards, voltage drop is often the limiting factor in cable sizing, not current-carrying capacity.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">How do I reduce voltage drop on a long cable run?</p>
+            <p class="faq-a">The most effective ways are: (1) increase the cable cross-sectional area — doubling the CSA halves the voltage drop; (2) reduce the current by splitting the circuit; (3) increase the supply voltage where permitted; or (4) use three-phase instead of single-phase for long runs, as three-phase has a lower voltage drop per amp for the same CSA. Moving the switchboard closer to the load is also effective.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">What conductor resistivity does this calculator use?</p>
+            <p class="faq-a">The calculator uses ρ = 0.0225 Ω·mm²/m for copper and 0.0357 Ω·mm²/m for aluminium at an assumed conductor operating temperature of 75°C, consistent with the values in AS/NZS 3008.1.1 (Selection of Cables). These figures are slightly higher than the 20°C DC resistance values to account for the increased resistivity at operating temperature.</p>
+          </div>
+
+          <div class="faq-item">
+            <p class="faq-q">Does voltage drop affect my circuit breaker sizing?</p>
+            <p class="faq-a">Voltage drop and circuit breaker (overcurrent protection) sizing are separate calculations in AS/NZS 3000. The circuit breaker is sized for overcurrent protection, not voltage drop. However, a cable sized purely for current-carrying capacity may still fail the voltage drop check on a long run, requiring an upgrade to a larger cable — with the breaker adjusted accordingly if the cable rating changes significantly.</p>
+          </div>
+
+        </section>
+
+        <section class="related-section" aria-labelledby="related-heading">
+          <h2 id="related-heading">Related Calculators</h2>
+          <div class="related-grid">
+            <a class="related-link" href="/plumbing/drain-fall-calculator">Drain Fall Calculator</a>
+            <a class="related-link" href="/concrete/rebar-calculator">Rebar Calculator</a>
+            <a class="related-link" href="/concrete/slab-calculator">Concrete Slab Calculator</a>
+            <a class="related-link" href="/carpentry/deck-calculator">Deck Calculator</a>
+          </div>
+        </section>
+
+      </div><!-- /.main-content -->
+    </main>
+
+    <!-- GDN 300x250 right gutter (desktop only) -->
+    <aside class="ad-gutter-right" aria-hidden="true">
+      <div class="ad-gutter-sticky">
+        <div class="ad-gutter-item">
+          <!-- GDN 300x250 right gutter top -->
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <!-- GDN 300x250 right gutter bottom -->
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+      </div>
+    </aside>
+
+  </div><!-- /.page-outer -->
+
+  <!-- GDN 728x90 leaderboard bottom (tablet/desktop) -->
+  <div class="ad-leaderboard-wrap" style="margin-top:0.5rem;" aria-hidden="true">
+    <!-- GDN 728x90 leaderboard bottom -->
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <!-- GDN 320x50 mobile bottom -->
+  <div class="ad-mobile-bottom-wrap" aria-hidden="true">
+    <!-- GDN 320x50 mobile bottom -->
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+    <footer class="site-footer">
+    <div class="footer-wide">
+      <div class="footer-top-row">
+        <div class="footer-brand">
+          <a href="/" class="footer-brand-link">Site<span class="footer-accent">Calc</span></a>
+          <p class="footer-tagline">Free Australian trade calculators &mdash; metric, accurate, no signup.</p>
+          <p class="footer-copy">&copy; 2026 SiteCalc.com.au &mdash; Last updated: May 2026</p>
+        </div>
+        <nav class="footer-nav" aria-label="All calculators">
+          <div class="footer-col">
+            <p class="footer-col-head">Concrete</p>
+            <ul>
+              <li><a href="/concrete/slab-calculator">Slab Calculator</a></li>
+              <li><a href="/concrete/bags-calculator">Bags Calculator</a></li>
+              <li><a href="/concrete/footing-calculator">Footing Calculator</a></li>
+              <li><a href="/concrete/rebar-calculator">Rebar Calculator</a></li>
+              <li><a href="/concrete/shed-slab-calculator">Shed Slab Calculator</a></li>
+              <li><a href="/concrete/driveway-calculator">Driveway Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Painting</p>
+            <ul>
+              <li><a href="/painting/paint-coverage-calculator">Paint Coverage</a></li>
+              <li><a href="/painting/room-paint-calculator">Room Paint</a></li>
+              <li><a href="/painting/exterior-paint-calculator">Exterior Paint</a></li>
+              <li><a href="/painting/wall-paint-calculator">Wall Paint</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Tiling</p>
+            <ul>
+              <li><a href="/tiling/tile-calculator">Tile Calculator</a></li>
+              <li><a href="/tiling/grout-calculator">Grout Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Carpentry</p>
+            <ul>
+              <li><a href="/carpentry/deck-calculator">Deck Calculator</a></li>
+              <li><a href="/carpentry/fence-paling-calculator">Fence Paling</a></li>
+              <li><a href="/carpentry/stair-calculator">Stair Calculator</a></li>
+              <li><a href="/carpentry/timber-calculator">Timber Calculator</a></li>
+              <li><a href="/carpentry/roof-pitch-calculator">Roof Pitch</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Landscaping</p>
+            <ul>
+              <li><a href="/landscaping/paving-calculator">Paving Calculator</a></li>
+              <li><a href="/landscaping/retaining-wall-calculator">Retaining Wall</a></li>
+              <li><a href="/landscaping/mulch-calculator">Mulch Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Electrical</p>
+            <ul>
+              <li><a href="/electrical/voltage-drop-calculator">Voltage Drop</a></li>
+              <li><a href="/electrical/solar-calculator">Solar Panel</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Plumbing</p>
+            <ul>
+              <li><a href="/plumbing/drain-fall-calculator">Drain Fall</a></li>
+              <li><a href="/plumbing/hot-water-calculator">Hot Water</a></li>
+              <li><a href="/plumbing/rainwater-tank-calculator">Rainwater Tank</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">General</p>
+            <ul>
+              <li><a href="/general/skip-bin-calculator">Skip Bin</a></li>
+              <li><a href="/general/paint-cost-calculator">Paint Cost</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/privacy-policy">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /* Resistivity at 75°C operating temperature (Ω·mm²/m) */
+    var RHO = { copper: 0.0225, aluminium: 0.0357 };
+
+    /* All cable sizes in mm² */
+    var CABLE_SIZES = [1.5, 2.5, 4, 6, 10, 16, 25, 35, 50, 70, 95, 120, 150, 185, 240];
+
+    /* Supply voltages */
+    var SUPPLY_V = { '1ph': 230, '3ph': 400 };
+
+    function updateVoltage() { /* UI only — nothing to update dynamically */ }
+
+    function toggleLoadMode() {
+      var mode = document.getElementById('load-input-mode').value;
+      document.getElementById('input-amps').style.display  = mode === 'amps'  ? '' : 'none';
+      document.getElementById('input-watts').style.display = mode === 'watts' ? '' : 'none';
+    }
+
+    function getDesignCurrent(circuitType, supplyV) {
+      var mode = document.getElementById('load-input-mode').value;
+      if (mode === 'amps') {
+        return parseFloat(document.getElementById('current').value);
+      }
+      var watts = parseFloat(document.getElementById('power-w').value);
+      var pf    = parseFloat(document.getElementById('power-factor').value) || 1.0;
+      if (isNaN(watts) || watts <= 0) return NaN;
+      /* For three-phase: I = W / (√3 × V_line × pf) */
+      if (circuitType === '3ph') {
+        return watts / (Math.sqrt(3) * supplyV * pf);
+      }
+      return watts / (supplyV * pf);
+    }
+
+    function calcVd(csa, current, runLength, circuitType, material) {
+      var rho = RHO[material];
+      /* Single-phase: total conductor = 2 × run (live + neutral)
+         Three-phase:  total conductor = √3 × run (simplified for balanced load) */
+      var factor = circuitType === '1ph' ? 2 : Math.sqrt(3);
+      return rho * factor * runLength * current / csa;
+    }
+
+    function findMinCable(current, runLength, circuitType, material, limitV) {
+      for (var i = 0; i < CABLE_SIZES.length; i++) {
+        var vd = calcVd(CABLE_SIZES[i], current, runLength, circuitType, material);
+        if (vd <= limitV) return CABLE_SIZES[i];
+      }
+      return null;
+    }
+
+    function calculate() {
+      var circuitType = document.getElementById('circuit-type').value;
+      var material    = document.getElementById('conductor').value;
+      var csa         = parseFloat(document.getElementById('cable-size').value);
+      var runLength   = parseFloat(document.getElementById('run-length').value);
+      var limitPct    = parseFloat(document.getElementById('vd-limit').value);
+
+      var supplyV     = SUPPLY_V[circuitType];
+      var current     = getDesignCurrent(circuitType, supplyV);
+
+      if (isNaN(current) || current <= 0) {
+        alert('Please enter a valid load current or power.');
+        return;
+      }
+      if (isNaN(runLength) || runLength <= 0) {
+        alert('Please enter a valid cable run length.');
+        return;
+      }
+
+      var limitV      = supplyV * limitPct / 100;
+      var vd          = calcVd(csa, current, runLength, circuitType, material);
+      var vdPct       = (vd / supplyV) * 100;
+      var vAtLoad     = supplyV - vd;
+      var factor      = circuitType === '1ph' ? 2 : Math.sqrt(3);
+      var totalLen    = runLength * factor;
+      var minCable    = findMinCable(current, runLength, circuitType, material, limitV);
+      var rho         = RHO[material];
+
+      /* Populate result */
+      document.getElementById('res-vd-v').innerHTML =
+        vd.toFixed(2) + ' <span class="result-unit">V</span>';
+
+      document.getElementById('res-summary').textContent =
+        vdPct.toFixed(2) + '% \xB7 ' +
+        current.toFixed(1) + ' A \xB7 ' +
+        csa + ' mm\xB2 \xB7 ' + runLength + ' m run';
+
+      document.getElementById('res-supply-v').textContent =
+        supplyV + ' V (' + (circuitType === '1ph' ? 'single-phase' : 'three-phase') + ')';
+      document.getElementById('res-current').textContent  = current.toFixed(2) + ' A';
+      document.getElementById('res-csa').textContent      = csa + ' mm\xB2 ' + material;
+      document.getElementById('res-total-len').textContent =
+        totalLen.toFixed(1) + ' m (' + factor.toFixed(3) + ' \xD7 ' + runLength + ' m run)';
+      document.getElementById('res-rho').textContent      =
+        rho + ' Ω\xB7mm\xB2/m (' + material + ' @ 75\xB0C)';
+
+      document.getElementById('res-vd-row').textContent   = vd.toFixed(3) + ' V';
+      document.getElementById('res-vd-pct').textContent   = vdPct.toFixed(2) + '%';
+      document.getElementById('res-v-load').textContent   = vAtLoad.toFixed(2) + ' V';
+      document.getElementById('res-limit').textContent    =
+        limitPct + '% = ' + limitV.toFixed(1) + ' V';
+
+      document.getElementById('res-min-cable').textContent =
+        minCable
+          ? minCable + ' mm\xB2 (' + material + ')'
+          : 'No standard size achieves compliance — consult engineer';
+
+      /* Compliance */
+      var passEl = document.getElementById('comp-pass');
+      var failEl = document.getElementById('comp-fail');
+
+      if (vd <= limitV) {
+        passEl.classList.add('visible');
+        failEl.classList.remove('visible');
+        document.getElementById('comp-pass-body').textContent =
+          'Voltage drop of ' + vd.toFixed(2) + ' V (' + vdPct.toFixed(2) +
+          '%) is within the ' + limitPct + '% limit (' + limitV.toFixed(1) +
+          ' V) specified in AS/NZS 3000:2018 Clause 3.6.2.';
+      } else {
+        failEl.classList.add('visible');
+        passEl.classList.remove('visible');
+        document.getElementById('comp-fail-body').textContent =
+          'Voltage drop of ' + vd.toFixed(2) + ' V (' + vdPct.toFixed(2) +
+          '%) exceeds the ' + limitPct + '% limit (' + limitV.toFixed(1) +
+          ' V). Upgrade to ' + (minCable ? minCable + ' mm\xB2' : 'a larger cable') +
+          ' to achieve compliance.';
+      }
+
+      var resultEl = document.getElementById('result');
+      resultEl.classList.add('visible');
+      resultEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') calculate();
+    });
+  </script>
+
+</body>
+</html>

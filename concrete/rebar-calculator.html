@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<!-- Google tag (gtag.js) --><script async src="https://www.googletagmanager.com/gtag/js?id=G-E1KDB8V1SD"></script><script>  window.dataLayer = window.dataLayer || [];  function gtag(){dataLayer.push(arguments);}  gtag('js', new Date());  gtag('config', 'G-E1KDB8V1SD');</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rebar Calculator Australia — Reinforcing Bar for Concrete Slabs | SiteCalc</title>
+  <meta name="description" content="Calculate reinforcing bar quantities for concrete slabs. Enter slab dimensions and bar spacing — get bar count, total lineal metres and weight in kg. AU bar sizes R10, N12, N16, N20. Free, metric.">
+  <meta name="robots" content="index, follow">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3875893401590363" crossorigin="anonymous"></script>
+  <link rel="canonical" href="https://sitecalc.com.au/concrete/rebar-calculator">
+  <link rel="stylesheet" href="../css/main.css">
+  <style>
+    .result-section-heading {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #64748b;
+      margin: 1rem 0 0.5rem;
+    }
+    .result-section-heading:first-child { margin-top: 0; }
+    .result-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding: 0.4rem 0;
+      border-bottom: 1px solid #f1f5f9;
+      font-size: 0.9rem;
+    }
+    .result-row:last-child { border-bottom: none; }
+    .result-row-label { color: #475569; }
+    .result-row-value { font-weight: 700; color: #1e293b; }
+    .result-note {
+      font-size: 0.8rem;
+      color: #64748b;
+      margin-top: 0.75rem;
+      line-height: 1.5;
+    }
+    .disclaimer-note {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      border-radius: 8px;
+      padding: 0.9rem 1.1rem;
+      font-size: 0.825rem;
+      color: #78350f;
+      margin-top: 1.5rem;
+      line-height: 1.6;
+    }
+    .bar-detail-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.875rem;
+      margin-top: 0.5rem;
+    }
+    .bar-detail-table th {
+      background: #f8fafc;
+      color: #64748b;
+      font-weight: 600;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 0.5rem 0.75rem;
+      text-align: left;
+      border-bottom: 2px solid #e2e8f0;
+    }
+    .bar-detail-table td {
+      padding: 0.5rem 0.75rem;
+      border-bottom: 1px solid #f1f5f9;
+      color: #334155;
+    }
+    .bar-detail-table tr:last-child td { border-bottom: none; }
+    .bar-detail-table td:last-child { font-weight: 700; color: #1e293b; text-align: right; }
+    .bar-detail-table th:last-child { text-align: right; }
+    .ncc-badge {
+      display: inline-block;
+      background: #1e3a5f;
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      padding: 0.15rem 0.5rem;
+      border-radius: 4px;
+      text-transform: uppercase;
+      vertical-align: middle;
+      margin-left: 0.4rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="au-topbar">&#x1F1E6;&#x1F1FA; Built for Australian tradies &#8212; metric units, NCC standards</div>
+
+  <!-- GDN 320x50 mobile top -->
+  <div class="ad-mobile-top-wrap" aria-hidden="true">
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <!-- GDN 728x90 leaderboard top (tablet/desktop) -->
+  <div class="ad-leaderboard-wrap" aria-hidden="true">
+    <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </div>
+
+  <header>
+    <nav class="site-nav" aria-label="Main navigation">
+      <div class="nav-inner">
+        <a href="/" class="nav-logo">Site<span class="accent">Calc</span></a>
+        <button class="nav-hamburger" aria-label="Open navigation" onclick="this.closest('.site-nav').classList.toggle('open')">&#8801;</button>
+        <ul class="nav-links">
+          <li><a href="/concrete/slab-calculator">Concrete</a></li>
+          <li><a href="/painting/paint-coverage-calculator">Painting</a></li>
+          <li><a href="/tiling/tile-calculator">Tiling</a></li>
+          <li><a href="/carpentry/deck-calculator">Carpentry</a></li>
+          <li><a href="/electrical/voltage-drop-calculator">Electrical</a></li>
+          <li><a href="/plumbing/drain-fall-calculator">Plumbing</a></li>
+          <li><a href="/landscaping/paving-calculator">Landscaping</a></li>
+          <li><a href="/general/skip-bin-calculator">General</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <div class="page-outer">
+
+    <!-- GDN 300x250 left gutter (desktop only) -->
+    <aside class="ad-gutter-left" aria-hidden="true">
+      <div class="ad-gutter-sticky">
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <div class="main-content">
+
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span class="breadcrumb-sep" aria-hidden="true">›</span>
+          <a href="/concrete/slab-calculator">Concrete</a>
+          <span class="breadcrumb-sep" aria-hidden="true">›</span>
+          <span>Rebar Calculator</span>
+        </nav>
+
+        <h1>Rebar Calculator Australia — Concrete Slab Reinforcing<span class="ncc-badge">AS 3600</span></h1>
+
+        <div class="calc-card">
+          <h2>Slab dimensions</h2>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="slab-length">Slab length (m)</label>
+              <input type="number" id="slab-length" min="0.1" step="0.1" placeholder="e.g. 6.0">
+            </div>
+            <div class="form-group">
+              <label for="slab-width">Slab width (m)</label>
+              <input type="number" id="slab-width" min="0.1" step="0.1" placeholder="e.g. 4.0">
+            </div>
+          </div>
+
+          <h2 style="margin-top:1.25rem;">Reinforcing bar</h2>
+
+          <div class="form-group">
+            <label for="bar-size">Bar size</label>
+            <select id="bar-size" onchange="updateBarHint()">
+              <option value="R10">R10 — round bar, 10 mm dia (0.617 kg/m)</option>
+              <option value="N12" selected>N12 — deformed bar, 12 mm dia (0.888 kg/m)</option>
+              <option value="N16">N16 — deformed bar, 16 mm dia (1.578 kg/m)</option>
+              <option value="N20">N20 — deformed bar, 20 mm dia (2.466 kg/m)</option>
+              <option value="N24">N24 — deformed bar, 24 mm dia (3.551 kg/m)</option>
+              <option value="N28">N28 — deformed bar, 28 mm dia (4.834 kg/m)</option>
+              <option value="N32">N32 — deformed bar, 32 mm dia (6.313 kg/m)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="bar-spacing">Bar spacing (mm) — both directions</label>
+            <select id="bar-spacing" onchange="updateSpacingNote()">
+              <option value="150">150 mm (standard residential — mesh SL72/SL82 equivalent)</option>
+              <option value="200" selected>200 mm (common residential footing/slab)</option>
+              <option value="250">250 mm</option>
+              <option value="300">300 mm</option>
+              <option value="custom">Custom spacing…</option>
+            </select>
+          </div>
+
+          <div id="custom-spacing-wrap" class="form-group" style="display:none;">
+            <label for="bar-spacing-custom">Custom spacing (mm)</label>
+            <input type="number" id="bar-spacing-custom" min="50" max="600" step="10" placeholder="e.g. 175">
+          </div>
+
+          <div id="spacing-note" class="form-hint" style="margin-top:-0.5rem; margin-bottom:0.75rem;"></div>
+
+          <div class="form-group">
+            <label for="lap-length">Lap splice length (mm)</label>
+            <input type="number" id="lap-length" min="0" step="50" value="300" placeholder="e.g. 300">
+            <div class="form-hint">Add lap length where bars need to overlap at joins. Set 0 if bars reach the full slab length/width.</div>
+          </div>
+
+          <div class="form-group">
+            <label for="cover">Concrete cover — end/side (mm)</label>
+            <input type="number" id="cover" min="20" max="100" step="5" value="40" placeholder="e.g. 40">
+            <div class="form-hint">Cover to edge of slab. Typical residential: 40 mm (exterior/ground contact), 20 mm (interior/protected). AS 3600.</div>
+          </div>
+
+          <div class="form-group">
+            <label>
+              <input type="checkbox" id="wastage-cb" style="width:auto;margin-right:0.4rem;vertical-align:middle;">
+              Add 10% wastage for cuts and offcuts
+            </label>
+          </div>
+
+          <div class="calc-btn-wrap">
+            <button class="calc-btn" onclick="calcRebar()">Calculate rebar</button>
+          </div>
+        </div>
+
+        <!-- GDN 320x50 mobile mid -->
+        <div class="ad-mobile-mid" aria-hidden="true">
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <!-- GDN 728x90 leaderboard mid (tablet/desktop) -->
+        <div class="ad-leaderboard-mid" aria-hidden="true">
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <div class="result-wrap" id="result-wrap">
+          <div class="calc-card">
+            <h2>Results</h2>
+
+            <p class="result-section-heading">Summary</p>
+
+            <div class="result-primary" id="res-total-lm"></div>
+            <div class="result-label" id="res-total-lm-label">total lineal metres</div>
+
+            <div id="res-weight-row" style="margin-top:0.75rem;">
+              <span class="result-label">Total weight: </span>
+              <span class="result-value" id="res-weight"></span>
+            </div>
+
+            <!-- GDN 300x250 inline result (tablet/desktop) -->
+            <div class="ad-inline-result" aria-hidden="true" style="margin:1.25rem 0;">
+              <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="6753329388"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+            </div>
+
+            <!-- GDN 320x100 mobile result -->
+            <div class="ad-mobile-result" aria-hidden="true" style="margin:1.25rem 0;">
+              <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+            </div>
+
+            <p class="result-section-heading">Bar breakdown — by direction</p>
+
+            <table class="bar-detail-table" id="res-table">
+              <thead>
+                <tr>
+                  <th>Direction</th>
+                  <th>Bars</th>
+                  <th>Bar length (m)</th>
+                  <th style="text-align:right;">Lineal m</th>
+                </tr>
+              </thead>
+              <tbody id="res-table-body"></tbody>
+            </table>
+
+            <p class="result-section-heading" style="margin-top:1.25rem;">Inputs used</p>
+            <div id="res-inputs" style="font-size:0.85rem;color:#475569;line-height:1.8;"></div>
+
+            <div id="wastage-note" class="result-note" style="display:none;">
+              Includes 10% wastage added to cover cuts and offcuts.
+            </div>
+
+            <div class="result-note">
+              Bar count assumes single-layer grid (one way + one way). For two-layer mesh, double the totals. Lap lengths add to each bar run where the slab dimension exceeds standard 12 m bar stock.
+            </div>
+          </div>
+        </div>
+
+        <!-- GDN 320x50 mobile bottom -->
+        <div class="ad-mobile-bottom-wrap" aria-hidden="true">
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <div class="disclaimer-note">
+          <strong>Structural disclaimer:</strong> This calculator provides an estimate for preliminary quantity take-off only. Reinforcing design for structural concrete must be specified by a licensed structural engineer or building designer to comply with AS 3600 and NCC requirements. Always verify quantities with your project engineer before ordering.
+        </div>
+
+        <section class="seo-explainer">
+          <h2>How to calculate rebar for a concrete slab in Australia</h2>
+          <p>
+            Reinforcing bar (rebar) is placed in a grid pattern within a concrete slab to control cracking and carry tensile loads. The two key variables are bar diameter (which determines strength and weight) and bar spacing (which determines how many bars are needed). For a simple rectangular slab, the number of bars running in each direction is calculated by dividing the slab width (minus cover each end) by the bar spacing, then rounding up. Total lineal metres is bars × bar length; total weight is total LM × the bar's kg/m rating. Australian standard deformed bar designations (N-bars) and plain round bars (R-bars) follow AS 3600 and are available from steel merchants in standard 6 m, 9 m and 12 m lengths.
+          </p>
+        </section>
+
+        <!-- GDN 320x50 mobile FAQ -->
+        <div class="ad-mobile-faq" aria-hidden="true">
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="7571587030"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+
+        <section class="faq-section">
+          <h2>Rebar calculator — FAQs</h2>
+
+          <details class="faq-item">
+            <summary>What is the difference between R-bar and N-bar in Australia?</summary>
+            <p>R-bar (round bar, e.g. R10) has a smooth surface and is typically used for ligatures, ties and starter bars. N-bar (deformed bar, e.g. N12, N16) has a ribbed surface that bonds to concrete mechanically — it is the standard choice for slab and footing reinforcement. N-bar is specified under AS 3600 for structural applications.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What bar spacing is typical for a residential concrete slab in Australia?</summary>
+            <p>For a standard domestic slab-on-ground, N12 bars at 200 mm centres each way (or the equivalent mesh — SL82 or SL92) is a common starting point. Your engineer will specify the exact arrangement based on soil class, slab thickness and loading. Some engineers specify 150 mm centres in reactive soil areas (Class M, H1, H2, E).</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How do lap lengths work in rebar calculations?</summary>
+            <p>Steel bars come in standard lengths (6 m, 9 m, 12 m). Where two bars need to join, they overlap — this is called a lap splice. AS 3600 typically requires a minimum lap of 25–40 × bar diameter (e.g. 300 mm for N12). This calculator lets you add a fixed lap length to each bar run as a conservative allowance for slabs where bar lengths don't align exactly with slab dimensions.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>What concrete cover is required for rebar in Australia?</summary>
+            <p>AS 3600 sets minimum cover based on exposure classification. For residential slabs: 20 mm (A1 — interior, protected), 30 mm (A2 — sheltered exterior), 40 mm (B1 — near coast or direct soil contact). NCC Volume Two also references these values for Class 1 buildings. This calculator uses cover to determine the net length of each bar within the slab.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Should I order extra rebar for wastage?</summary>
+            <p>Yes. Steel merchants typically supply in standard bar lengths so cuts are unavoidable. A 10% wastage allowance is common for simple rectangular slabs; increase this to 15–20% for irregular shapes or where a lot of cutting around penetrations is needed. Use the wastage checkbox above to include 10% in your estimate automatically.</p>
+          </details>
+        </section>
+
+        <section class="related-calcs">
+          <h3>Related concrete calculators</h3>
+          <ul class="related-list">
+            <li><a href="/concrete/slab-calculator">Concrete slab calculator</a></li>
+            <li><a href="/concrete/footing-calculator">Footing concrete calculator</a></li>
+            <li><a href="/concrete/bags-calculator">Concrete bags calculator</a></li>
+          </ul>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- GDN 300x250 right gutter (desktop only) -->
+    <aside class="ad-gutter-right" aria-hidden="true">
+      <div class="ad-gutter-sticky">
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+        <div class="ad-gutter-item">
+          <span class="ad-gutter-label">Advertisement</span>
+          <ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-3875893401590363"
+     data-ad-slot="4945423696"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+
+  
+
+  <script>
+    var BAR_DATA = {
+      'R10': { dia: 10, kgm: 0.617 },
+      'N12': { dia: 12, kgm: 0.888 },
+      'N16': { dia: 16, kgm: 1.578 },
+      'N20': { dia: 20, kgm: 2.466 },
+      'N24': { dia: 24, kgm: 3.551 },
+      'N28': { dia: 28, kgm: 4.834 },
+      'N32': { dia: 32, kgm: 6.313 }
+    };
+
+    var SPACING_NOTES = {
+      '150': 'AS 3600 slab-on-ground: suitable for reactive soils (Class M, H, E). Verify with engineer.',
+      '200': 'Common for standard residential slab-on-ground in Class A and S soil conditions.',
+      '250': 'Light-duty slabs, paths and non-structural applications. Confirm with engineer for slabs.',
+      '300': 'Maximum spacing generally accepted for N12 in residential slabs under AS 3600.'
+    };
+
+    function updateSpacingNote() {
+      var sel = document.getElementById('bar-spacing');
+      var note = document.getElementById('spacing-note');
+      var customWrap = document.getElementById('custom-spacing-wrap');
+      if (sel.value === 'custom') {
+        customWrap.style.display = 'block';
+        note.textContent = '';
+      } else {
+        customWrap.style.display = 'none';
+        note.textContent = SPACING_NOTES[sel.value] || '';
+      }
+    }
+
+    function updateBarHint() {
+      // no-op — bar info already in select option text
+    }
+
+    function getSpacingMm() {
+      var sel = document.getElementById('bar-spacing');
+      if (sel.value === 'custom') {
+        return parseFloat(document.getElementById('bar-spacing-custom').value) || 0;
+      }
+      return parseFloat(sel.value);
+    }
+
+    function calcRebar() {
+      var slabL = parseFloat(document.getElementById('slab-length').value);
+      var slabW = parseFloat(document.getElementById('slab-width').value);
+      var barKey = document.getElementById('bar-size').value;
+      var spacingMm = getSpacingMm();
+      var lapMm = parseFloat(document.getElementById('lap-length').value) || 0;
+      var coverMm = parseFloat(document.getElementById('cover').value) || 40;
+      var addWastage = document.getElementById('wastage-cb').checked;
+
+      if (!slabL || !slabW || slabL <= 0 || slabW <= 0) {
+        alert('Please enter valid slab dimensions.');
+        return;
+      }
+      if (!spacingMm || spacingMm < 50) {
+        alert('Please enter a valid bar spacing (minimum 50 mm).');
+        return;
+      }
+
+      var bar = BAR_DATA[barKey];
+      var coverM = coverMm / 1000;
+      var lapM = lapMm / 1000;
+      var spacingM = spacingMm / 1000;
+
+      // Net slab dimension available for bars (subtract cover at each end)
+      var netL = slabL - 2 * coverM;
+      var netW = slabW - 2 * coverM;
+
+      // Number of bars in each direction
+      // Bars span across the net width/length; spacing sets how many rows
+      var barsAlongW = Math.floor(netW / spacingM) + 1; // bars running in L direction, spaced along W
+      var barsAlongL = Math.floor(netL / spacingM) + 1; // bars running in W direction, spaced along L
+
+      // Length of each bar (net span + lap)
+      var barLenL = netL + lapM; // bars running in L direction have length = net L
+      var barLenW = netW + lapM; // bars running in W direction have length = net W
+
+      var lmL = barsAlongW * barLenL;
+      var lmW = barsAlongL * barLenW;
+      var totalLm = lmL + lmW;
+
+      if (addWastage) {
+        totalLm = totalLm * 1.10;
+        lmL = lmL * 1.10;
+        lmW = lmW * 1.10;
+        barsAlongW = Math.ceil(barsAlongW * 1.10);
+        barsAlongL = Math.ceil(barsAlongL * 1.10);
+      }
+
+      var totalKg = totalLm * bar.kgm;
+
+      // Render
+      document.getElementById('res-total-lm').textContent = totalLm.toFixed(1) + ' LM';
+      document.getElementById('res-total-lm-label').textContent = 'total lineal metres of ' + barKey;
+      document.getElementById('res-weight').textContent = totalKg.toFixed(0) + ' kg (' + (totalKg / 1000).toFixed(2) + ' t)';
+
+      var tbody = document.getElementById('res-table-body');
+      tbody.innerHTML =
+        '<tr>' +
+          '<td>Along length (L-bars)</td>' +
+          '<td>' + barsAlongW + ' bars</td>' +
+          '<td>' + barLenL.toFixed(2) + ' m each</td>' +
+          '<td>' + lmL.toFixed(1) + '</td>' +
+        '</tr>' +
+        '<tr>' +
+          '<td>Along width (W-bars)</td>' +
+          '<td>' + barsAlongL + ' bars</td>' +
+          '<td>' + barLenW.toFixed(2) + ' m each</td>' +
+          '<td>' + lmW.toFixed(1) + '</td>' +
+        '</tr>';
+
+      var inputsEl = document.getElementById('res-inputs');
+      inputsEl.innerHTML =
+        'Slab: ' + slabL + ' m &times; ' + slabW + ' m &nbsp;|&nbsp; ' +
+        'Bar: ' + barKey + ' (' + bar.dia + ' mm dia, ' + bar.kgm + ' kg/m) &nbsp;|&nbsp; ' +
+        'Spacing: ' + spacingMm + ' mm c/c &nbsp;|&nbsp; ' +
+        'Cover: ' + coverMm + ' mm &nbsp;|&nbsp; ' +
+        'Lap: ' + lapMm + ' mm';
+
+      var wastageNote = document.getElementById('wastage-note');
+      wastageNote.style.display = addWastage ? 'block' : 'none';
+
+      var wrap = document.getElementById('result-wrap');
+      wrap.classList.add('visible');
+      wrap.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    // Init
+    updateSpacingNote();
+  </script>
+
+
+    <footer class="site-footer">
+    <div class="footer-wide">
+      <div class="footer-top-row">
+        <div class="footer-brand">
+          <a href="/" class="footer-brand-link">Site<span class="footer-accent">Calc</span></a>
+          <p class="footer-tagline">Free Australian trade calculators &mdash; metric, accurate, no signup.</p>
+          <p class="footer-copy">&copy; 2026 SiteCalc.com.au &mdash; Last updated: May 2026</p>
+        </div>
+        <nav class="footer-nav" aria-label="All calculators">
+          <div class="footer-col">
+            <p class="footer-col-head">Concrete</p>
+            <ul>
+              <li><a href="/concrete/slab-calculator">Slab Calculator</a></li>
+              <li><a href="/concrete/bags-calculator">Bags Calculator</a></li>
+              <li><a href="/concrete/footing-calculator">Footing Calculator</a></li>
+              <li><a href="/concrete/rebar-calculator">Rebar Calculator</a></li>
+              <li><a href="/concrete/shed-slab-calculator">Shed Slab Calculator</a></li>
+              <li><a href="/concrete/driveway-calculator">Driveway Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Painting</p>
+            <ul>
+              <li><a href="/painting/paint-coverage-calculator">Paint Coverage</a></li>
+              <li><a href="/painting/room-paint-calculator">Room Paint</a></li>
+              <li><a href="/painting/exterior-paint-calculator">Exterior Paint</a></li>
+              <li><a href="/painting/wall-paint-calculator">Wall Paint</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Tiling</p>
+            <ul>
+              <li><a href="/tiling/tile-calculator">Tile Calculator</a></li>
+              <li><a href="/tiling/grout-calculator">Grout Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Carpentry</p>
+            <ul>
+              <li><a href="/carpentry/deck-calculator">Deck Calculator</a></li>
+              <li><a href="/carpentry/fence-paling-calculator">Fence Paling</a></li>
+              <li><a href="/carpentry/stair-calculator">Stair Calculator</a></li>
+              <li><a href="/carpentry/timber-calculator">Timber Calculator</a></li>
+              <li><a href="/carpentry/roof-pitch-calculator">Roof Pitch</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Landscaping</p>
+            <ul>
+              <li><a href="/landscaping/paving-calculator">Paving Calculator</a></li>
+              <li><a href="/landscaping/retaining-wall-calculator">Retaining Wall</a></li>
+              <li><a href="/landscaping/mulch-calculator">Mulch Calculator</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">Electrical</p>
+            <ul>
+              <li><a href="/electrical/voltage-drop-calculator">Voltage Drop</a></li>
+              <li><a href="/electrical/solar-calculator">Solar Panel</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <p class="footer-col-head">Plumbing</p>
+            <ul>
+              <li><a href="/plumbing/drain-fall-calculator">Drain Fall</a></li>
+              <li><a href="/plumbing/hot-water-calculator">Hot Water</a></li>
+              <li><a href="/plumbing/rainwater-tank-calculator">Rainwater Tank</a></li>
+            </ul>
+            <p class="footer-col-head" style="margin-top:1.1rem;">General</p>
+            <ul>
+              <li><a href="/general/skip-bin-calculator">Skip Bin</a></li>
+              <li><a href="/general/paint-cost-calculator">Paint Cost</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/privacy-policy">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
